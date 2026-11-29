@@ -40,12 +40,12 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>최소 마진율 보호와 안전한 대량 가격 변경: SyncShop 가격 관리 및 복구 전략 | 엠파시(Empasy)</title>
-    <meta name="description" content="독립 마이크로서비스(MSA) 기반 SyncShop에서 최소 마진율 사전 검증, 작업 단위 스냅샷 원클릭 롤백, 청크 분할 업데이트로 대량 가격 변경을 안전하게 처리하는 아키텍처.">
+    <meta name="description" content="독립 마이크로서비스(MSA) 기반 SyncShop에서 최소 마진율 사전 검증, 작업 단위 스냅샷 즉시 롤백, 청크 분할 업데이트로 대량 가격 변경을 안전하게 처리하는 아키텍처.">
     <meta name="keywords" content="SyncShop, 이커머스 가격 관리, 마진 보호, 대량 가격 변경, 스냅샷 롤백, 커머스 MSA, 분할 트랜잭션, 엠파시">
     <meta name="author" content="주식회사 엠파시 (Empasy)">
     <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
     <meta property="og:title" content="최소 마진율 보호와 안전한 대량 가격 변경: SyncShop 가격 관리 및 복구 전략 | 엠파시(Empasy)">
-    <meta property="og:description" content="독립 마이크로서비스(MSA) 기반 SyncShop에서 최소 마진율 사전 검증, 작업 단위 스냅샷 원클릭 롤백, 청크 분할 업데이트로 대량 가격 변경을 안전하게 처리하는 아키텍처.">
+    <meta property="og:description" content="독립 마이크로서비스(MSA) 기반 SyncShop에서 최소 마진율 사전 검증, 작업 단위 스냅샷 즉시 롤백, 청크 분할 업데이트로 대량 가격 변경을 안전하게 처리하는 아키텍처.">
     <meta property="og:type" content="article">
     <meta property="og:locale" content="ko_KR">
     <meta property="og:url" content="https://empasy.io/ko/blog/syncshop-batch-pricing-margin-protection-architecture.html">
@@ -65,7 +65,7 @@
   "@context": "https://schema.org",
   "@type": "Article",
   "headline": "최소 마진율 보호와 안전한 대량 가격 변경: SyncShop 가격 관리 및 복구 전략",
-  "description": "독립 마이크로서비스(MSA) 기반 SyncShop에서 최소 마진율 사전 검증, 작업 단위 스냅샷 원클릭 롤백, 청크 분할 업데이트로 대량 가격 변경을 안전하게 처리하는 아키텍처.",
+  "description": "독립 마이크로서비스(MSA) 기반 SyncShop에서 최소 마진율 사전 검증, 작업 단위 스냅샷 즉시 롤백, 청크 분할 업데이트로 대량 가격 변경을 안전하게 처리하는 아키텍처.",
   "datePublished": "2026-08-10",
   "dateModified": "2026-11-23",
   "inLanguage": "ko",
@@ -132,7 +132,7 @@
                             </div>
                             <div class="emp-mega-col">
                                 <span class="dropdown-group-heading">데이터 · AI (3종)</span>
-                                <a href="/ko/solutions/sync-insight.html"><strong>SyncInsight</strong> · 말로 묻는 데이터 조회</a>
+                                <a href="/ko/solutions/sync-insight.html"><strong>SyncInsight</strong> · 자연어 기반 데이터 조회</a>
                                 <a href="/ko/solutions/sync-llm.html"><strong>SyncLLM</strong> · AI 비용·개인정보 관리</a>
                                 <a href="/ko/solutions/sync-crawl.html"><strong>SyncCrawl</strong> · 공개 웹 자료 수집</a>
                                 <span class="dropdown-group-heading">보안 관리 (2종)</span>
@@ -145,7 +145,7 @@
                                 <a href="/ko/solutions/sync-ops.html"><strong>SyncOps</strong> · 프로젝트 손익·인력 관리</a>
                                 <span class="dropdown-group-heading">빠른 안내</span>
                                 <a href="/#architecture">전체 구성도 한눈에 보기</a>
-                                <a href="/#finder">30초 맞춤 솔루션 찾기</a>
+                                <a href="/#finder">맞춤 구성 진단</a>
                                 <a href="/ko/download_eta.html">SyncETA PC 앱 다운로드</a>
                                 <a href="https://doc.empasy.com/" target="_blank" rel="noopener noreferrer">개발자 기술 문서 &#8599;</a>
                             </div>
@@ -153,7 +153,7 @@
                     </div>
                 </div>
     
-                <a href="/#finder">맞춤 찾기</a>
+                <a href="/#finder">맞춤 구성 진단</a>
                 <a href="/ko/pages/clients.html">고객 사례</a>
     
                 <div class="dropdown">
@@ -292,7 +292,7 @@
                 <div class="ed-exec-summary-kicker">경영진 · 현업 담당자를 위한 3줄 요약</div>
                 <ul class="ed-exec-summary-list">
                     <li><span class="ed-exec-summary-tag">기존 문제</span><span>대규모 할인 행사나 가격 일괄 수정 과정에서 입력 실수가 발생하면 역마진 손실과 대규모 주문 취소 사태로 이어집니다.</span></li>
-                    <li><span class="ed-exec-summary-tag">해결 방식</span><span>상품별 최소 마진 기준을 사전 검증해 기준 미만 변경을 차단하고, 변경 직전 가격 스냅샷을 저장해 원클릭으로 즉시 되돌립니다.</span></li>
+                    <li><span class="ed-exec-summary-tag">해결 방식</span><span>상품별 최소 마진 기준을 사전 검증해 기준 미만 변경을 차단하고, 변경 직전 가격 스냅샷을 저장해 즉시 복원합니다.</span></li>
                     <li><span class="ed-exec-summary-tag">기대 효과</span><span>독립 마이크로서비스(MSA)와 분할 업데이트 구조로 구매 고객의 결제 지연을 막으면서 대량 프로모션 운영 안전성을 높입니다.</span></li>
                 </ul>
                 <div style="margin-top: 14px; padding-top: 12px; border-top: 1px solid #bae6fd; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px;">
@@ -309,7 +309,7 @@
   <ol>
     <li><a href="#sec-1">1. SyncShop 4단계 가격 변경 안전 파이프라인</a></li>
     <li><a href="#sec-2">2. 최소 마진율 보호 규칙 (Margin Guard)</a></li>
-    <li><a href="#sec-3">3. 작업 직전 스냅샷 저장 및 원클릭 롤백</a></li>
+    <li><a href="#sec-3">3. 작업 직전 스냅샷 저장 및 즉시 롤백</a></li>
     <li><a href="#sec-4">4. MSA 분리 구조와 청크 분할(Chunking) 업데이트</a></li>
   </ol>
 </nav>
@@ -355,7 +355,7 @@
   <li><strong>사전 시뮬레이션 및 담당자 승인:</strong> 정상 반영 대상 건수와 마진 미달로 제외된 상품 목록, 예상 수익 영향을 관리자 화면에 미리 제시해 담당자가 최종 확인 후 실행하도록 통제합니다.</li>
 </ul>
 
-<h2 id="sec-3">3. 작업 직전 스냅샷 저장 및 원클릭 롤백</h2>
+<h2 id="sec-3">3. 작업 직전 스냅샷 저장 및 즉시 롤백</h2>
 <ul>
   <li><strong>작업 단위(Job ID) 스냅샷 보존:</strong> 실제 <code>pms_product</code> 가격 테이블을 갱신하기 직전, 변경 대상 상품의 기존 판매가와 프로모션 상태를 고유 작업 ID에 묶어 스냅샷으로 저장합니다.</li>
   <li><strong>즉시 이전 상태 복원:</strong> 반영 직후 외부 채널 연동 오류나 운영 판단 변경이 발생하면, 작업 ID 기준으로 <code>ROLLBACK</code> 명령을 실행해 변경 직전 가격으로 일괄 원복할 수 있습니다.</li>

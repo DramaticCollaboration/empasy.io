@@ -132,7 +132,7 @@
                             </div>
                             <div class="emp-mega-col">
                                 <span class="dropdown-group-heading">Data &amp; AI (3)</span>
-                                <a href="/en/solutions/sync-insight.html"><strong>SyncInsight</strong> · Plain-Language Data</a>
+                                <a href="/en/solutions/sync-insight.html"><strong>SyncInsight</strong> · Natural-Language Data Query</a>
                                 <a href="/en/solutions/sync-llm.html"><strong>SyncLLM</strong> · AI Budget &amp; Privacy</a>
                                 <a href="/en/solutions/sync-crawl.html"><strong>SyncCrawl</strong> · Public Web Collection</a>
                                 <span class="dropdown-group-heading">Security (2)</span>
@@ -145,7 +145,7 @@
                                 <a href="/en/solutions/sync-ops.html"><strong>SyncOps</strong> · Project P&amp;L &amp; Staffing</a>
                                 <span class="dropdown-group-heading">Quick Links</span>
                                 <a href="/en/pages/index.html#architecture">All 11 Products Map</a>
-                                <a href="/en/pages/index.html#finder">30-Second Solution Finder</a>
+                                <a href="/en/pages/index.html#finder">Solution Finder</a>
                                 <a href="/en/download_eta.html">Download SyncETA App</a>
                                 <a href="https://doc.empasy.com/en/" target="_blank" rel="noopener noreferrer">Developer Docs &#8599;</a>
                             </div>
@@ -309,7 +309,7 @@
   <ol>
     <li><a href="#sec-1">1. Zero-Restart Cluster Sync Pipeline</a></li>
     <li><a href="#sec-2">2. Dynamic Configuration (sys_config) &amp; Secret Protection</a></li>
-    <li><a href="#sec-3">3. Versioned AI Prompts (sys_prompt_template) &amp; One-Click Rollback</a></li>
+    <li><a href="#sec-3">3. Versioned AI Prompts (sys_prompt_template) &amp; Instant Rollback</a></li>
     <li><a href="#sec-4">4. ClusterEventBroadcaster: Redis Pub/Sub With Shared-Memory Fallback</a></li>
   </ol>
 </nav>
@@ -350,10 +350,10 @@
   <li><strong>AES-256 Encryption &amp; Masking (<code>AesEncryptUtil</code>):</strong> Entries marked <code>is_secret=true</code> store encrypted ciphertext in PostgreSQL and display masked previews in admin views.</li>
 </ul>
 
-<h2 id="sec-3">3. Versioned AI Prompts (<code>sys_prompt_template</code>) &amp; One-Click Rollback</h2>
+<h2 id="sec-3">3. Versioned AI Prompts (<code>sys_prompt_template</code>) &amp; Instant Rollback</h2>
 <ul>
   <li><strong>Structured Prompt Governance:</strong> Tracks <code>app_code</code>, <code>prompt_code</code>, <code>system_prompt</code>, <code>user_prompt_template</code>, <code>variables_schema</code>, <code>model_override</code>, and <code>temperature</code> centrally.</li>
-  <li><strong>Instant Version Recovery (<code>sys_prompt_history</code>):</strong> Every edit records an immutable version snapshot and <code>change_reason</code>, allowing one-click rollback if output quality regresses.</li>
+  <li><strong>Instant Version Recovery (<code>sys_prompt_history</code>):</strong> Every edit records an immutable version snapshot and <code>change_reason</code>, allowing instant rollback if output quality regresses.</li>
 </ul>
 
 <h2 id="sec-4">4. ClusterEventBroadcaster: Redis Pub/Sub With Shared-Memory Fallback</h2>

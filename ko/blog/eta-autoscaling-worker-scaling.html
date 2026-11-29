@@ -132,7 +132,7 @@
                             </div>
                             <div class="emp-mega-col">
                                 <span class="dropdown-group-heading">데이터 · AI (3종)</span>
-                                <a href="/ko/solutions/sync-insight.html"><strong>SyncInsight</strong> · 말로 묻는 데이터 조회</a>
+                                <a href="/ko/solutions/sync-insight.html"><strong>SyncInsight</strong> · 자연어 기반 데이터 조회</a>
                                 <a href="/ko/solutions/sync-llm.html"><strong>SyncLLM</strong> · AI 비용·개인정보 관리</a>
                                 <a href="/ko/solutions/sync-crawl.html"><strong>SyncCrawl</strong> · 공개 웹 자료 수집</a>
                                 <span class="dropdown-group-heading">보안 관리 (2종)</span>
@@ -145,7 +145,7 @@
                                 <a href="/ko/solutions/sync-ops.html"><strong>SyncOps</strong> · 프로젝트 손익·인력 관리</a>
                                 <span class="dropdown-group-heading">빠른 안내</span>
                                 <a href="/#architecture">전체 구성도 한눈에 보기</a>
-                                <a href="/#finder">30초 맞춤 솔루션 찾기</a>
+                                <a href="/#finder">맞춤 구성 진단</a>
                                 <a href="/ko/download_eta.html">SyncETA PC 앱 다운로드</a>
                                 <a href="https://doc.empasy.com/" target="_blank" rel="noopener noreferrer">개발자 기술 문서 &#8599;</a>
                             </div>
@@ -153,7 +153,7 @@
                     </div>
                 </div>
     
-                <a href="/#finder">맞춤 찾기</a>
+                <a href="/#finder">맞춤 구성 진단</a>
                 <a href="/ko/pages/clients.html">고객 사례</a>
     
                 <div class="dropdown">
@@ -346,7 +346,7 @@
 <p>다만 Redis를 사용한다고 설정 한 줄로 끝나는 것은 아닙니다. SyncETA 내부에서 Queue가 List, Stream, 혹은 BullMQ 구조 중 어떤 형태로 구현되어 있는지에 따라 KEDA의 Scaler 종류와 대기 건수 측정 방식이 달라지므로, 먼저 실제 키 구조와 소비 패턴을 정밀하게 확인해야 합니다.</p>
 
 <h2 id="sec-4">4. 늘리는 것보다 중요한 과제: 안전한 축소(Graceful Scale-In)</h2>
-<p>대기 Job이 늘었을 때 워커를 증설하는 흐름은 비교적 명확합니다. 진짜 까다로운 지점은 <strong>작업이 마무리되어 대기열이 0이 되었을 때 워커를 어떻게 안전하게 줄이느냐</strong>입니다.</p>
+<p>대기 Job이 늘었을 때 워커를 증설하는 흐름은 비교적 명확합니다. 실제 운영에서 가장 까다로운 지점은 <strong>작업이 마무리되어 대기열이 0이 되었을 때 워커를 어떻게 안전하게 줄이느냐</strong>입니다.</p>
 <p><strong>Redis Queue가 비어 있더라도, 이미 Job을 꺼내 간 워커 내부에서는 브라우저 테스트 시나리오가 한창 실행 중일 수 있습니다.</strong> 이 시점에 Pod가 강제 종료되면 브라우저와 MCP 서버가 함께 내려가 정상 진행 중이던 테스트가 실패로 끊기게 됩니다.</p>
 <p>따라서 Queue 길이 기반 확장뿐 아니라 <code>terminationGracePeriodSeconds</code>, <code>preStop</code> 훅, 실행 중 작업 완료 대기(Draining) 및 KEDA <code>cooldownPeriod</code> 정책을 함께 설계해야 합니다.</p>
 
@@ -354,8 +354,8 @@
 <p>목표는 분명합니다. <strong>대기 시나리오가 쌓이면 워커 Pod가 자동으로 확장되고, 작업이 줄어들면 실행 중인 시나리오를 안전하게 마친 뒤 Pod가 축소되는 구조</strong>를 완성하는 것입니다. 실제 SyncETA BullMQ 큐(<code>scheduler_jobs</code>) 연동과 KEDA <code>ScaledObject</code>·안전한 종료 정책 구현은 <a href="/ko/blog/eta-autoscaling-keda-graceful-scalein.html">2편: KEDA ScaledObject와 실행 중 테스트를 보호하는 안전한 축소 구현</a>에서 바로 확인하실 수 있습니다.</p>
 
 <div class="ed-article-note">
-  <div class="ed-article-note-title">엔지니어링 노트 (작성자 메모)</div>
-  <p style="margin: 0; font-size: 0.92rem; color: #475569;">처음 SyncETA 실행 환경을 Kubernetes로 전환하고 GitHub Actions 기반 CI/CD 배포 파이프라인을 하나씩 구축하던 때가 떠오릅니다. 직접 시행착오를 거치며 연결한 인프라가 지금까지 안정적으로 서비스되는 모습을 볼 때마다, 작은 운영 자동화 하나가 팀 전체의 배포 신뢰도를 크게 높인다는 점을 다시 체감하게 됩니다.</p>
+  <div class="ed-article-note-title">엔지니어링 노트</div>
+  <p style="margin: 0; font-size: 0.92rem; color: #475569;">SyncETA 실행 환경을 Kubernetes로 전환하고 GitHub Actions 기반 CI/CD 배포 파이프라인을 구축·운영하면서, 큐 길이 기반 자동 확장과 실행 중 테스트를 보호하는 안전한 축소 정책이 배포 신뢰도를 좌우하는 핵심 요소임을 확인했습니다.</p>
 </div>
                 </div>
             </details>
@@ -382,7 +382,7 @@
         </a>
         <a href="/ko/blog/synceta-intelligent-regression-testing-pipeline.html" class="ed-related-card">
             <span class="ed-related-cat">자동 테스트 도입 가이드</span>
-            <span class="ed-related-title">자동 화면 테스트 도입 가이드: 클릭 녹화부터 화면 변경 자동 대응까지 — SyncETA 활용법</span>
+            <span class="ed-related-title">AI 테스트 자동화 도입 가이드: 클릭 녹화부터 자가 치유(Self-Healing) E2E 회귀 테스트까지 — SyncETA 아키텍처</span>
             <span class="ed-related-more">자세히 읽기 &rarr;</span>
         </a>
         </div>
