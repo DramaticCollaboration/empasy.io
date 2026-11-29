@@ -266,7 +266,7 @@
       }
     }
 
-    // 3. 30-Second Interactive Module Finder
+    // 3. Interactive Solution Finder
     var finderRoot = document.getElementById('ed-finder-app');
     if (finderRoot && config && config.finder) {
       var finderCfg = config.finder;

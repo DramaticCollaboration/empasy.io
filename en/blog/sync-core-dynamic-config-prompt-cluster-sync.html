@@ -136,7 +136,7 @@
   <ol>
     <li><a href="#sec-1">1. Zero-Restart Cluster Sync Pipeline</a></li>
     <li><a href="#sec-2">2. Dynamic Configuration (sys_config) &amp; Secret Protection</a></li>
-    <li><a href="#sec-3">3. Versioned AI Prompts (sys_prompt_template) &amp; One-Click Rollback</a></li>
+    <li><a href="#sec-3">3. Versioned AI Prompts (sys_prompt_template) &amp; Instant Rollback</a></li>
     <li><a href="#sec-4">4. ClusterEventBroadcaster: Redis Pub/Sub With Shared-Memory Fallback</a></li>
   </ol>
 </nav>
@@ -177,10 +177,10 @@
   <li><strong>AES-256 Encryption &amp; Masking (<code>AesEncryptUtil</code>):</strong> Entries marked <code>is_secret=true</code> store encrypted ciphertext in PostgreSQL and display masked previews in admin views.</li>
 </ul>
 
-<h2 id="sec-3">3. Versioned AI Prompts (<code>sys_prompt_template</code>) &amp; One-Click Rollback</h2>
+<h2 id="sec-3">3. Versioned AI Prompts (<code>sys_prompt_template</code>) &amp; Instant Rollback</h2>
 <ul>
   <li><strong>Structured Prompt Governance:</strong> Tracks <code>app_code</code>, <code>prompt_code</code>, <code>system_prompt</code>, <code>user_prompt_template</code>, <code>variables_schema</code>, <code>model_override</code>, and <code>temperature</code> centrally.</li>
-  <li><strong>Instant Version Recovery (<code>sys_prompt_history</code>):</strong> Every edit records an immutable version snapshot and <code>change_reason</code>, allowing one-click rollback if output quality regresses.</li>
+  <li><strong>Instant Version Recovery (<code>sys_prompt_history</code>):</strong> Every edit records an immutable version snapshot and <code>change_reason</code>, allowing instant rollback if output quality regresses.</li>
 </ul>
 
 <h2 id="sec-4">4. ClusterEventBroadcaster: Redis Pub/Sub With Shared-Memory Fallback</h2>

@@ -16,17 +16,17 @@
     'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
     })(window,document,'script','dataLayer','GTM-KPMTVVXN');</script>
     <!-- End Google Tag Manager -->
-    <title>よくある質問 (FAQ) | Empasy 自律型運用自動化プラットフォーム</title>
-    <meta name="description" content="Empasyの自律型運用自動化プラットフォームの導入効果、従来のRPAとの違い、安全統制（Human-in-the-Loop承認）、完全閉域網(Air-Gapped)デプロイ、PoC検証プロセスに関するよくある質問（FAQ）です。">
-    <meta name="keywords" content="運用自動化, 自律型AI運用, よくある質問, FAQ, RPA代替, SyncVerse, SyncETA, SyncBoot, オンプレミスAI, エアギャップデプロイ, PoC">
+    <title>よくある質問 (FAQ) | Empasy</title>
+    <meta name="description" content="Empasyの企業向け業務ソフトウェア群（SyncSeries）の導入効果、承認による安全統制、オンプレミス・閉域網配備、1〜2週間の事前検証（PoC）に関するよくある質問です。">
+    <meta name="keywords" content="Empasy, よくある質問, FAQ, SyncSeries, SyncVerse, SyncETA, SyncBoot, SyncCMS, オンプレミス配備, 事前検証">
     <meta property="og:title" content="よくある質問 (FAQ) | Empasy">
-    <meta property="og:description" content="運用自動化の導入検討時に実務者や意思決定者が最も重視する効果、安全統制、セキュリティ、導入手順をまとめました。">
+    <meta property="og:description" content="企業向け業務ソフトウェア SyncSeries の導入検討時に実務者や意思決定者が確認される主な質問と回答をまとめました。">
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://empasy.io/ja/pages/faq.html">
     <meta property="og:image" content="https://empasy.io/empasy-logo.png">
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="author" content="Empasy">
+    <meta name="author" content="株式会社エムパシー (Empasy Inc.)">
     <meta name="robots" content="index, follow">
     <meta name="geo.region" content="KR-11">
     <meta name="geo.placename" content="Seoul">
@@ -39,6 +39,26 @@
     <link rel="stylesheet" as="style" crossorigin href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable.min.css">
     <link rel="stylesheet" href="../../assets/css/style.css">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        .faq-hero {
+            padding: 108px 0 28px;
+            text-align: center;
+        }
+        .faq-hero h1 {
+            font-size: clamp(2rem, 4.5vw, 2.8rem);
+            font-weight: 700;
+            color: #0f172a;
+            margin: 10px 0 12px;
+            letter-spacing: -0.025em;
+        }
+        .faq-hero p {
+            font-size: 1.05rem;
+            color: #475569;
+            max-width: 680px;
+            margin: 0 auto;
+            line-height: 1.7;
+        }
+    </style>
     <script type="application/ld+json">
     {
       "@context": "https://schema.org",
@@ -46,170 +66,170 @@
       "mainEntity": [
         {
           "@type": "Question",
-          "name": "従来のRPAやマクロ自動化のように、画面が少し変更されるだけで停止してしまう問題は解決されますか？",
+          "name": "従来のマクロや自動化ツールのように、画面が少し変更されるだけで停止してしまう問題は解決されますか？",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "解決されます。従来の自動化ツールは固定座標に依存するため、画面改修ごとに停止しがちでした。SyncETAは画面上の文脈と配置を総合的に認識するため、ボタン位置やデザインが変わっても自動で対象を特定し点検を継続できます。"
+            "text": "従来の自動化ツールは固定座標や内部セレクターに依存するため、軽微な画面改修でも停止し保守負担が大きくなりがちでした。SyncETAは画面のテキストとレイアウト文脈を合わせて解析し対象要素を再探索するとともに、判断が不確実な画面は[確認必要]として分離し担当者による確認を支援します。"
           }
         },
         {
           "@type": "Question",
-          "name": "自社システムにおいて、どのような運用業務からすぐに自動化できますか？",
+          "name": "自社システムにおいて、どの運用業務からすぐに適用できますか？",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "リリースごとの回帰テスト・画面崩れ検証(QA)、外部サイトの変動データ収集・DB格納、多言語コンテンツの登録・自動翻訳同期、複数システムの運用ログ分析・日次ブリーフィング作成など、手作業が反復していた中核業務に即座に適用可能です。"
+            "text": "リリースごとのWeb・アプリ機能点検、外部サイトの公開データの定期収集・整形、多言語Webサイトのコンテンツ登録・翻訳、社内業務データの照会および日次要約レポート作成など、手作業が反復する中核業務からすぐに適用できます。"
           }
         },
         {
           "@type": "Question",
-          "name": "企画・開発・テスト・運用など複数部門が関わる複合業務も自動化できますか？",
+          "name": "企画・開発・テスト・運用など複数部門にまたがる複合業務も連携できますか？",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "はい。単一作業の自動化にとどまらず、企画(SyncCMS)、開発(SyncBoot)、検証(SyncETA)、分析(SyncInsight)の各専門エージェントが標準プロトコル(MCP/A2A)で連携するチーム構成を備えており、部門横断的な運用プロセスを一貫して処理します。"
+            "text": "はい。共通基盤の上でWebサイト管理（SyncCMS）、業務システム基盤（SyncBoot）、自動テスト（SyncETA）、データ照会（SyncInsight）が標準インターフェースで連携し、部門間の業務フローを一貫して処理します。"
           }
         },
         {
           "@type": "Question",
-          "name": "非エンジニア(運用担当者や企画者)でもコードを書かずに自動化ルールやコンテンツを管理できますか？",
+          "name": "非エンジニア（運用担当者・企画者）でもコードを書かずに業務ルールやコンテンツを管理できますか？",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "はい。複雑なプログラミング不要で、自然言語プロンプトと直感的な管理コンソールを通じて業務ルールの設定や画面コンテンツの編集が可能です。変更内容はリアルタイムプレビューで即座に確認できます。"
+            "text": "はい。プログラミング不要で、整理された管理画面と自然言語入力を通じて業務ルールの設定やWebページの編集が可能であり、変更内容はリアルタイムプレビューで即座に確認できます。"
           }
         },
         {
           "@type": "Question",
-          "name": "リリースごとに繰り返される回帰テストやレイアウト崩れ点検を無人化できますか？",
+          "name": "リリースごとに繰り返される機能点検や画面崩れの確認を自動化できますか？",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "はい。SyncETAを利用することで、マウス操作の録画や既存のエクセルテストケースを取り込むだけで自動化シナリオを生成・無人実行できます。UI変更時もセレクター自動修復(Self-Healing)機能が作動し、スクリプト修正工数を80%以上削減します。"
+            "text": "はい。SyncETAではマウス操作の録画や既存のExcel点検表をもとに自動テストを構成・実行できます。画面デザインが変更されてもテキスト・レイアウト文脈に基づく再探索でスクリプト修正負担を軽減し、具体的な工数削減幅は1〜2週間のパイロット検証で実測します。"
           }
         },
         {
           "@type": "Question",
-          "name": "社内バックオフィスの新規構築やレガシーシステムの刷新時に、開発期間をどの程度短縮できますか？",
+          "name": "社内管理システムの新規構築や老朽システムの刷新において、開発期間をどのように短縮できますか？",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "SyncBootは組織図・ロール・メニュー・ボタン単位の動的RBAC権限、多段階電子決裁ウィザード、経営実績レポートなど71種の標準業務画面を標準内蔵しており、ローコードCRUD・サーバーAPI自動生成とSaga補償トランザクション復旧により開発工数とコストを劇的に削減します。"
+            "text": "SyncBootは組織図・役職別のメニュー・ボタン権限管理、多段階電子決裁、経営実績レポートなど71種の標準業務画面を備えています。新規画面や連携APIを標準構造で迅速に構成し、エラー発生時には直前の状態へ自動復旧することで構築期間と保守負担を軽減します。"
           }
         },
         {
           "@type": "Question",
-          "name": "未登録のシャドーAPIやインジェクション攻撃、個人情報流出脅威はどのように防御できますか？",
+          "name": "仕様書にない未登録の連携経路や異常な大量呼び出し、個人情報漏洩リスクにはどう対処しますか？",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "SyncAPIMがリアルタイムトラフィックから仕様書外のシャドーAPIを自動検出・隔離し、構文トークン指紋(AST Fingerprint)とMITRE攻撃技法マッチングによってSQLi/XSSやプロンプト脱獄試行をミリ秒単位で遮断、さらに個人情報を自動マスキングします。"
+            "text": "SyncAPIMがリアルタイム通信ログを点検して仕様書から漏れた未登録APIを検知・隔離し、異常な攻撃リクエストを遮断するとともに、応答データに含まれる機微な個人情報を自動でマスキング（非識別化）します。"
           }
         },
         {
           "@type": "Question",
-          "name": "新たに公開されるグローバルセキュリティ脆弱性(CVE)に社内システムが影響を受けるか即座に確認・防御できますか？",
+          "name": "新たに公開されるセキュリティ脆弱性に自社システムが該当するか即座に確認し対策できますか？",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "はい。SyncWatchがOSV.dev、CISA KEV、NVD、KISAなど8大グローバル脅威チャネルを24時間収集・正規化して全社SBOMと即座に照合し、コード監査ルール(SyncVerse)とAPIゲートウェイ防御ポリシー(SyncAPIM)へデュアルコンパイルして無停止配備します。"
+            "text": "はい。SyncWatchが国内外の主要セキュリティ機関による脆弱性公表情報を24時間収集し、社内のソフトウェア資産一覧（SBOM）と照合します。影響が確認された項目は開発監査ルール（SyncVerse）とリアルタイム遮断ポリシー（SyncAPIM）へ整理し、サービス停止なしで反映できます。"
           }
         },
         {
           "@type": "Question",
-          "name": "グローバル多言語Webサイト運用において、コンテンツ作成・自動翻訳・法令コンプライアンス検閲を自動化できますか？",
+          "name": "多言語Webサイト運用におけるコンテンツ作成・翻訳・広告法規チェックを一元管理できますか？",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "はい。SyncCMSがAI下書き生成から公開前の本文・添付ファイルにおける広告規制禁止語および個人情報リスクの自動検閲、ブランド用語集に基づく6ヶ国語自動翻訳、マルチサイト無停止配信までを一貫して処理します。"
+            "text": "はい。SyncCMSは原稿の下書き作成から、公開前の本文・添付ファイルに対する広告規制禁止語および個人情報露出リスクの自動点検、ブランド用語集を維持した6ヶ国語（日・韓・英・中・独・西）翻訳、マルチサイト同時公開までを一貫して支援します。"
           }
         },
         {
           "@type": "Question",
-          "name": "ECサイトの大規模商品カタログ管理や競合価格に応じたダイナミックプライシングもAIが自律処理しますか？",
+          "name": "ECサイトの大規模商品カタログ管理や利益率を保護する価格運用にも対応していますか？",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "はい。SyncShopは分散マイクロサービス(MSA)とPostgreSQL 18.6 pgvectorセマンティック検索を基盤に、商品カタログ整備、利益率保護ダイナミックプライシング、統合注文・配送追跡、およびタイムセールプロモーション制御を自律的に遂行します。"
+            "text": "はい。SyncShopは機能別に分離されたマイクロサービス構造の上で、意味ベースの商品検索、最低利益率基準を検証する価格調整、変更前価格への即時復元、統合注文・配送追跡、シーズン別プロモーション運用を支援します。"
           }
         },
         {
           "@type": "Question",
-          "name": "SI・ITプロジェクトの技術者稼働率、実原価ベースの損益、下請代金支払期日を一元管理できますか？",
+          "name": "プロジェクトの要員稼働率、実原価ベースの損益、下請代金の支払期日まで一元管理できますか？",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "はい。SyncOpsが契約請求単価と実投入原価を対比する多次元（要員・プロジェクト・四半期別）損益ピボット分析、技術等級別アサイン日程、4大保証証券の満期、および下請法60日支払期日(D-Day)をリアルタイムで管制し経営リスクを未然に防ぎます。"
+            "text": "はい。SyncOpsが契約金額と実投入原価を対比する要員・プロジェクト・四半期別の損益分析、技術等級別の要員アサイン計画、各種保証証券の満期管理、下請法に基づく60日支払期日（D-Day）を一画面で管理し経営リスクを予防します。"
           }
         },
         {
           "@type": "Question",
-          "name": "ターゲットサイトの構造が頻繁に変更される外部データ収集でも、停止することなく維持できますか？",
+          "name": "対象サイトの画面構造が頻繁に変わる外部Webデータ収集も安定して維持できますか？",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "はい。SyncCrawlの視覚的レンダリング分析エンジンがサイトマークアップの変更を検知し、収集ルールをリアルタイムで自動補正します。アンチボット対策と大規模分散処理により、無停止のデータパイプラインを保証します。"
+            "text": "はい。SyncCrawlがWebサイトの構造変更を検知して抽出ルールを再調整するとともに、対象サイトのrobots.txtなど公開収集ポリシーを遵守しながら広告や不要要素を除去し、構造化データとして収集・整形します。"
           }
         },
         {
           "@type": "Question",
-          "name": "単なる統計グラフの表示にとどまらず、AIが原因分析や実行プランまで提案してくれますか？",
+          "name": "単純な集計グラフにとどまらず、運用データの変動要因や対応案の要約まで確認できますか？",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "はい。従来のBIが過去実績を表示するだけだったのに対し、SyncInsightは社内外のデータを深層クロス分析して異常値の根本原因を特定し、運用者が承認して即座に実行できる具体的なアクションプラン(Action Plan)をレポートとして出力します。"
+            "text": "はい。従来のダッシュボードが過去数値の可視化にとどまるのに対し、SyncInsightは自然言語による照会で社内データを安全な読み取り専用モードで検索し、変動要因の整理と担当者確認用の要約レポートを作成します。"
           }
         },
         {
           "@type": "Question",
-          "name": "社内AIエージェントの本格導入に伴い急増するLLM推論コストはどのように抑制しますか？",
+          "name": "社内AI導入に伴い増加するモデル利用料金はどのように管理しますか？",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "SyncLLMのインテリジェントルーティングがクエリの難易度に応じて軽量モデル(SLM)と高性能モデルを自動振り分けし、セマンティックキャッシングと日次予算上限(Cap)を適用することで、エンタープライズAI運用費を最大60%削減します。"
+            "text": "SyncLLMが照会内容の難易度に応じて適切なモデルへ自動ルーティングし、繰り返される類似照会の応答をセマンティックキャッシュで再利用するとともに、部門別の日次・月次予算上限を統制して不要なトークン消費を抑えます。実際の削減幅は1〜2週間のパイロットで貴社トラフィックをもとに実測します。"
           }
         },
         {
           "@type": "Question",
-          "name": "AIの誤判断によるデータ改ざんや運用事故のリスクはどのように統制されますか？",
+          "name": "システムが任意にデータを書き換えたり運用事故を引き起こすリスクはどう統制しますか？",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "AIがシステムに対して直接書き込みを行えないよう、厳格な承認プロセスを適用しています。AIはまず作業計画書と変更仕様を作成して担当者に提出し、担当管理者のデジタル署名承認が完了した案件のみが実行される「Human-in-the-Loop(人間介入承認)」体制で統制されます。"
+            "text": "重要なシステム変更やデータ構造の修正には、担当者による段階的な承認プロセスを必須としています。変更前後の差分比較と実行計画書を先に提示し、管理者が確認・承認した作業のみが本番環境へ反映されます。"
           }
         },
         {
           "@type": "Question",
-          "name": "異常動作や緊急事態が発生した場合、自動化を即座に停止できますか？",
+          "name": "異常兆候や緊急事態が発生した場合、すべての自動化書き込み処理を即座に停止できますか？",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "はい。管理画面の「ワンクリック・緊急キルスイッチ(Kill-Switch)」または自動閾値検知により、1秒以内に全AIエージェントの書き込み権限を剥奪し、システムを「読み取り専用」へ凍結して二次被害を遮断します。"
+            "text": "はい。管理画面の緊急書き込み遮断スイッチを有効化すると、すべての自動化モジュールの書き込み権限を即座に回収し、システムを安全な読み取り専用モードへ切り替えて追加影響を遮断します。"
           }
         },
         {
           "@type": "Question",
-          "name": "セキュリティ基準の厳しい社内閉域網(オンプレミス)やVPC環境でも外部流出なしで利用できますか？",
+          "name": "セキュリティ規定が厳しい社内閉域網やオンプレミス環境でも外部通信なしで利用できますか？",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "はい。外部インターネットから完全に遮断されたエアギャップ閉域網および社内VPC環境に、コンテナベースで100%隔離デプロイされます。社内ローカルLLMと連携し、企業の機密データやソースコードが外部へ1バイトも流出することはありません。"
+            "text": "はい。外部インターネットから分離された社内専用サーバーやプライベートVPC環境へコンテナ形式で独立配備できます。社内設置型のオープンウェイトモデルと連携することで、外部ネットワーク呼び出しなしに機密データやソースコードを社内網内で処理します。"
           }
         },
         {
           "@type": "Question",
-          "name": "運用中の個人情報(マイナンバー、金融情報など)がAIモデルに学習されたり漏洩する心配はありませんか？",
+          "name": "運用中の顧客個人情報や決済情報などの機微データが外部へ流出したり学習に使われる懸念はありませんか？",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "内蔵のPII検知フィルターが電話番号、口座番号、識別番号などをリアルタイムで検知し、自動マスキング(匿名化)処理を行います。エンタープライズライセンス環境では、お客様の運用データが外部AIの学習に利用されることは一切ありません。"
+            "text": "内蔵の個人情報自動マスキング（非識別化）機能が識別番号・口座番号・連絡先などをリアルタイムで検知し保護します。また、企業顧客の運用データが外部基盤モデルの学習に利用されることは一切ありません。"
           }
         },
         {
           "@type": "Question",
-          "name": "本格導入の前に、自社環境で効果があるかを事前に検証(PoC)することは可能ですか？",
+          "name": "本格導入の前に、自社の実業務環境で効果を検証することはできますか？",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "はい。本格導入前に、代表的な運用業務1〜2件を選定し、約1〜2週間で実効性を検証するPoCプログラムを提供しています。専任エンジニアが実データに基づき、作業削減時間や想定ROIを定量測定いたします。"
+            "text": "はい。本格導入前に代表的な業務1〜2件を選定し、約1〜2週間で実効性を確認する事前検証（パイロット）プログラムを提供しています。専任エンジニアが実環境基準で作業時間やコストの改善効果を定量測定します。"
           }
         },
         {
           "@type": "Question",
-          "name": "導入費用はどのような基準で算出され、投資に対するコスト削減効果はどの程度ですか？",
+          "name": "導入費用の体系はどうなっていますか？必要なモジュールだけを選んで導入できますか？",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "クラウドSaaSサブスクリプションおよび社内構築型(オンプレミス)ライセンスに対応し、自動化対象ノード数やエージェント種別に応じて柔軟なパッケージを提供します。導入企業では反復運用工数の平均60〜80%削減を達成しています。"
+            "text": "クラウドサブスクリプション型および社内サーバー構築型（オンプレミス）に対応しており、一括導入ではなく優先度の高いモジュール1製品から単独導入して段階的に拡張できます。投資対効果の見込みは1〜2週間の事前検証における実測データに基づき算出します。"
           }
         },
         {
           "@type": "Question",
-          "name": "製品の詳細な開発者向けドキュメントやAPI仕様書はどこで確認できますか？",
+          "name": "導入相談や技術サポートはどのように依頼できますか？",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "すべてのソリューションの連携ガイドやAPI仕様、技術ドキュメントは公式ドキュメントセンター doc.empasy.com でご確認いただけます。また、オープンソース貢献やプラグインは公式GitHub(empasy)にて提供しています。"
+            "text": "お問い合わせページ、代表メール（poh@empasy.com）、または代表電話（+82-507-1360-8169）よりご連絡ください。24営業時間以内に担当エンジニアがシステム環境を確認のうえ、最適な導入方針をご案内します。"
           }
         }
       ]
@@ -217,309 +237,313 @@
     </script>
 </head>
 <body>
-
-    <!-- Header Navigation -->
     {{> header_ja }}
 
-    <main class="container" style="padding-top: 150px; min-height: 80vh;">
-        <div class="page-header text-center fade-in-up mb-4">
-            <span class="badge" style="background: rgba(8,145,178,0.1); color: var(--primary-color);">Support &amp; FAQ</span>
-            <h1 class="page-title" style="font-size: clamp(2rem, 6vw, 3.5rem); margin-top: 1rem; color: var(--text-primary);">よくある質問</h1>
-            <p class="page-subtitle" style="margin-top: 1.5rem; font-size: 1.25rem; color: var(--text-secondary); max-width: 800px; margin-left: auto; margin-right: auto;">運用自動化の導入検討時に最も重視される効果、安全統制、セキュリティ、導入手順をまとめました。</p>
+    <main class="container" style="padding-bottom: 72px; min-height: 80vh;">
+        <div class="faq-hero">
+            <p class="ed-eyebrow">サポート · よくある質問</p>
+            <h1>よくある質問</h1>
+            <p>SyncSeries の導入検討時に実務者・意思決定者から多く寄せられる導入効果、承認による安全統制、セキュリティ、導入手順をまとめました。</p>
         </div>
 
         <!-- Category Filter Tabs -->
-        <div class="faq-category-tabs fade-in-up" role="tablist" aria-label="FAQカテゴリーフィルター">
+        <div class="faq-category-tabs" role="tablist" aria-label="FAQカテゴリーフィルター">
             <button type="button" class="faq-category-btn active" data-category="all" role="tab" aria-selected="true">
                 すべて表示 <span class="faq-badge-count">21</span>
             </button>
             <button type="button" class="faq-category-btn" data-category="benefits" role="tab" aria-selected="false">
-                導入効果＆差別化 <span class="faq-badge-count">4</span>
+                導入効果・特長 <span class="faq-badge-count">4</span>
             </button>
             <button type="button" class="faq-category-btn" data-category="solutions" role="tab" aria-selected="false">
-                業務別自動化ソリューション <span class="faq-badge-count">10</span>
+                業務別ソリューション <span class="faq-badge-count">10</span>
             </button>
             <button type="button" class="faq-category-btn" data-category="security" role="tab" aria-selected="false">
-                安全統制＆セキュリティ <span class="faq-badge-count">4</span>
+                安全統制・セキュリティ <span class="faq-badge-count">4</span>
             </button>
             <button type="button" class="faq-category-btn" data-category="enterprise" role="tab" aria-selected="false">
-                導入手順＆費用/PoC <span class="faq-badge-count">3</span>
+                導入手順・費用 <span class="faq-badge-count">3</span>
             </button>
         </div>
 
-        <section class="section" style="padding-top: 1rem;">
-            <div class="container" style="max-width: 850px;">
-                <div class="faq-container">
+        <section style="max-width: 860px; margin: 0 auto;">
+            <div class="faq-container">
 
-                    <!-- Category: Benefits & Differentiation -->
-                    <div class="faq-item" data-category="benefits">
-                        <details>
-                            <summary>
-                                <span class="faq-category-tag tag-benefits">導入効果</span>
-                                <div style="margin-top: 0.2rem;">従来のRPAやマクロ自動化のように、画面が少し変更されるだけで停止してしまう問題は解決されますか？</div>
-                            </summary>
-                            <div class="faq-answer">
-                                解決されます。従来の自動化ツールは固定座標に依存するため、画面改修ごとに停止しがちでした。SyncETAは画面上の文脈と配置を総合的に認識するため、ボタン位置やデザインが変わっても自動で対象を特定し点検を継続できます。
-                            </div>
-                        </details>
-                    </div>
+                <!-- Category: Benefits & Differentiation -->
+                <div class="faq-item" data-category="benefits">
+                    <details open>
+                        <summary>
+                            <span class="faq-category-tag tag-benefits">導入効果</span>
+                            <div style="margin-top: 0.2rem;">従来のマクロや自動化ツールのように、画面が少し変更されるだけで停止してしまう問題は解決されますか？</div>
+                        </summary>
+                        <div class="faq-answer">
+                            従来の自動化ツールは固定座標や内部セレクターに依存するため、軽微な画面改修でも停止し保守負担が大きくなりがちでした。SyncETAは画面のテキストとレイアウト文脈を合わせて解析し対象要素を再探索するとともに、判断が不確実な画面は[確認必要]として分離し担当者による確認を支援します。
+                        </div>
+                    </details>
+                </div>
 
-                    <div class="faq-item" data-category="benefits">
-                        <details>
-                            <summary>
-                                <span class="faq-category-tag tag-benefits">適用範囲</span>
-                                <div style="margin-top: 0.2rem;">自社システムにおいて、どのような運用業務からすぐに自動化できますか？</div>
-                            </summary>
-                            <div class="faq-answer">
-                                リリースごとの回帰テスト・画面崩れ検証(QA)、外部サイトの変動データ収集・DB格納、多言語コンテンツの登録・自動翻訳同期、複数システムの運用ログ分析・日次ブリーフィング作成など、手作業が反復していた中核業務に即座に適用可能です。
-                            </div>
-                        </details>
-                    </div>
+                <div class="faq-item" data-category="benefits">
+                    <details>
+                        <summary>
+                            <span class="faq-category-tag tag-benefits">適用範囲</span>
+                            <div style="margin-top: 0.2rem;">自社システムにおいて、どの運用業務からすぐに適用できますか？</div>
+                        </summary>
+                        <div class="faq-answer">
+                            リリースごとのWeb・アプリ機能点検、外部サイトの公開データの定期収集・整形、多言語Webサイトのコンテンツ登録・翻訳、社内業務データの照会および日次要約レポート作成など、手作業が反復する中核業務からすぐに適用できます。
+                        </div>
+                    </details>
+                </div>
 
-                    <div class="faq-item" data-category="benefits">
-                        <details>
-                            <summary>
-                                <span class="faq-category-tag tag-benefits">業務連携</span>
-                                <div style="margin-top: 0.2rem;">企画・開発・テスト・運用など複数部門が関わる複合業務も自動化できますか？</div>
-                            </summary>
-                            <div class="faq-answer">
-                                はい。単一作業の自動化にとどまらず、企画(SyncCMS)、開発(SyncBoot)、検証(SyncETA)、分析(SyncInsight)の各専門エージェントが標準プロトコル(MCP/A2A)で連携するチーム構成を備えており、部門横断的な運用プロセスを一貫して処理します。
-                            </div>
-                        </details>
-                    </div>
+                <div class="faq-item" data-category="benefits">
+                    <details>
+                        <summary>
+                            <span class="faq-category-tag tag-benefits">部門間連携</span>
+                            <div style="margin-top: 0.2rem;">企画・開発・テスト・運用など複数部門にまたがる複合業務も連携できますか？</div>
+                        </summary>
+                        <div class="faq-answer">
+                            はい。共通基盤の上でWebサイト管理（SyncCMS）、業務システム基盤（SyncBoot）、自動テスト（SyncETA）、データ照会（SyncInsight）が標準インターフェースで連携し、部門間の業務フローを一貫して処理します。
+                        </div>
+                    </details>
+                </div>
 
-                    <div class="faq-item" data-category="benefits">
-                        <details>
-                            <summary>
-                                <span class="faq-category-tag tag-benefits">利便性</span>
-                                <div style="margin-top: 0.2rem;">非エンジニア(運用担当者や企画者)でもコードを書かずに自動化ルールやコンテンツを管理できますか？</div>
-                            </summary>
-                            <div class="faq-answer">
-                                はい。複雑なプログラミング不要で、自然言語プロンプトと直感的な管理コンソールを通じて業務ルールの設定や画面コンテンツの編集が可能です。変更内容はリアルタイムプレビューで即座に確認できます。
-                            </div>
-                        </details>
-                    </div>
+                <div class="faq-item" data-category="benefits">
+                    <details>
+                        <summary>
+                            <span class="faq-category-tag tag-benefits">操作性</span>
+                            <div style="margin-top: 0.2rem;">非エンジニア（運用担当者・企画者）でもコードを書かずに業務ルールやコンテンツを管理できますか？</div>
+                        </summary>
+                        <div class="faq-answer">
+                            はい。プログラミング不要で、整理された管理画面と自然言語入力を通じて業務ルールの設定やWebページの編集が可能であり、変更内容はリアルタイムプレビューで即座に確認できます。
+                        </div>
+                    </details>
+                </div>
 
-                    <!-- Category: Solutions by Domain -->
-                    <div class="faq-item" data-category="solutions">
-                        <details>
-                            <summary>
-                                <span class="faq-category-tag tag-solutions">品質検証 (QA)</span>
-                                <div style="margin-top: 0.2rem;">リリースごとに繰り返される回帰テストやレイアウト崩れ点検を無人化できますか？</div>
-                            </summary>
-                            <div class="faq-answer">
-                                はい。SyncETAを利用することで、マウス操作の録画や既存のエクセルテストケースを取り込むだけで自動化シナリオを生成・無人実行できます。UI変更時もセレクター自動修復(Self-Healing)機能が作動し、スクリプト修正工数を80%以上削減します。
-                            </div>
-                        </details>
-                    </div>
+                <!-- Category: Solutions by Domain -->
+                <div class="faq-item" data-category="solutions">
+                    <details>
+                        <summary>
+                            <span class="faq-category-tag tag-solutions">自動テスト</span>
+                            <div style="margin-top: 0.2rem;">リリースごとに繰り返される機能点検や画面崩れの確認を自動化できますか？</div>
+                        </summary>
+                        <div class="faq-answer">
+                            はい。SyncETAではマウス操作の録画や既存のExcel点検表をもとに自動テストを構成・実行できます。画面デザインが変更されてもテキスト・レイアウト文脈に基づく再探索でスクリプト修正負担を軽減し、具体的な工数削減幅は1〜2週間のパイロット検証で実測します。
+                        </div>
+                    </details>
+                </div>
 
-                    <div class="faq-item" data-category="solutions">
-                        <details>
-                            <summary>
-                                <span class="faq-category-tag tag-solutions">バックオフィスコア・ローコード</span>
-                                <div style="margin-top: 0.2rem;">社内バックオフィスの新規構築やレガシーシステムの刷新時に、開発期間をどの程度短縮できますか？</div>
-                            </summary>
-                            <div class="faq-answer">
-                                SyncBootは組織図・ロール・メニュー・ボタン単位の動的RBAC権限、多段階電子決裁ウィザード、経営実績レポートなど71種の標準業務画面を標準内蔵しており、ローコードCRUD・サーバーAPI自動生成とSaga補償トランザクション復旧により開発工数とコストを劇的に削減します。
-                            </div>
-                        </details>
-                    </div>
+                <div class="faq-item" data-category="solutions">
+                    <details>
+                        <summary>
+                            <span class="faq-category-tag tag-solutions">業務システム基盤</span>
+                            <div style="margin-top: 0.2rem;">社内管理システムの新規構築や老朽システムの刷新において、開発期間をどのように短縮できますか？</div>
+                        </summary>
+                        <div class="faq-answer">
+                            SyncBootは組織図・役職別のメニュー・ボタン権限管理、多段階電子決裁、経営実績レポートなど71種の標準業務画面を備えています。新規画面や連携APIを標準構造で迅速に構成し、エラー発生時には直前の状態へ自動復旧することで構築期間と保守負担を軽減します。
+                        </div>
+                    </details>
+                </div>
 
-                    <div class="faq-item" data-category="solutions">
-                        <details>
-                            <summary>
-                                <span class="faq-category-tag tag-solutions">APIセキュリティゲートウェイ</span>
-                                <div style="margin-top: 0.2rem;">未登録のシャドーAPIやインジェクション攻撃、個人情報流出脅威はどのように防御できますか？</div>
-                            </summary>
-                            <div class="faq-answer">
-                                SyncAPIMがリアルタイムトラフィックから仕様書外のシャドーAPIを自動検出・隔離し、構文トークン指紋(AST Fingerprint)とMITRE攻撃技法マッチングによってSQLi/XSSやプロンプト脱獄試行をミリ秒単位で遮断、さらに個人情報を自動マスキングします。
-                            </div>
-                        </details>
-                    </div>
+                <div class="faq-item" data-category="solutions">
+                    <details>
+                        <summary>
+                            <span class="faq-category-tag tag-solutions">連携セキュリティ</span>
+                            <div style="margin-top: 0.2rem;">仕様書にない未登録の連携経路や異常な大量呼び出し、個人情報漏洩リスクにはどう対処しますか？</div>
+                        </summary>
+                        <div class="faq-answer">
+                            SyncAPIMがリアルタイム通信ログを点検して仕様書から漏れた未登録APIを検知・隔離し、異常な攻撃リクエストを遮断するとともに、応答データに含まれる機微な個人情報を自動でマスキング（非識別化）します。
+                        </div>
+                    </details>
+                </div>
 
-                    <div class="faq-item" data-category="solutions">
-                        <details>
-                            <summary>
-                                <span class="faq-category-tag tag-solutions">グローバル脅威インテリジェンス</span>
-                                <div style="margin-top: 0.2rem;">新たに公開されるグローバルセキュリティ脆弱性(CVE)に社内システムが影響を受けるか即座に確認・防御できますか？</div>
-                            </summary>
-                            <div class="faq-answer">
-                                はい。SyncWatchがOSV.dev、CISA KEV、NVD、KISAなど8大グローバル脅威チャネルを24時間収集・正規化して全社SBOMと即座に照合し、コード監査ルール(SyncVerse)とAPIゲートウェイ防御ポリシー(SyncAPIM)へデュアルコンパイルして無停止配備します。
-                            </div>
-                        </details>
-                    </div>
+                <div class="faq-item" data-category="solutions">
+                    <details>
+                        <summary>
+                            <span class="faq-category-tag tag-solutions">セキュリティ脅威管理</span>
+                            <div style="margin-top: 0.2rem;">新たに公開されるセキュリティ脆弱性に自社システムが該当するか即座に確認し対策できますか？</div>
+                        </summary>
+                        <div class="faq-answer">
+                            はい。SyncWatchが国内外の主要セキュリティ機関による脆弱性公表情報を24時間収集し、社内のソフトウェア資産一覧（SBOM）と照合します。影響が確認された項目は開発監査ルール（SyncVerse）とリアルタイム遮断ポリシー（SyncAPIM）へ整理し、サービス停止なしで反映できます。
+                        </div>
+                    </details>
+                </div>
 
-                    <div class="faq-item" data-category="solutions">
-                        <details>
-                            <summary>
-                                <span class="faq-category-tag tag-solutions">多言語Web・安全検閲</span>
-                                <div style="margin-top: 0.2rem;">グローバル多言語Webサイト運用において、コンテンツ作成・自動翻訳・法令コンプライアンス検閲を自動化できますか？</div>
-                            </summary>
-                            <div class="faq-answer">
-                                はい。SyncCMSがAI下書き生成から公開前の本文・添付ファイルにおける広告規制禁止語および個人情報リスクの自動検閲、ブランド用語集に基づく6ヶ国語自動翻訳、マルチサイト無停止配信までを一貫して処理します。
-                            </div>
-                        </details>
-                    </div>
+                <div class="faq-item" data-category="solutions">
+                    <details>
+                        <summary>
+                            <span class="faq-category-tag tag-solutions">Web・多言語管理</span>
+                            <div style="margin-top: 0.2rem;">多言語Webサイト運用におけるコンテンツ作成・翻訳・広告法規チェックを一元管理できますか？</div>
+                        </summary>
+                        <div class="faq-answer">
+                            はい。SyncCMSは原稿の下書き作成から、公開前の本文・添付ファイルに対する広告規制禁止語および個人情報露出リスクの自動点検、ブランド用語集を維持した6ヶ国語（日・韓・英・中・独・西）翻訳、マルチサイト同時公開までを一貫して支援します。
+                        </div>
+                    </details>
+                </div>
 
-                    <div class="faq-item" data-category="solutions">
-                        <details>
-                            <summary>
-                                <span class="faq-category-tag tag-solutions">自律型コマース運用</span>
-                                <div style="margin-top: 0.2rem;">ECサイトの大規模商品カタログ管理や競合価格に応じたダイナミックプライシングもAIが自律処理しますか？</div>
-                            </summary>
-                            <div class="faq-answer">
-                                はい。SyncShopは分散マイクロサービス(MSA)とPostgreSQL 18.6 pgvectorセマンティック検索を基盤に、商品カタログ整備、利益率保護ダイナミックプライシング、統合注文・配送追跡、およびタイムセールプロモーション制御を自律的に遂行します。
-                            </div>
-                        </details>
-                    </div>
+                <div class="faq-item" data-category="solutions">
+                    <details>
+                        <summary>
+                            <span class="faq-category-tag tag-solutions">EC運営</span>
+                            <div style="margin-top: 0.2rem;">ECサイトの大規模商品カタログ管理や利益率を保護する価格運用にも対応していますか？</div>
+                        </summary>
+                        <div class="faq-answer">
+                            はい。SyncShopは機能別に分離されたマイクロサービス構造の上で、意味ベースの商品検索、最低利益率基準を検証する価格調整、変更前価格への即時復元、統合注文・配送追跡、シーズン別プロモーション運用を支援します。
+                        </div>
+                    </details>
+                </div>
 
-                    <div class="faq-item" data-category="solutions">
-                        <details>
-                            <summary>
-                                <span class="faq-category-tag tag-solutions">SI事業損益・下請法管制</span>
-                                <div style="margin-top: 0.2rem;">SI・ITプロジェクトの技術者稼働率、実原価ベースの損益、下請代金支払期日を一元管理できますか？</div>
-                            </summary>
-                            <div class="faq-answer">
-                                はい。SyncOpsが契約請求単価と実投入原価を対比する多次元（要員・プロジェクト・四半期別）損益ピボット分析、技術等級別アサイン日程、4大保証証券の満期、および下請法60日支払期日(D-Day)をリアルタイムで管制し経営リスクを未然に防ぎます。
-                            </div>
-                        </details>
-                    </div>
+                <div class="faq-item" data-category="solutions">
+                    <details>
+                        <summary>
+                            <span class="faq-category-tag tag-solutions">案件損益・下請法管理</span>
+                            <div style="margin-top: 0.2rem;">プロジェクトの要員稼働率、実原価ベースの損益、下請代金の支払期日まで一元管理できますか？</div>
+                        </summary>
+                        <div class="faq-answer">
+                            はい。SyncOpsが契約金額と実投入原価を対比する要員・プロジェクト・四半期別の損益分析、技術等級別の要員アサイン計画、各種保証証券の満期管理、下請法に基づく60日支払期日（D-Day）を一画面で管理し経営リスクを予防します。
+                        </div>
+                    </details>
+                </div>
 
-                    <div class="faq-item" data-category="solutions">
-                        <details>
-                            <summary>
-                                <span class="faq-category-tag tag-solutions">データ収集 (Data Pipeline)</span>
-                                <div style="margin-top: 0.2rem;">ターゲットサイトの構造が頻繁に変更される外部データ収集でも、停止することなく維持できますか？</div>
-                            </summary>
-                            <div class="faq-answer">
-                                はい。SyncCrawlの視覚的レンダリング分析エンジンがサイトマークアップの変更を検知し、収集ルールをリアルタイムで自動補正します。アンチボット対策と大規模分散処理により、無停止のデータパイプラインを保証します。
-                            </div>
-                        </details>
-                    </div>
+                <div class="faq-item" data-category="solutions">
+                    <details>
+                        <summary>
+                            <span class="faq-category-tag tag-solutions">データ収集・整形</span>
+                            <div style="margin-top: 0.2rem;">対象サイトの画面構造が頻繁に変わる外部Webデータ収集も安定して維持できますか？</div>
+                        </summary>
+                        <div class="faq-answer">
+                            はい。SyncCrawlがWebサイトの構造変更を検知して抽出ルールを再調整するとともに、対象サイトのrobots.txtなど公開収集ポリシーを遵守しながら広告や不要要素を除去し、構造化データとして収集・整形します。
+                        </div>
+                    </details>
+                </div>
 
-                    <div class="faq-item" data-category="solutions">
-                        <details>
-                            <summary>
-                                <span class="faq-category-tag tag-solutions">意思決定分析 (BI)</span>
-                                <div style="margin-top: 0.2rem;">単なる統計グラフの表示にとどまらず、AIが原因分析や実行プランまで提案してくれますか？</div>
-                            </summary>
-                            <div class="faq-answer">
-                                はい。従来のBIが過去実績を表示するだけだったのに対し、SyncInsightは社内外のデータを深層クロス分析して異常値の根本原因を特定し、運用者が承認して即座に実行できる具体的なアクションプラン(Action Plan)をレポートとして出力します。
-                            </div>
-                        </details>
-                    </div>
+                <div class="faq-item" data-category="solutions">
+                    <details>
+                        <summary>
+                            <span class="faq-category-tag tag-solutions">データ照会・分析</span>
+                            <div style="margin-top: 0.2rem;">単純な集計グラフにとどまらず、運用データの変動要因や対応案の要約まで確認できますか？</div>
+                        </summary>
+                        <div class="faq-answer">
+                            はい。従来のダッシュボードが過去数値の可視化にとどまるのに対し、SyncInsightは自然言語による照会で社内データを安全な読み取り専用モードで検索し、変動要因の整理と担当者確認用の要約レポートを作成します。
+                        </div>
+                    </details>
+                </div>
 
-                    <div class="faq-item" data-category="solutions">
-                        <details>
-                            <summary>
-                                <span class="faq-category-tag tag-solutions">コスト最適化 (FinOps)</span>
-                                <div style="margin-top: 0.2rem;">社内AIエージェントの本格導入に伴い急増するLLM推論コストはどのように抑制しますか？</div>
-                            </summary>
-                            <div class="faq-answer">
-                                SyncLLMのインテリジェントルーティングがクエリの難易度に応じて軽量モデル(SLM)と高性能モデルを自動振り分けし、セマンティックキャッシングと日次予算上限(Cap)を適用することで、エンタープライズAI運用費を最大60%削減します。
-                            </div>
-                        </details>
-                    </div>
+                <div class="faq-item" data-category="solutions">
+                    <details>
+                        <summary>
+                            <span class="faq-category-tag tag-solutions">AIコスト・予算管理</span>
+                            <div style="margin-top: 0.2rem;">社内AI導入に伴い増加するモデル利用料金はどのように管理しますか？</div>
+                        </summary>
+                        <div class="faq-answer">
+                            SyncLLMが照会内容の難易度に応じて適切なモデルへ自動ルーティングし、繰り返される類似照会の応答をセマンティックキャッシュで再利用するとともに、部門別の日次・月次予算上限を統制して不要なトークン消費を抑えます。実際の削減幅は1〜2週間のパイロットで貴社トラフィックをもとに実測します。
+                        </div>
+                    </details>
+                </div>
 
-                    <!-- Category: Safety & Security -->
-                    <div class="faq-item" data-category="security">
-                        <details>
-                            <summary>
-                                <span class="faq-category-tag tag-security">リスク統制</span>
-                                <div style="margin-top: 0.2rem;">AIの誤判断によるデータ改ざんや運用事故のリスクはどのように統制されますか？</div>
-                            </summary>
-                            <div class="faq-answer">
-                                AIがシステムに対して直接書き込みを行えないよう、厳格な承認プロセスを適用しています。AIはまず作業計画書と変更仕様を作成して担当者に提出し、担当管理者のデジタル署名承認が完了した案件のみが実行される「Human-in-the-Loop(人間介入承認)」体制で統制されます。
-                            </div>
-                        </details>
-                    </div>
+                <!-- Category: Safety & Security -->
+                <div class="faq-item" data-category="security">
+                    <details>
+                        <summary>
+                            <span class="faq-category-tag tag-security">管理者承認</span>
+                            <div style="margin-top: 0.2rem;">システムが任意にデータを書き換えたり運用事故を引き起こすリスクはどう統制しますか？</div>
+                        </summary>
+                        <div class="faq-answer">
+                            重要なシステム変更やデータ構造の修正には、担当者による段階的な承認プロセスを必須としています。変更前後の差分比較と実行計画書を先に提示し、管理者が確認・承認した作業のみが本番環境へ反映されます。
+                        </div>
+                    </details>
+                </div>
 
-                    <div class="faq-item" data-category="security">
-                        <details>
-                            <summary>
-                                <span class="faq-category-tag tag-security">緊急遮断</span>
-                                <div style="margin-top: 0.2rem;">異常動作や緊急事態が発生した場合、自動化を即座に停止できますか？</div>
-                            </summary>
-                            <div class="faq-answer">
-                                はい。管理画面の「ワンクリック・緊急キルスイッチ(Kill-Switch)」または自動閾値検知により、1秒以内に全AIエージェントの書き込み権限を剥奪し、システムを「読み取り専用」へ凍結して二次被害を遮断します。
-                            </div>
-                        </details>
-                    </div>
+                <div class="faq-item" data-category="security">
+                    <details>
+                        <summary>
+                            <span class="faq-category-tag tag-security">緊急遮断</span>
+                            <div style="margin-top: 0.2rem;">異常兆候や緊急事態が発生した場合、すべての自動化書き込み処理を即座に停止できますか？</div>
+                        </summary>
+                        <div class="faq-answer">
+                            はい。管理画面の緊急書き込み遮断スイッチを有効化すると、すべての自動化モジュールの書き込み権限を即座に回収し、システムを安全な読み取り専用モードへ切り替えて追加影響を遮断します。
+                        </div>
+                    </details>
+                </div>
 
-                    <div class="faq-item" data-category="security">
-                        <details>
-                            <summary>
-                                <span class="faq-category-tag tag-security">閉域網デプロイ</span>
-                                <div style="margin-top: 0.2rem;">セキュリティ基準の厳しい社内閉域網(オンプレミス)やVPC環境でも外部流出なしで利用できますか？</div>
-                            </summary>
-                            <div class="faq-answer">
-                                はい。外部インターネットから完全に遮断されたエアギャップ閉域網および社内VPC環境に、コンテナベースで100%隔離デプロイされます。社内ローカルLLMと連携し、企業の機密データやソースコードが外部へ1バイトも流出することはありません。
-                            </div>
-                        </details>
-                    </div>
+                <div class="faq-item" data-category="security">
+                    <details>
+                        <summary>
+                            <span class="faq-category-tag tag-security">閉域網・オンプレミス</span>
+                            <div style="margin-top: 0.2rem;">セキュリティ規定が厳しい社内閉域網やオンプレミス環境でも外部通信なしで利用できますか？</div>
+                        </summary>
+                        <div class="faq-answer">
+                            はい。外部インターネットから分離された社内専用サーバーやプライベートVPC環境へコンテナ形式で独立配備できます。社内設置型のオープンウェイトモデルと連携することで、外部ネットワーク呼び出しなしに機密データやソースコードを社内網内で処理します。
+                        </div>
+                    </details>
+                </div>
 
-                    <div class="faq-item" data-category="security">
-                        <details>
-                            <summary>
-                                <span class="faq-category-tag tag-security">個人情報保護</span>
-                                <div style="margin-top: 0.2rem;">運用中の個人情報(マイナンバー、金融情報など)がAIモデルに学習されたり漏洩する心配はありませんか？</div>
-                            </summary>
-                            <div class="faq-answer">
-                                内蔵のPII検知フィルターが電話番号、口座番号、識別番号などをリアルタイムで検知し、自動マスキング(匿名化)処理を行います。エンタープライズライセンス環境では、お客様の運用データが外部AIの学習に利用されることは一切ありません。
-                            </div>
-                        </details>
-                    </div>
+                <div class="faq-item" data-category="security">
+                    <details>
+                        <summary>
+                            <span class="faq-category-tag tag-security">個人情報保護</span>
+                            <div style="margin-top: 0.2rem;">運用中の顧客個人情報や決済情報などの機微データが外部へ流出したり学習に使われる懸念はありませんか？</div>
+                        </summary>
+                        <div class="faq-answer">
+                            内蔵の個人情報自動マスキング（非識別化）機能が識別番号・口座番号・連絡先などをリアルタイムで検知し保護します。また、企業顧客の運用データが外部基盤モデルの学習に利用されることは一切ありません。
+                        </div>
+                    </details>
+                </div>
 
-                    <!-- Category: Enterprise & Licensing -->
-                    <div class="faq-item" data-category="enterprise">
-                        <details>
-                            <summary>
-                                <span class="faq-category-tag tag-enterprise">事前検証 (PoC)</span>
-                                <div style="margin-top: 0.2rem;">本格導入の前に、自社環境で効果があるかを事前に検証(PoC)することは可能ですか？</div>
-                            </summary>
-                            <div class="faq-answer">
-                                はい。本格導入前に、代表的な運用業務1〜2件を選定し、約1〜2週間で実効性を検証するPoCプログラムを提供しています。専任エンジニアが実データに基づき、作業削減時間や想定ROIを定量測定いたします。
-                            </div>
-                        </details>
-                    </div>
+                <!-- Category: Enterprise & Licensing -->
+                <div class="faq-item" data-category="enterprise">
+                    <details>
+                        <summary>
+                            <span class="faq-category-tag tag-enterprise">事前検証 (PoC)</span>
+                            <div style="margin-top: 0.2rem;">本格導入の前に、自社の実業務環境で効果を検証することはできますか？</div>
+                        </summary>
+                        <div class="faq-answer">
+                            はい。本格導入前に代表的な業務1〜2件を選定し、約1〜2週間で実効性を確認する事前検証（パイロット）プログラムを提供しています。専任エンジニアが実環境基準で作業時間やコストの改善効果を定量測定します。
+                        </div>
+                    </details>
+                </div>
 
-                    <div class="faq-item" data-category="enterprise">
-                        <details>
-                            <summary>
-                                <span class="faq-category-tag tag-enterprise">ライセンス＆ROI</span>
-                                <div style="margin-top: 0.2rem;">導入費用はどのような基準で算出され、投資に対するコスト削減効果はどの程度ですか？</div>
-                            </summary>
-                            <div class="faq-answer">
-                                クラウドSaaSサブスクリプションおよび社内構築型(オンプレミス)ライセンスに対応し、自動化対象ノード数やエージェント種別に応じて柔軟なパッケージを提供します。導入企業では反復運用工数の平均60〜80%削減を達成しています。
-                            </div>
-                        </details>
-                    </div>
+                <div class="faq-item" data-category="enterprise">
+                    <details>
+                        <summary>
+                            <span class="faq-category-tag tag-enterprise">導入方式・費用</span>
+                            <div style="margin-top: 0.2rem;">導入費用の体系はどうなっていますか？必要なモジュールだけを選んで導入できますか？</div>
+                        </summary>
+                        <div class="faq-answer">
+                            クラウドサブスクリプション型および社内サーバー構築型（オンプレミス）に対応しており、一括導入ではなく優先度の高いモジュール1製品から単独導入して段階的に拡張できます。投資対効果の見込みは1〜2週間の事前検証における実測データに基づき算出します。
+                        </div>
+                    </details>
+                </div>
 
-                    <div class="faq-item" data-category="enterprise">
-                        <details>
-                            <summary>
-                                <span class="faq-category-tag tag-enterprise">ドキュメント＆API</span>
-                                <div style="margin-top: 0.2rem;">製品の詳細な開発者向けドキュメントやAPI仕様書はどこで確認できますか？</div>
-                            </summary>
-                            <div class="faq-answer">
-                                すべてのソリューションの連携ガイドやAPI仕様、技術ドキュメントは公式ドキュメントセンター <a href="https://doc.empasy.com/ja/" target="_blank" style="color:var(--primary-color); text-decoration:underline;">doc.empasy.com</a> でご確認いただけます。また、オープンソース貢献やプラグインは公式GitHub(empasy)にて提供しています。
-                            </div>
-                        </details>
-                    </div>
+                <div class="faq-item" data-category="enterprise">
+                    <details>
+                        <summary>
+                            <span class="faq-category-tag tag-enterprise">導入相談</span>
+                            <div style="margin-top: 0.2rem;">導入相談や技術サポートはどのように依頼できますか？</div>
+                        </summary>
+                        <div class="faq-answer">
+                            お問い合わせページ、代表メール（<a href="mailto:poh@empasy.com" style="color: #0e7490; text-decoration: underline;">poh@empasy.com</a>）、または代表電話（+82-507-1360-8169）よりご連絡ください。24営業時間以内に担当エンジニアがシステム環境を確認のうえ、最適な導入方針をご案内します。
+                        </div>
+                    </details>
+                </div>
 
+            </div>
+
+            <!-- Visible Bottom Callout (Technical Docs + Sales Contact) -->
+            <div class="ed-doc-callout" style="margin-top: 40px;">
+                <div>
+                    <p><strong>詳細な技術仕様や導入相談が必要ですか？</strong><br>システム構成や導入手順は公式技術ドキュメントでご確認いただけます。導入に関するご相談は専任チームまでお問い合わせください。</p>
+                </div>
+                <div style="display: flex; gap: 10px; flex-wrap: wrap;">
+                    <a href="https://doc.empasy.com/ja/" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-sm" style="color: #0f172a !important; text-decoration: none;">技術ドキュメント &#8599;</a>
+                    <a href="/ja/pages/contact.html" class="btn btn-primary btn-sm" style="color: #ffffff !important; text-decoration: none;">導入のお問い合わせ</a>
                 </div>
             </div>
         </section>
     </main>
 
-    <!-- Footer -->
     {{> footer_ja }}
 
-    <!-- Scripts -->
     <script type="module" src="/assets/js/i18n.js"></script>
     <script type="module" src="/assets/js/main.js"></script>
     <script>
-        // Category Filter Tab Logic
         (function initFaqTabs() {
             const tabs = document.querySelectorAll('.faq-category-btn');
             const items = document.querySelectorAll('.faq-item');

@@ -137,22 +137,22 @@
     <li><a href="#sec-1">1. 分断されたツールをつなぐ文脈連携（MCP標準）</a></li>
     <li><a href="#sec-2">2. 段階別承認を組み込んだ協業開発サイクル：SyncVerse</a></li>
     <li><a href="#sec-3">3. 社内セキュリティ境界を守る意思決定支援：SyncInsight</a></li>
-    <li><a href="#sec-4">4. これからの企業ソフトウェアのあり方</a></li>
+    <li><a href="#sec-4">4. 段階的導入と運用拡張の戦略</a></li>
   </ol>
 </nav>
-<p>企業ソフトウェアのアーキテクチャは、単体システムや個別スクリプトの寄せ集めから、専門モジュール同士が文脈を共有しながら協調する段階へと進化しています。Empasyは創業以来掲げる<strong>「Boon to Business by Agility（俊敏性によるビジネス価値の最大化）」</strong>の理念のもと、技術的な煩雑さを取り除き、現場が本質的な判断に集中できる実務ソフトウェアを提供してきました。</p>
+<p>企業ソフトウェアのアーキテクチャは、単体システムや個別スクリプトの寄せ集めから、専門モジュール同士が文脈を共有しながら協調する段階へと進化しています。Empasyは実務に根ざした俊敏性と責任ある承認ガバナンスの理念のもと、技術的な煩雑さを取り除き、現場が本質的な判断に集中できる実務ソフトウェアを提供してきました。</p>
 <p>2026年、Empasyは4つの中核業務領域と7つの目的別拡張モジュールで構成される<strong>SyncSeries エコシステム</strong>を共通基盤上で統合し、反復業務の自動化と担当者による厳格な承認統制を両立する運用基盤をさらに強化します。</p>
 
 <h2 id="sec-1">1. 分断されたツールをつなぐ文脈連携（MCP標準）</h2>
 <p>開発支援、Webサイト管理、テスト自動化、セキュリティ監視を別々のツールで導入すると、ツール間の文脈が途切れ、担当者がチャットや表計算ソフトで手作業の転記を繰り返す課題が生じます。</p>
 <p>Empasyはオープン標準の<strong>MCP（Model Context Protocol）</strong>と共通A2A認証を全製品に採用しました。認証・権限・監査基盤を共有しているため、まずは優先度の高い1領域から小さく導入し、将来的に他領域を接続する際の統合作業を最小限に抑えられます。</p>
 <ul>
-  <li><strong>4つの中核業務領域：</strong>協業・承認管制（<strong>SyncVerse</strong>）、クリック記録による画面自動点検（<strong>SyncETA</strong>）、標準社内業務システム基盤（<strong>SyncBoot</strong>）、多言語Webサイト統合管理（<strong>SyncCMS</strong>）</li>
+  <li><strong>4つの中核業務領域：</strong>協業・承認管理（<strong>SyncVerse</strong>）、クリック記録による画面自動点検（<strong>SyncETA</strong>）、標準社内業務システム基盤（<strong>SyncBoot</strong>）、多言語Webサイト統合管理（<strong>SyncCMS</strong>）</li>
   <li><strong>7つの目的別拡張モジュール：</strong>社内閉域データ照会（<strong>SyncInsight</strong>）、AI費用・個人情報統制（<strong>SyncLLM</strong>）、公開Webデータ自動収集（<strong>SyncCrawl</strong>）、利益率保護EC運営（<strong>SyncShop</strong>）、案件損益・下請法期限管理（<strong>SyncOps</strong>）、APIセキュリティ・eBPF防御（<strong>SyncAPIM</strong>）、グローバル脆弱性ルール配信（<strong>SyncWatch</strong>）</li>
 </ul>
 
 <h2 id="sec-2">2. 段階別承認を組み込んだ協業開発サイクル：SyncVerse</h2>
-<p>2026年ロードマップの中核を担う<strong>SyncVerse</strong>は、現場要件の整理から仕様策定、実装依頼、自動検証、担当者承認までを一貫して追跡できる管制ハブです。未検証の自動反映ではなく、<strong>5-Step Spec Studio</strong>と<strong>多段階承認（Multi-Party HITL）</strong>を組み合わせることで、企業現場で安心して運用できる変更ガバナンスを実現します。</p>
+<p>2026年ロードマップの中核を担う<strong>SyncVerse</strong>は、現場要件の整理から仕様策定、実装依頼、自動検証、担当者承認までを一貫して追跡できる管理ハブです。未検証の自動反映ではなく、<strong>5-Step Spec Studio</strong>と<strong>多段階承認（Multi-Party HITL）</strong>を組み合わせることで、企業現場で安心して運用できる変更ガバナンスを実現します。</p>
 
 <div class="modern-pipeline">
   <div class="pipeline-step">
@@ -184,11 +184,11 @@
 
 <h2 id="sec-3">3. 社内セキュリティ境界を守る意思決定支援：SyncInsight</h2>
 <p>最上位レイヤーには、社内サーバーや閉域ネットワーク内で稼働する<strong>SyncInsight</strong>を配置しています。社内業務データと<strong>SyncCrawl</strong>が整形した外部市場情報を、<strong>ハイブリッドRAG（<code>pgvector</code> + BM25 + ナレッジグラフ）</strong>および<strong>読み取り専用 NL2SQL ファイアウォール</strong>で安全に横断分析します。</p>
-<p>経営層や現場担当者が日常の言葉で質問するだけで、機密データを外部クラウドに送信することなく表・グラフ・要因要約を取得でき、承認された改善施策はそのまま<strong>SyncVerse</strong>の実行フローへ連携できます。</p>
+<p>経営層や現場担当者が自然言語で質問するだけで、機密データを外部クラウドに送信することなく表・グラフ・要因要約を取得でき、承認された改善施策はそのまま<strong>SyncVerse</strong>の実行フローへ連携できます。</p>
 
-<h2 id="sec-4">4. これからの企業ソフトウェアのあり方</h2>
+<h2 id="sec-4">4. 段階的導入と運用拡張の戦略</h2>
 <p>Empasyが目指す2026年のソフトウェアは、人を排除する自動化ではありません。手作業の確認や転記、定型テストの負担をシステムが肩代わりすることで、エンジニアと事業担当者がより質の高い設計と責任ある判断に専念できる環境を整えることです。</p>
-<p><strong>「Boon to Business by Agility」</strong> — まずは最も負担の大きい1業務から1〜2週間のパイロットで効果を確かめ、安全かつ着実に拡張していく導入プロセスをご支援します。</p>
+<p>まずは最も負担の大きい1業務から1〜2週間のパイロットで効果を実測し、安全かつ着実に拡張していく導入プロセスをご支援します。</p>
                 </div>
             </details>
 

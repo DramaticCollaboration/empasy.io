@@ -16,17 +16,17 @@
     'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
     })(window,document,'script','dataLayer','GTM-KPMTVVXN');</script>
     <!-- End Google Tag Manager -->
-    <title>Frequently Asked Questions (FAQ) | Empasy Autonomous Operations Platform</title>
-    <meta name="description" content="Frequently asked questions about Empasy's autonomous operations platform, ROI, differences from legacy RPA, human-in-the-loop safety governance, air-gapped deployment, and PoC onboarding.">
-    <meta name="keywords" content="Enterprise Autonomous Operations, AI Operations Automation, FAQ, Frequently Asked Questions, RPA Replacement, SyncVerse, SyncETA, SyncBoot, On-Premise AI, Air-Gapped Deployment, PoC">
+    <title>Frequently Asked Questions (FAQ) | Empasy</title>
+    <meta name="description" content="Frequently asked questions about Empasy SyncSeries enterprise software, human-in-the-loop approval safeguards, on-premises deployment, and 1-2 week pilot validation.">
+    <meta name="keywords" content="Empasy, FAQ, SyncSeries, SyncVerse, SyncETA, SyncBoot, SyncCMS, On-Premises Deployment, Pilot Validation, Enterprise Software">
     <meta property="og:title" content="Frequently Asked Questions (FAQ) | Empasy">
-    <meta property="og:description" content="Explore key answers regarding operational automation ROI, safety governance, air-gapped security, and enterprise onboarding.">
+    <meta property="og:description" content="Key answers for engineering leaders and decision-makers on SyncSeries adoption, safety controls, on-premises security, and pilot evaluation.">
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://empasy.io/en/pages/faq.html">
     <meta property="og:image" content="https://empasy.io/empasy-logo.png">
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="author" content="Empasy">
+    <meta name="author" content="Empasy Inc.">
     <meta name="robots" content="index, follow">
     <meta name="geo.region" content="KR-11">
     <meta name="geo.placename" content="Seoul">
@@ -39,6 +39,26 @@
     <link rel="stylesheet" as="style" crossorigin href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable.min.css">
     <link rel="stylesheet" href="../../assets/css/style.css">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        .faq-hero {
+            padding: 108px 0 28px;
+            text-align: center;
+        }
+        .faq-hero h1 {
+            font-size: clamp(2rem, 4.5vw, 2.8rem);
+            font-weight: 700;
+            color: #0f172a;
+            margin: 10px 0 12px;
+            letter-spacing: -0.025em;
+        }
+        .faq-hero p {
+            font-size: 1.05rem;
+            color: #475569;
+            max-width: 680px;
+            margin: 0 auto;
+            line-height: 1.7;
+        }
+    </style>
     <script type="application/ld+json">
     {
       "@context": "https://schema.org",
@@ -46,170 +66,170 @@
       "mainEntity": [
         {
           "@type": "Question",
-          "name": "Does Empasy solve the brittle breakage problem seen in legacy RPA when UI layouts change?",
+          "name": "Does SyncETA solve the issue where minor UI changes break macro or test scripts?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes. Traditional automation breaks whenever screen positions change. SyncETA understands visible screen context and element meaning, adapting automatically even when layouts or button designs are updated."
+            "text": "Legacy automation relies on fixed coordinates or brittle internal selectors, causing frequent script failures after minor layout changes. SyncETA analyzes visible text and layout context together to relocate target elements, and explicitly separates uncertain screens into a [Needs Review] status for human verification."
           }
         },
         {
           "@type": "Question",
-          "name": "Which operational tasks in our organization can we automate first?",
+          "name": "Which operational workflows can we adopt first in our existing environment?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "You can immediately automate routine, error-prone workflows including release regression testing (QA), recurring web data extraction and pipeline sync, multilingual product content localization, and cross-system operational log analysis with daily briefing synthesis."
+            "text": "You can start immediately with high-repetition workflows such as pre-release web and app functional verification, scheduled collection and structuring of public web data, multilingual website publishing and translation, and internal read-only data querying and daily summary reporting."
           }
         },
         {
           "@type": "Question",
-          "name": "Can complex workflows spanning planning, development, QA, and operations be automated?",
+          "name": "Can SyncSeries connect cross-functional workflows across planning, development, QA, and operations?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes. Rather than automating isolated tasks, Empasy deploys specialized agents (SyncCMS for planning, SyncBoot for development, SyncETA for QA, SyncInsight for analysis) that collaborate via standard protocols (MCP/A2A) to orchestrate end-to-end multi-team operations."
+            "text": "Yes. Built on a shared foundation, web content management (SyncCMS), back-office infrastructure (SyncBoot), automated testing (SyncETA), and data lookup (SyncInsight) connect through standard interfaces to keep cross-department workflows consistent."
           }
         },
         {
           "@type": "Question",
-          "name": "Can non-technical operators and product managers manage automation rules and content without coding?",
+          "name": "Can non-technical operators and product managers manage rules and content without coding?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes. Operators can configure business rules, trigger workflows, and manage content using natural language prompts and intuitive visual dashboards, with live real-time previews."
+            "text": "Yes. Operators can configure business rules and edit web pages using structured administration consoles and natural-language input without writing code, verifying updates immediately via real-time previews."
           }
         },
         {
           "@type": "Question",
-          "name": "Can we automate release regression testing and visual layout verification without writing scripts?",
+          "name": "Can we automate recurring release checks and visual layout verification?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes. With SyncETA, teams can record browser interactions or import existing Excel test cases to run autonomous regression passes. Its built-in self-healing engine resolves broken selectors automatically, cutting script maintenance effort by over 80%."
+            "text": "Yes. SyncETA builds and runs automated test suites from recorded browser actions or existing Excel test cases. Context-based element re-detection reduces script maintenance overhead when layouts change, and actual time savings are measured on your own screens during a 1-to-2 week pilot."
           }
         },
         {
           "@type": "Question",
-          "name": "How does SyncBoot accelerate enterprise back-office development and legacy system modernization?",
+          "name": "How does SyncBoot shorten internal admin system development and legacy modernization?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "SyncBoot comes pre-equipped with dynamic org/role/menu/button RBAC, a multi-stage electronic approval wizard, executive reports, and 71 standard enterprise screens, alongside low-code CRUD/API generation and Saga self-healing recovery to dramatically cut build timelines."
+            "text": "SyncBoot includes 71 standard enterprise screens out of the box, covering org/role/menu/button RBAC, multi-stage electronic approvals, and operational reports. Standardized screen and API scaffolding combined with automatic rollback on failure helps reduce build timelines and ongoing maintenance effort."
           }
         },
         {
           "@type": "Question",
-          "name": "How does SyncAPIM defend against undocumented Shadow APIs, injection attacks, and PII leakage?",
+          "name": "How does SyncAPIM address undocumented endpoints, abnormal traffic bursts, and PII exposure?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "SyncAPIM discovers undocumented Shadow APIs from live traffic, blocks SQLi/XSS and AI prompt injection attacks in milliseconds using AST token fingerprinting and MITRE mapping, and automatically masks sensitive PII in responses."
+            "text": "SyncAPIM inspects live traffic logs to surface and quarantine undocumented endpoints, blocks anomalous attack requests, and automatically masks sensitive personal identifiers in responses."
           }
         },
         {
           "@type": "Question",
-          "name": "Can we automatically detect newly disclosed global CVEs and deploy defenses without manual patching delays?",
+          "name": "Can we check immediately whether newly disclosed security vulnerabilities affect our systems?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes. SyncWatch continuously harvests 8 global threat intelligence feeds (OSV.dev, CISA KEV, NVD, KISA, etc.), correlates them against your enterprise SBOM, and dual-compiles them into SyncVerse code audit packs and SyncAPIM runtime gateway rules."
+            "text": "Yes. SyncWatch continuously gathers advisories from major domestic and international security sources and cross-checks them against your software asset inventory (SBOM). Affected components are compiled into development audit rules (SyncVerse) and runtime blocking policies (SyncAPIM) for non-disruptive deployment."
           }
         },
         {
           "@type": "Question",
-          "name": "Can we automate multilingual website content drafting, regulatory compliance review, and translation?",
+          "name": "Can we handle content drafting, translation, and regulatory compliance checks in one place?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes. SyncCMS combines AI content drafting, pre-publish regulatory and PII safety inspection, brand-glossary-aligned translation across 6 languages, and zero-downtime multi-site publishing."
+            "text": "Yes. SyncCMS supports an end-to-end publishing workflow covering initial drafting, pre-publish inspection of text and attachments for restricted advertising terms and PII exposure, glossary-consistent translation across six languages, and synchronized multi-site publishing."
           }
         },
         {
           "@type": "Question",
-          "name": "Can AI autonomously manage large e-commerce catalogs, semantic search, and margin-protected dynamic pricing?",
+          "name": "Does SyncShop support large e-commerce catalogs and margin-protected pricing rules?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes. Built on a distributed microservices architecture and PostgreSQL 18.6 pgvector hybrid search, SyncShop automates catalog enrichment, margin-guarded dynamic pricing, unified order/fulfillment tracking, and time-sale promotions."
+            "text": "Yes. Built on a distributed microservices architecture, SyncShop supports semantic product search, pricing updates validated against minimum margin thresholds, instant price rollback to prior records, unified order and fulfillment tracking, and scheduled promotional campaigns."
           }
         },
         {
           "@type": "Question",
-          "name": "Can we track SI project profitability, engineer utilization, surety bonds, and subcontract payment deadlines in one place?",
+          "name": "Can we track project staffing utilization, actual-cost P&L, and subcontract payment deadlines in one place?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes. SyncOps provides multi-dimensional Dual-Rate P&L pivot tables (contract billing vs. actual cost by person, project, and quarter), engineer utilization schedules, surety bond expiry alerts, and 60-day subcontract payment compliance tracking."
+            "text": "Yes. SyncOps consolidates contract-versus-actual cost P&L analysis by engineer, project, and quarter, grade-based staffing schedules, surety bond expiration alerts, and 60-day statutory subcontract payment deadline tracking into a single interface."
           }
         },
         {
           "@type": "Question",
-          "name": "Can external web data extraction pipelines continue operating even when target sites change layouts or enforce anti-bot measures?",
+          "name": "Can scheduled collection from external public websites stay stable when page layouts change?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes. SyncCrawl features visual rendering analysis that dynamically recalibrates scraping rules in real time whenever target sites update their markup. Combined with distributed worker scaling, it guarantees continuous data flow."
+            "text": "Yes. SyncCrawl detects markup and layout changes on target pages to recalibrate extraction rules, strips advertisements and boilerplate into structured records, and operates strictly in compliance with site robots.txt and public access policies."
           }
         },
         {
           "@type": "Question",
-          "name": "Beyond static BI charts, can AI diagnose root causes and recommend actionable operational plans?",
+          "name": "Beyond static charts, can we investigate root causes and review actionable summaries?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes. While conventional BI displays historical metrics, SyncInsight correlates cross-system operational data to diagnose anomalies and synthesizes concrete, approved action plans for human operators."
+            "text": "Yes. Rather than displaying static historical metrics alone, SyncInsight performs safe read-only natural-language queries across internal data to identify drivers behind metric changes and compile structured briefing summaries for operator review."
           }
         },
         {
           "@type": "Question",
-          "name": "How do we prevent runaway LLM inference costs as autonomous agents scale across enterprise operations?",
+          "name": "How can we control rising model usage costs when introducing AI across teams?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "SyncLLM's intelligent routing directs simple queries to lightweight SLMs and complex reasoning to high-tier LLMs. With semantic caching and departmental budget caps, enterprise inference costs are reduced by up to 60%."
+            "text": "SyncLLM routes requests to appropriate model tiers based on task complexity, reuses validated answers for repeated similar queries through semantic caching, and enforces daily and monthly departmental budget caps. Actual cost reduction is measured against your traffic profile during a 1-to-2 week pilot."
           }
         },
         {
           "@type": "Question",
-          "name": "How do you prevent AI agents from hallucinating, modifying unauthorized data, or causing operational accidents?",
+          "name": "How do you prevent unauthorized data modifications or operational mistakes?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Empasy strictly enforces Spec-First Governance and Human-in-the-Loop approval. Agents cannot perform write operations autonomously; they must first draft verifiable specifications and execution plans for human digital approval before changes are committed."
+            "text": "Critical system changes and schema updates require staged human approval. Before-and-after diffs and execution plans are submitted first, and only changes explicitly reviewed and approved by designated administrators are applied to production."
           }
         },
         {
           "@type": "Question",
-          "name": "Can administrators immediately freeze or halt all automation in an emergency?",
+          "name": "Can administrators immediately halt automated write operations if an anomaly occurs?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes. Through the one-click Emergency Kill-Switch on the management console or via automatic anomaly thresholds, all agents' write permissions are revoked within 1 second, locking the entire system into a read-only state."
+            "text": "Yes. Activating the emergency write-lock switch in the administration console immediately revokes write permissions across automated modules and places the system into a safe read-only mode to prevent further impact."
           }
         },
         {
           "@type": "Question",
-          "name": "Can Empasy run in strict air-gapped on-premises or VPC networks without internet connectivity?",
+          "name": "Can SyncSeries operate inside strict on-premises or air-gapped networks?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes. All Empasy solutions can be deployed as isolated containers within air-gapped networks and private VPCs. Paired with local open-source LLM runtimes (such as vLLM or Ollama), zero bytes of code or proprietary data ever leave your firewall."
+            "text": "Yes. All modules can be deployed as standalone containers inside isolated on-premises servers or private VPC environments. Paired with self-hosted open-weight models, proprietary data and source code are processed within your internal network without outbound calls."
           }
         },
         {
           "@type": "Question",
-          "name": "Is customer PII (resident numbers, payment info) protected from being leaked or ingested by AI models?",
+          "name": "How is sensitive customer personal or payment information protected during operation?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Built-in PII inspection filters detect and mask sensitive identifiers in real time. Under enterprise licensing, no customer operational data is ever stored or utilized for external foundation model training."
+            "text": "Built-in automated PII masking detects and redacts sensitive identifiers such as ID numbers, account numbers, and contact details in real time. Customer operational data is never used to train external foundation models."
           }
         },
         {
           "@type": "Question",
-          "name": "Can we validate the solution on our own systems through a Proof of Concept (PoC) before committing?",
+          "name": "Can we evaluate measurable impact in our own environment before full adoption?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes. We offer a 1-to-2 week structured PoC program focusing on 1 or 2 of your key operational workflows. Our dedicated enterprise engineers benchmark time-saving metrics and projected ROI using your real scenarios."
+            "text": "Yes. We run a structured 1-to-2 week pilot program targeting one or two representative workflows in your actual environment, allowing dedicated engineers to measure time savings and operational efficiency directly."
           }
         },
         {
           "@type": "Question",
-          "name": "How is pricing structured, and what is the typical return on investment (ROI)?",
+          "name": "How is licensing structured, and can we start with a single module?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "We offer cloud SaaS subscriptions and on-premises perpetual/annual enterprise licenses, scaled flexibly by automated nodes and agent modules. Enterprise adopters report an average 60% to 80% reduction in routine manual maintenance overhead."
+            "text": "Both cloud subscription and on-premises server licensing options are available. Rather than committing to the entire suite upfront, you can start with the highest-priority module and expand incrementally, using empirical measurements from the 1-to-2 week pilot to plan ROI."
           }
         },
         {
           "@type": "Question",
-          "name": "Where can we access detailed developer documentation and API specifications?",
+          "name": "How can we request an adoption consultation or technical support?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Comprehensive integration guides, architecture specifications, and API docs are available at doc.empasy.com, with open-source plugins hosted on our official GitHub organization (empasy)."
+            "text": "Reach out via our Contact page, email (poh@empasy.com), or phone (+82-507-1360-8169). An engineer will review your technical environment and provide a tailored adoption plan within 24 business hours."
           }
         }
       ]
@@ -217,309 +237,313 @@
     </script>
 </head>
 <body>
-
-    <!-- Header Navigation -->
     {{> header_en }}
 
-    <main class="container" style="padding-top: 150px; min-height: 80vh;">
-        <div class="page-header text-center fade-in-up mb-4">
-            <span class="badge" style="background: rgba(8,145,178,0.1); color: var(--primary-color);">Support &amp; FAQ</span>
-            <h1 class="page-title" style="font-size: clamp(2rem, 6vw, 3.5rem); margin-top: 1rem; color: var(--text-primary);">Frequently Asked Questions</h1>
-            <p class="page-subtitle" style="margin-top: 1.5rem; font-size: 1.25rem; color: var(--text-secondary); max-width: 800px; margin-left: auto; margin-right: auto;">Key answers for IT leaders and operators on automation ROI, safety safeguards, air-gapped security, and deployment.</p>
+    <main class="container" style="padding-bottom: 72px; min-height: 80vh;">
+        <div class="faq-hero">
+            <p class="ed-eyebrow">Support · FAQ</p>
+            <h1>Frequently Asked Questions</h1>
+            <p>Practical answers for technical leads and decision-makers on SyncSeries adoption, human approval safeguards, security architecture, and pilot evaluation.</p>
         </div>
 
         <!-- Category Filter Tabs -->
-        <div class="faq-category-tabs fade-in-up" role="tablist" aria-label="FAQ Category Filter">
+        <div class="faq-category-tabs" role="tablist" aria-label="FAQ Category Filter">
             <button type="button" class="faq-category-btn active" data-category="all" role="tab" aria-selected="true">
                 All <span class="faq-badge-count">21</span>
             </button>
             <button type="button" class="faq-category-btn" data-category="benefits" role="tab" aria-selected="false">
-                Benefits &amp; Differentiation <span class="faq-badge-count">4</span>
+                Benefits &amp; Fit <span class="faq-badge-count">4</span>
             </button>
             <button type="button" class="faq-category-btn" data-category="solutions" role="tab" aria-selected="false">
-                Domain Solutions <span class="faq-badge-count">10</span>
+                Domain Modules <span class="faq-badge-count">10</span>
             </button>
             <button type="button" class="faq-category-btn" data-category="security" role="tab" aria-selected="false">
-                Safety &amp; Security <span class="faq-badge-count">4</span>
+                Safeguards &amp; Security <span class="faq-badge-count">4</span>
             </button>
             <button type="button" class="faq-category-btn" data-category="enterprise" role="tab" aria-selected="false">
-                Onboarding &amp; Pricing <span class="faq-badge-count">3</span>
+                Adoption &amp; Licensing <span class="faq-badge-count">3</span>
             </button>
         </div>
 
-        <section class="section" style="padding-top: 1rem;">
-            <div class="container" style="max-width: 850px;">
-                <div class="faq-container">
+        <section style="max-width: 860px; margin: 0 auto;">
+            <div class="faq-container">
 
-                    <!-- Category: Benefits & Differentiation -->
-                    <div class="faq-item" data-category="benefits">
-                        <details>
-                            <summary>
-                                <span class="faq-category-tag tag-benefits">Benefits</span>
-                                <div style="margin-top: 0.2rem;">Does Empasy solve the brittle breakage problem seen in legacy RPA when UI layouts change?</div>
-                            </summary>
-                            <div class="faq-answer">
-                                Yes. Traditional automation breaks whenever screen positions change. SyncETA understands visible screen context and element meaning, adapting automatically even when layouts or button designs are updated.
-                            </div>
-                        </details>
-                    </div>
+                <!-- Category: Benefits & Differentiation -->
+                <div class="faq-item" data-category="benefits">
+                    <details open>
+                        <summary>
+                            <span class="faq-category-tag tag-benefits">Resilience</span>
+                            <div style="margin-top: 0.2rem;">Does SyncETA solve the issue where minor UI changes break macro or test scripts?</div>
+                        </summary>
+                        <div class="faq-answer">
+                            Legacy automation relies on fixed coordinates or brittle internal selectors, causing frequent script failures after minor layout changes. SyncETA analyzes visible text and layout context together to relocate target elements, and explicitly separates uncertain screens into a [Needs Review] status for human verification.
+                        </div>
+                    </details>
+                </div>
 
-                    <div class="faq-item" data-category="benefits">
-                        <details>
-                            <summary>
-                                <span class="faq-category-tag tag-benefits">Scope of Automation</span>
-                                <div style="margin-top: 0.2rem;">Which operational tasks in our organization can we automate first?</div>
-                            </summary>
-                            <div class="faq-answer">
-                                You can immediately automate routine, error-prone workflows including release regression testing (QA), recurring web data extraction and pipeline sync, multilingual product content localization, and cross-system operational log analysis with daily briefing synthesis.
-                            </div>
-                        </details>
-                    </div>
+                <div class="faq-item" data-category="benefits">
+                    <details>
+                        <summary>
+                            <span class="faq-category-tag tag-benefits">Scope</span>
+                            <div style="margin-top: 0.2rem;">Which operational workflows can we adopt first in our existing environment?</div>
+                        </summary>
+                        <div class="faq-answer">
+                            You can start immediately with high-repetition workflows such as pre-release web and app functional verification, scheduled collection and structuring of public web data, multilingual website publishing and translation, and internal read-only data querying and daily summary reporting.
+                        </div>
+                    </details>
+                </div>
 
-                    <div class="faq-item" data-category="benefits">
-                        <details>
-                            <summary>
-                                <span class="faq-category-tag tag-benefits">Multi-Team Workflow</span>
-                                <div style="margin-top: 0.2rem;">Can complex workflows spanning planning, development, QA, and operations be automated?</div>
-                            </summary>
-                            <div class="faq-answer">
-                                Yes. Rather than automating isolated tasks, Empasy deploys specialized agents (SyncCMS for planning, SyncBoot for development, SyncETA for QA, SyncInsight for analysis) that collaborate via standard protocols (MCP/A2A) to orchestrate end-to-end multi-team operations.
-                            </div>
-                        </details>
-                    </div>
+                <div class="faq-item" data-category="benefits">
+                    <details>
+                        <summary>
+                            <span class="faq-category-tag tag-benefits">Collaboration</span>
+                            <div style="margin-top: 0.2rem;">Can SyncSeries connect cross-functional workflows across planning, development, QA, and operations?</div>
+                        </summary>
+                        <div class="faq-answer">
+                            Yes. Built on a shared foundation, web content management (SyncCMS), back-office infrastructure (SyncBoot), automated testing (SyncETA), and data lookup (SyncInsight) connect through standard interfaces to keep cross-department workflows consistent.
+                        </div>
+                    </details>
+                </div>
 
-                    <div class="faq-item" data-category="benefits">
-                        <details>
-                            <summary>
-                                <span class="faq-category-tag tag-benefits">Ease of Use</span>
-                                <div style="margin-top: 0.2rem;">Can non-technical operators and product managers manage automation rules and content without coding?</div>
-                            </summary>
-                            <div class="faq-answer">
-                                Yes. Operators can configure business rules, trigger workflows, and manage content using natural language prompts and intuitive visual dashboards, with live real-time previews.
-                            </div>
-                        </details>
-                    </div>
+                <div class="faq-item" data-category="benefits">
+                    <details>
+                        <summary>
+                            <span class="faq-category-tag tag-benefits">Usability</span>
+                            <div style="margin-top: 0.2rem;">Can non-technical operators and product managers manage rules and content without coding?</div>
+                        </summary>
+                        <div class="faq-answer">
+                            Yes. Operators can configure business rules and edit web pages using structured administration consoles and natural-language input without writing code, verifying updates immediately via real-time previews.
+                        </div>
+                    </details>
+                </div>
 
-                    <!-- Category: Solutions by Domain -->
-                    <div class="faq-item" data-category="solutions">
-                        <details>
-                            <summary>
-                                <span class="faq-category-tag tag-solutions">Quality Assurance (QA)</span>
-                                <div style="margin-top: 0.2rem;">Can we automate release regression testing and visual layout verification without writing scripts?</div>
-                            </summary>
-                            <div class="faq-answer">
-                                Yes. With SyncETA, teams can record browser interactions or import existing Excel test cases to run autonomous regression passes. Its built-in self-healing engine resolves broken selectors automatically, cutting script maintenance effort by over 80%.
-                            </div>
-                        </details>
-                    </div>
+                <!-- Category: Solutions by Domain -->
+                <div class="faq-item" data-category="solutions">
+                    <details>
+                        <summary>
+                            <span class="faq-category-tag tag-solutions">Automated Testing</span>
+                            <div style="margin-top: 0.2rem;">Can we automate recurring release checks and visual layout verification?</div>
+                        </summary>
+                        <div class="faq-answer">
+                            Yes. SyncETA builds and runs automated test suites from recorded browser actions or existing Excel test cases. Context-based element re-detection reduces script maintenance overhead when layouts change, and actual time savings are measured on your own screens during a 1-to-2 week pilot.
+                        </div>
+                    </details>
+                </div>
 
-                    <div class="faq-item" data-category="solutions">
-                        <details>
-                            <summary>
-                                <span class="faq-category-tag tag-solutions">Back-Office Core &amp; Low-Code</span>
-                                <div style="margin-top: 0.2rem;">How does SyncBoot accelerate enterprise back-office development and legacy system modernization?</div>
-                            </summary>
-                            <div class="faq-answer">
-                                SyncBoot comes pre-equipped with dynamic org/role/menu/button RBAC, a multi-stage electronic approval wizard, executive reports, and 71 standard enterprise screens, alongside low-code CRUD/API generation and Saga self-healing recovery to dramatically cut build timelines.
-                            </div>
-                        </details>
-                    </div>
+                <div class="faq-item" data-category="solutions">
+                    <details>
+                        <summary>
+                            <span class="faq-category-tag tag-solutions">Back-Office Core</span>
+                            <div style="margin-top: 0.2rem;">How does SyncBoot shorten internal admin system development and legacy modernization?</div>
+                        </summary>
+                        <div class="faq-answer">
+                            SyncBoot includes 71 standard enterprise screens out of the box, covering org/role/menu/button RBAC, multi-stage electronic approvals, and operational reports. Standardized screen and API scaffolding combined with automatic rollback on failure helps reduce build timelines and ongoing maintenance effort.
+                        </div>
+                    </details>
+                </div>
 
-                    <div class="faq-item" data-category="solutions">
-                        <details>
-                            <summary>
-                                <span class="faq-category-tag tag-solutions">API Security Gateway</span>
-                                <div style="margin-top: 0.2rem;">How does SyncAPIM defend against undocumented Shadow APIs, injection attacks, and PII leakage?</div>
-                            </summary>
-                            <div class="faq-answer">
-                                SyncAPIM discovers undocumented Shadow APIs from live traffic, blocks SQLi/XSS and AI prompt injection attacks in milliseconds using AST token fingerprinting and MITRE mapping, and automatically masks sensitive PII in responses.
-                            </div>
-                        </details>
-                    </div>
+                <div class="faq-item" data-category="solutions">
+                    <details>
+                        <summary>
+                            <span class="faq-category-tag tag-solutions">API Security</span>
+                            <div style="margin-top: 0.2rem;">How does SyncAPIM address undocumented endpoints, abnormal traffic bursts, and PII exposure?</div>
+                        </summary>
+                        <div class="faq-answer">
+                            SyncAPIM inspects live traffic logs to surface and quarantine undocumented endpoints, blocks anomalous attack requests, and automatically masks sensitive personal identifiers in responses.
+                        </div>
+                    </details>
+                </div>
 
-                    <div class="faq-item" data-category="solutions">
-                        <details>
-                            <summary>
-                                <span class="faq-category-tag tag-solutions">Global Threat Intelligence</span>
-                                <div style="margin-top: 0.2rem;">Can we automatically detect newly disclosed global CVEs and deploy defenses without manual patching delays?</div>
-                            </summary>
-                            <div class="faq-answer">
-                                Yes. SyncWatch continuously harvests 8 global threat intelligence feeds (OSV.dev, CISA KEV, NVD, KISA, etc.), correlates them against your enterprise SBOM, and dual-compiles them into SyncVerse code audit packs and SyncAPIM runtime gateway rules.
-                            </div>
-                        </details>
-                    </div>
+                <div class="faq-item" data-category="solutions">
+                    <details>
+                        <summary>
+                            <span class="faq-category-tag tag-solutions">Security Advisories</span>
+                            <div style="margin-top: 0.2rem;">Can we check immediately whether newly disclosed security vulnerabilities affect our systems?</div>
+                        </summary>
+                        <div class="faq-answer">
+                            Yes. SyncWatch continuously gathers advisories from major domestic and international security sources and cross-checks them against your software asset inventory (SBOM). Affected components are compiled into development audit rules (SyncVerse) and runtime blocking policies (SyncAPIM) for non-disruptive deployment.
+                        </div>
+                    </details>
+                </div>
 
-                    <div class="faq-item" data-category="solutions">
-                        <details>
-                            <summary>
-                                <span class="faq-category-tag tag-solutions">Multilingual Web Publishing</span>
-                                <div style="margin-top: 0.2rem;">Can we automate multilingual website content drafting, regulatory compliance review, and translation?</div>
-                            </summary>
-                            <div class="faq-answer">
-                                Yes. SyncCMS combines AI content drafting, pre-publish regulatory and PII safety inspection, brand-glossary-aligned translation across 6 languages, and zero-downtime multi-site publishing.
-                            </div>
-                        </details>
-                    </div>
+                <div class="faq-item" data-category="solutions">
+                    <details>
+                        <summary>
+                            <span class="faq-category-tag tag-solutions">Web &amp; Multilingual</span>
+                            <div style="margin-top: 0.2rem;">Can we handle content drafting, translation, and regulatory compliance checks in one place?</div>
+                        </summary>
+                        <div class="faq-answer">
+                            Yes. SyncCMS supports an end-to-end publishing workflow covering initial drafting, pre-publish inspection of text and attachments for restricted advertising terms and PII exposure, glossary-consistent translation across six languages, and synchronized multi-site publishing.
+                        </div>
+                    </details>
+                </div>
 
-                    <div class="faq-item" data-category="solutions">
-                        <details>
-                            <summary>
-                                <span class="faq-category-tag tag-solutions">Autonomous Commerce</span>
-                                <div style="margin-top: 0.2rem;">Can AI autonomously manage large e-commerce catalogs, semantic search, and margin-protected dynamic pricing?</div>
-                            </summary>
-                            <div class="faq-answer">
-                                Yes. Built on a distributed microservices architecture and PostgreSQL 18.6 pgvector hybrid search, SyncShop automates catalog enrichment, margin-guarded dynamic pricing, unified order/fulfillment tracking, and time-sale promotions.
-                            </div>
-                        </details>
-                    </div>
+                <div class="faq-item" data-category="solutions">
+                    <details>
+                        <summary>
+                            <span class="faq-category-tag tag-solutions">Commerce Operations</span>
+                            <div style="margin-top: 0.2rem;">Does SyncShop support large e-commerce catalogs and margin-protected pricing rules?</div>
+                        </summary>
+                        <div class="faq-answer">
+                            Yes. Built on a distributed microservices architecture, SyncShop supports semantic product search, pricing updates validated against minimum margin thresholds, instant price rollback to prior records, unified order and fulfillment tracking, and scheduled promotional campaigns.
+                        </div>
+                    </details>
+                </div>
 
-                    <div class="faq-item" data-category="solutions">
-                        <details>
-                            <summary>
-                                <span class="faq-category-tag tag-solutions">SI Project P&amp;L &amp; Compliance</span>
-                                <div style="margin-top: 0.2rem;">Can we track SI project profitability, engineer utilization, surety bonds, and subcontract payment deadlines in one place?</div>
-                            </summary>
-                            <div class="faq-answer">
-                                Yes. SyncOps provides multi-dimensional Dual-Rate P&amp;L pivot tables (contract billing vs. actual cost by person, project, and quarter), engineer utilization schedules, surety bond expiry alerts, and 60-day subcontract payment compliance tracking.
-                            </div>
-                        </details>
-                    </div>
+                <div class="faq-item" data-category="solutions">
+                    <details>
+                        <summary>
+                            <span class="faq-category-tag tag-solutions">Project P&amp;L &amp; Compliance</span>
+                            <div style="margin-top: 0.2rem;">Can we track project staffing utilization, actual-cost P&amp;L, and subcontract payment deadlines in one place?</div>
+                        </summary>
+                        <div class="faq-answer">
+                            Yes. SyncOps consolidates contract-versus-actual cost P&amp;L analysis by engineer, project, and quarter, grade-based staffing schedules, surety bond expiration alerts, and 60-day statutory subcontract payment deadline tracking into a single interface.
+                        </div>
+                    </details>
+                </div>
 
-                    <div class="faq-item" data-category="solutions">
-                        <details>
-                            <summary>
-                                <span class="faq-category-tag tag-solutions">Resilient Data Pipeline</span>
-                                <div style="margin-top: 0.2rem;">Can external web data extraction pipelines continue operating even when target sites change layouts or enforce anti-bot measures?</div>
-                            </summary>
-                            <div class="faq-answer">
-                                Yes. SyncCrawl features visual rendering analysis that dynamically recalibrates scraping rules in real time whenever target sites update their markup. Combined with distributed worker scaling, it guarantees continuous data flow.
-                            </div>
-                        </details>
-                    </div>
+                <div class="faq-item" data-category="solutions">
+                    <details>
+                        <summary>
+                            <span class="faq-category-tag tag-solutions">Public Web Collection</span>
+                            <div style="margin-top: 0.2rem;">Can scheduled collection from external public websites stay stable when page layouts change?</div>
+                        </summary>
+                        <div class="faq-answer">
+                            Yes. SyncCrawl detects markup and layout changes on target pages to recalibrate extraction rules, strips advertisements and boilerplate into structured records, and operates strictly in compliance with site robots.txt and public access policies.
+                        </div>
+                    </details>
+                </div>
 
-                    <div class="faq-item" data-category="solutions">
-                        <details>
-                            <summary>
-                                <span class="faq-category-tag tag-solutions">Decision Intelligence (BI)</span>
-                                <div style="margin-top: 0.2rem;">Beyond static BI charts, can AI diagnose root causes and recommend actionable operational plans?</div>
-                            </summary>
-                            <div class="faq-answer">
-                                Yes. While conventional BI displays historical metrics, SyncInsight correlates cross-system operational data to diagnose anomalies and synthesizes concrete, approved action plans for human operators.
-                            </div>
-                        </details>
-                    </div>
+                <div class="faq-item" data-category="solutions">
+                    <details>
+                        <summary>
+                            <span class="faq-category-tag tag-solutions">Data Query &amp; Analysis</span>
+                            <div style="margin-top: 0.2rem;">Beyond static charts, can we investigate root causes and review actionable summaries?</div>
+                        </summary>
+                        <div class="faq-answer">
+                            Yes. Rather than displaying static historical metrics alone, SyncInsight performs safe read-only natural-language queries across internal data to identify drivers behind metric changes and compile structured briefing summaries for operator review.
+                        </div>
+                    </details>
+                </div>
 
-                    <div class="faq-item" data-category="solutions">
-                        <details>
-                            <summary>
-                                <span class="faq-category-tag tag-solutions">Cost Optimization (FinOps)</span>
-                                <div style="margin-top: 0.2rem;">How do we prevent runaway LLM inference costs as autonomous agents scale across enterprise operations?</div>
-                            </summary>
-                            <div class="faq-answer">
-                                SyncLLM's intelligent routing directs simple queries to lightweight SLMs and complex reasoning to high-tier LLMs. With semantic caching and departmental budget caps, enterprise inference costs are reduced by up to 60%.
-                            </div>
-                        </details>
-                    </div>
+                <div class="faq-item" data-category="solutions">
+                    <details>
+                        <summary>
+                            <span class="faq-category-tag tag-solutions">AI Cost Governance</span>
+                            <div style="margin-top: 0.2rem;">How can we control rising model usage costs when introducing AI across teams?</div>
+                        </summary>
+                        <div class="faq-answer">
+                            SyncLLM routes requests to appropriate model tiers based on task complexity, reuses validated answers for repeated similar queries through semantic caching, and enforces daily and monthly departmental budget caps. Actual cost reduction is measured against your traffic profile during a 1-to-2 week pilot.
+                        </div>
+                    </details>
+                </div>
 
-                    <!-- Category: Safety & Security -->
-                    <div class="faq-item" data-category="security">
-                        <details>
-                            <summary>
-                                <span class="faq-category-tag tag-security">Risk Governance</span>
-                                <div style="margin-top: 0.2rem;">How do you prevent AI agents from hallucinating, modifying unauthorized data, or causing operational accidents?</div>
-                            </summary>
-                            <div class="faq-answer">
-                                Empasy strictly enforces Spec-First Governance and Human-in-the-Loop approval. Agents cannot perform write operations autonomously; they must first draft verifiable specifications and execution plans for human digital approval before changes are committed.
-                            </div>
-                        </details>
-                    </div>
+                <!-- Category: Safety & Security -->
+                <div class="faq-item" data-category="security">
+                    <details>
+                        <summary>
+                            <span class="faq-category-tag tag-security">Approval Control</span>
+                            <div style="margin-top: 0.2rem;">How do you prevent unauthorized data modifications or operational mistakes?</div>
+                        </summary>
+                        <div class="faq-answer">
+                            Critical system changes and schema updates require staged human approval. Before-and-after diffs and execution plans are submitted first, and only changes explicitly reviewed and approved by designated administrators are applied to production.
+                        </div>
+                    </details>
+                </div>
 
-                    <div class="faq-item" data-category="security">
-                        <details>
-                            <summary>
-                                <span class="faq-category-tag tag-security">Emergency Safeguards</span>
-                                <div style="margin-top: 0.2rem;">Can administrators immediately freeze or halt all automation in an emergency?</div>
-                            </summary>
-                            <div class="faq-answer">
-                                Yes. Through the one-click Emergency Kill-Switch on the management console or via automatic anomaly thresholds, all agents' write permissions are revoked within 1 second, locking the entire system into a read-only state.
-                            </div>
-                        </details>
-                    </div>
+                <div class="faq-item" data-category="security">
+                    <details>
+                        <summary>
+                            <span class="faq-category-tag tag-security">Write-Lock Control</span>
+                            <div style="margin-top: 0.2rem;">Can administrators immediately halt automated write operations if an anomaly occurs?</div>
+                        </summary>
+                        <div class="faq-answer">
+                            Yes. Activating the emergency write-lock switch in the administration console immediately revokes write permissions across automated modules and places the system into a safe read-only mode to prevent further impact.
+                        </div>
+                    </details>
+                </div>
 
-                    <div class="faq-item" data-category="security">
-                        <details>
-                            <summary>
-                                <span class="faq-category-tag tag-security">Air-Gapped Deployment</span>
-                                <div style="margin-top: 0.2rem;">Can Empasy run in strict air-gapped on-premises or VPC networks without internet connectivity?</div>
-                            </summary>
-                            <div class="faq-answer">
-                                Yes. All Empasy solutions can be deployed as isolated containers within air-gapped networks and private VPCs. Paired with local open-source LLM runtimes (such as vLLM or Ollama), zero bytes of code or proprietary data ever leave your firewall.
-                            </div>
-                        </details>
-                    </div>
+                <div class="faq-item" data-category="security">
+                    <details>
+                        <summary>
+                            <span class="faq-category-tag tag-security">On-Premises</span>
+                            <div style="margin-top: 0.2rem;">Can SyncSeries operate inside strict on-premises or air-gapped networks?</div>
+                        </summary>
+                        <div class="faq-answer">
+                            Yes. All modules can be deployed as standalone containers inside isolated on-premises servers or private VPC environments. Paired with self-hosted open-weight models, proprietary data and source code are processed within your internal network without outbound calls.
+                        </div>
+                    </details>
+                </div>
 
-                    <div class="faq-item" data-category="security">
-                        <details>
-                            <summary>
-                                <span class="faq-category-tag tag-security">Privacy &amp; PII</span>
-                                <div style="margin-top: 0.2rem;">Is customer PII (resident numbers, payment info) protected from being leaked or ingested by AI models?</div>
-                            </summary>
-                            <div class="faq-answer">
-                                Built-in PII inspection filters detect and mask sensitive identifiers in real time. Under enterprise licensing, no customer operational data is ever stored or utilized for external foundation model training.
-                            </div>
-                        </details>
-                    </div>
+                <div class="faq-item" data-category="security">
+                    <details>
+                        <summary>
+                            <span class="faq-category-tag tag-security">Privacy &amp; PII</span>
+                            <div style="margin-top: 0.2rem;">How is sensitive customer personal or payment information protected during operation?</div>
+                        </summary>
+                        <div class="faq-answer">
+                            Built-in automated PII masking detects and redacts sensitive identifiers such as ID numbers, account numbers, and contact details in real time. Customer operational data is never used to train external foundation models.
+                        </div>
+                    </details>
+                </div>
 
-                    <!-- Category: Enterprise & Licensing -->
-                    <div class="faq-item" data-category="enterprise">
-                        <details>
-                            <summary>
-                                <span class="faq-category-tag tag-enterprise">Proof of Concept (PoC)</span>
-                                <div style="margin-top: 0.2rem;">Can we validate the solution on our own systems through a Proof of Concept (PoC) before committing?</div>
-                            </summary>
-                            <div class="faq-answer">
-                                Yes. We offer a 1-to-2 week structured PoC program focusing on 1 or 2 of your key operational workflows. Our dedicated enterprise engineers benchmark time-saving metrics and projected ROI using your real scenarios.
-                            </div>
-                        </details>
-                    </div>
+                <!-- Category: Enterprise & Licensing -->
+                <div class="faq-item" data-category="enterprise">
+                    <details>
+                        <summary>
+                            <span class="faq-category-tag tag-enterprise">Pilot Validation</span>
+                            <div style="margin-top: 0.2rem;">Can we evaluate measurable impact in our own environment before full adoption?</div>
+                        </summary>
+                        <div class="faq-answer">
+                            Yes. We run a structured 1-to-2 week pilot program targeting one or two representative workflows in your actual environment, allowing dedicated engineers to measure time savings and operational efficiency directly.
+                        </div>
+                    </details>
+                </div>
 
-                    <div class="faq-item" data-category="enterprise">
-                        <details>
-                            <summary>
-                                <span class="faq-category-tag tag-enterprise">Licensing &amp; ROI</span>
-                                <div style="margin-top: 0.2rem;">How is pricing structured, and what is the typical return on investment (ROI)?</div>
-                            </summary>
-                            <div class="faq-answer">
-                                We offer cloud SaaS subscriptions and on-premises perpetual/annual enterprise licenses, scaled flexibly by automated nodes and agent modules. Enterprise adopters report an average 60% to 80% reduction in routine manual maintenance overhead.
-                            </div>
-                        </details>
-                    </div>
+                <div class="faq-item" data-category="enterprise">
+                    <details>
+                        <summary>
+                            <span class="faq-category-tag tag-enterprise">Modular Licensing</span>
+                            <div style="margin-top: 0.2rem;">How is licensing structured, and can we start with a single module?</div>
+                        </summary>
+                        <div class="faq-answer">
+                            Both cloud subscription and on-premises server licensing options are available. Rather than committing to the entire suite upfront, you can start with the highest-priority module and expand incrementally, using empirical measurements from the 1-to-2 week pilot to plan ROI.
+                        </div>
+                    </details>
+                </div>
 
-                    <div class="faq-item" data-category="enterprise">
-                        <details>
-                            <summary>
-                                <span class="faq-category-tag tag-enterprise">Documentation &amp; APIs</span>
-                                <div style="margin-top: 0.2rem;">Where can we access detailed developer documentation and API specifications?</div>
-                            </summary>
-                            <div class="faq-answer">
-                                Comprehensive integration guides, architecture specifications, and API docs are available at <a href="https://doc.empasy.com/en/" target="_blank" style="color:var(--primary-color); text-decoration:underline;">doc.empasy.com</a>, with open-source plugins hosted on our official GitHub organization (empasy).
-                            </div>
-                        </details>
-                    </div>
+                <div class="faq-item" data-category="enterprise">
+                    <details>
+                        <summary>
+                            <span class="faq-category-tag tag-enterprise">Consultation</span>
+                            <div style="margin-top: 0.2rem;">How can we request an adoption consultation or technical support?</div>
+                        </summary>
+                        <div class="faq-answer">
+                            Reach out via our Contact page, email (<a href="mailto:poh@empasy.com" style="color: #0e7490; text-decoration: underline;">poh@empasy.com</a>), or phone (+82-507-1360-8169). An engineer will review your technical environment and provide a tailored adoption plan within 24 business hours.
+                        </div>
+                    </details>
+                </div>
 
+            </div>
+
+            <!-- Visible Bottom Callout (Technical Docs + Sales Contact) -->
+            <div class="ed-doc-callout" style="margin-top: 40px;">
+                <div>
+                    <p><strong>Need detailed technical specifications or an adoption consultation?</strong><br>Review system architecture and deployment guides in our official documentation, or contact our engineering team directly.</p>
+                </div>
+                <div style="display: flex; gap: 10px; flex-wrap: wrap;">
+                    <a href="https://doc.empasy.com/en/" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-sm" style="color: #0f172a !important; text-decoration: none;">Developer Docs &#8599;</a>
+                    <a href="/en/pages/contact.html" class="btn btn-primary btn-sm" style="color: #ffffff !important; text-decoration: none;">Contact Sales</a>
                 </div>
             </div>
         </section>
     </main>
 
-    <!-- Footer -->
     {{> footer_en }}
 
-    <!-- Scripts -->
     <script type="module" src="/assets/js/i18n.js"></script>
     <script type="module" src="/assets/js/main.js"></script>
     <script>
-        // Category Filter Tab Logic
         (function initFaqTabs() {
             const tabs = document.querySelectorAll('.faq-category-btn');
             const items = document.querySelectorAll('.faq-item');

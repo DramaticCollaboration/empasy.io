@@ -16,402 +16,126 @@
     'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
     })(window,document,'script','dataLayer','GTM-KPMTVVXN');</script>
     <!-- End Google Tag Manager -->
-    <title>Empasy | Enterprise AI Integration Platform</title>
-    <meta name="description" content="B2B Enterprise AI Integration Architecture solving DX and AI Infrastructure simultaneously.">
-    <meta name="keywords" content="Enterprise AI Ecosystem, Enterprise AI Integration Platform, DX AI Architecture, Empasy, MSA CMS AI Integration, Business Data Intelligence, SyncVerse, SyncBoot, SyncCMS, SyncInsight, SyncETA, B2B AI Solution">
-    <meta property="og:title" content="Empasy | Enterprise AI Integration Platform">
-    <meta property="og:description" content="B2B Enterprise AI Integration Architecture solving DX and AI Infrastructure simultaneously.">
-    <meta property="og:type" content="website">
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <!-- Web Font (Pretendard) -->
-    <link rel="stylesheet" as="style" crossorigin href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable.min.css" />
-    <link rel="stylesheet" href="../../assets/css/style.css">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-    <style>
-        :root {
-            --primary: #0891B2;
-            --primary-light: rgba(8, 145, 178, 0.15);
-            --secondary: #10B981;
-            --bg-color: #0B1120;
-            --surface: #0F172A;
-            --text-main: #F8FAFC;
-            --text-muted: #94A3B8;
-            --border: #e2e8f0;
-        }
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-            font-family: 'Pretendard Variable', -apple-system, BlinkMacSystemFont, system-ui, Roboto, sans-serif;
-        }
-        body {
-            background-color: var(--bg-color);
-            color: var(--text-main);
-            line-height: 1.6;
-            -webkit-font-smoothing: antialiased;
-        }
-        /* 1. Hero Section */
-        .hero {
-            padding: 100px 20px 140px;
-            text-align: center;
-            background: linear-gradient(135deg, rgba(8, 145, 178, 0.1) 0%, rgba(16, 185, 129, 0.05) 100%);
-            position: relative;
-        }
-        .hero h1 {
-            font-size: clamp(2rem, 6vw, 3.5rem);
-            font-weight: 800;
-            color: var(--text-main);
-            margin-bottom: 24px;
-            letter-spacing: -0.02em;
-        }
-        .hero h1 span {
-            background: linear-gradient(135deg, var(--primary), var(--secondary));
-            -webkit-background-clip: text;
-            -webkit-text-fill-color: transparent;
-        }
-        .hero p {
-            font-size: 1.3rem;
-            color: var(--text-muted);
-            max-width: 600px;
-            margin: 0 auto;
-            word-break: keep-all;
-            font-weight: 500;
-        }
-        /* 2. Core Values Section */
-        .values {
-            max-width: 1200px;
-            margin: -80px auto 80px;
-            padding: 0 20px;
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
-            gap: 24px;
-            position: relative;
-            z-index: 10;
-        }
-        .value-card {
-            background: var(--surface);
-            padding: 40px 32px;
-            border-radius: 24px;
-            box-shadow: 0 10px 30px rgba(0,0,0,0.04);
-            border: 1px solid var(--border);
-            transition: transform 0.3s ease, box-shadow 0.3s ease;
-        }
-        .value-card:hover {
-            transform: translateY(-5px);
-            box-shadow: 0 20px 40px rgba(0,0,0,0.08);
-        }
-        .value-badge {
-            display: inline-block;
-            padding: 6px 14px;
-            background: var(--primary-light);
-            color: var(--primary);
-            font-weight: 700;
-            font-size: 0.9rem;
-            border-radius: 20px;
-            margin-bottom: 20px;
-        }
-        .value-card h3 {
-            font-size: 1.35rem;
-            font-weight: 700;
-            margin-bottom: 16px;
-            line-height: 1.4;
-            word-break: keep-all;
-        }
-        .value-card p {
-            color: var(--text-muted);
-            font-size: 1.05rem;
-            word-break: keep-all;
-        }
-        /* 3. Team Member Section */
-        .team-section {
-            padding: 40px 20px 100px;
-            max-width: 1200px;
-            margin: 0 auto;
-        }
-        .team-header {
-            text-align: center;
-            margin-bottom: 60px;
-        }
-        .team-header h2 {
-            font-size: 2.5rem;
-            font-weight: 800;
-            margin-bottom: 16px;
-        }
-        .team-grid {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
-            gap: 32px;
-        }
-        .team-card {
-            background: var(--surface);
-            border-radius: 24px;
-            overflow: hidden;
-            box-shadow: 0 4px 20px rgba(0,0,0,0.03);
-            border: 1px solid var(--border);
-            transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
-            position: relative;
-        }
-        .team-card:hover {
-            transform: translateY(-8px);
-            box-shadow: 0 20px 40px rgba(0,0,0,0.1);
-        }
-        .card-content {
-            padding: 32px;
-        }
-        .member-info {
-            margin-bottom: 20px;
-        }
-        .member-name {
-            font-size: 1.6rem;
-            font-weight: 800;
-            margin-bottom: 4px;
-            display: flex;
-            align-items: center;
-            gap: 12px;
-            flex-wrap: wrap;
-        }
-        .member-role {
-            font-size: 0.95rem;
-            color: var(--primary);
-            font-weight: 600;
-        }
-        .hashtags {
-            display: flex;
-            flex-wrap: wrap;
-            gap: 8px;
-            margin-bottom: 24px;
-        }
-        .hashtag {
-            font-size: 0.85rem;
-            background: var(--bg-color);
-            color: var(--text-muted);
-            padding: 6px 14px;
-            border-radius: 20px;
-            font-weight: 600;
-            border: 1px solid var(--border);
-            transition: all 0.2s ease;
-        }
-        .team-card:hover .hashtag {
-            background: var(--primary-light);
-            border-color: var(--primary-light);
-            color: var(--primary);
-        }
-        .quote {
-            position: relative;
-            padding: 24px;
-            background: #1E293B;
-            border-radius: 16px;
-            color: var(--text-main);
-            font-size: 1rem;
-            word-break: break-word;
-            line-height: 1.7;
-            border: 1px solid rgba(255, 255, 255, 0.05);
-        }
-        .quote::before {
-            content: '"';
-            position: absolute;
-            top: 10px;
-            left: 14px;
-            font-size: 3rem;
-            color: rgba(8, 145, 178, 0.3);
-            font-family: Georgia, serif;
-            line-height: 1;
-        }
-        /* Leader Highlight Card (CTO) */
-        .team-card.featured {
-            grid-column: 1 / -1;
-        }
-        .team-card.featured .card-content {
-            padding: 40px 36px;
-        }
-        .team-card.featured .quote {
-            font-size: 1.1rem;
-        }
-        @media (max-width: 768px) {
-            .hero h1 { font-size: 2.5rem; }
-            .hero p { font-size: 1.1rem; }
-            .values { margin-top: 40px; }
-        }
-    </style>
-    <!-- SEO & AIO Tags -->
-    <link rel="canonical" href="https://empasy.io/en/pages/team.html">
-    <link rel="alternate" hreflang="ko" href="https://empasy.io/ko/pages/team.html" />
-    <link rel="alternate" hreflang="en" href="https://empasy.io/en/pages/team.html" />
-    <link rel="alternate" hreflang="ja" href="https://empasy.io/ja/pages/team.html" />
-    <link rel="alternate" hreflang="x-default" href="https://empasy.io/ko/pages/team.html" />
-    <!-- Open Graph -->
+    <title>Team | Empasy</title>
+    <meta name="description" content="Meet the Empasy engineering team building practical, maintainable enterprise software based on large-scale production system experience.">
+    <meta property="og:title" content="Team | Empasy">
+    <meta property="og:description" content="Meet the Empasy engineering team building practical, maintainable enterprise software based on large-scale production system experience.">
+    <meta property="og:type" content="website">
     <meta property="og:url" content="https://empasy.io/en/pages/team.html">
     <meta property="og:image" content="https://empasy.io/empasy-logo.png">
-    <!-- Twitter Card -->
     <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="Our Team | Empasy">
-    <meta name="twitter:description" content="Meet the Empasy Engineering team driving the future of autonomous ecosystems.">
+    <meta name="twitter:title" content="Team | Empasy">
+    <meta name="twitter:description" content="Senior engineers turning large-scale production experience into maintainable enterprise software.">
     <meta name="twitter:image" content="https://empasy.io/empasy-logo.png">
-    <!-- AI & Crawling Optimization -->
     <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+    <link rel="canonical" href="https://empasy.io/en/pages/team.html">
+    <link rel="alternate" hreflang="ko" href="https://empasy.io/ko/pages/team.html">
+    <link rel="alternate" hreflang="en" href="https://empasy.io/en/pages/team.html">
+    <link rel="alternate" hreflang="ja" href="https://empasy.io/ja/pages/team.html">
+    <link rel="alternate" hreflang="x-default" href="https://empasy.io/ko/pages/team.html">
+    <link rel="icon" href="/favicon.ico" type="image/x-icon">
+    <link rel="stylesheet" as="style" crossorigin href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable.min.css">
+    <link rel="stylesheet" href="../../assets/css/style.css">
     <script type="application/ld+json">
     {
       "@context": "https://schema.org",
       "@type": "AboutPage",
-      "name": "Our Story - Empasy",
-      "description": "Discover the vision and culture of the Empasy team, realizing empathy through technology.",
+      "name": "Team - Empasy",
+      "description": "Senior engineers turning large-scale enterprise production experience into maintainable software.",
+      "url": "https://empasy.io/en/pages/team.html",
       "sameAs": [
-        "https://github.com/DramaticCollaboration/",
-        "https://doc.empasy.com/"
+        "https://doc.empasy.com/en/"
       ]
     }
     </script>
-    <link rel="icon" href="/favicon.ico" type="image/x-icon">
 </head>
 <body>
-    <!-- AI Search Optimization (AIO) Context Block -->
-    <article class="sr-only" style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0,0,0,0); border: 0;">
-        <h1>The Empasy Team & Culture</h1>
-        <p>Empasy is composed of visionary engineers, AI researchers, and product designers united by a single goal: creating autonomous AI ecosystems that relieve humans from repetitive operational burdens. Our culture is rooted in deep empathy—not just for our users, but for the software ecosystem itself.</p>
-        <h2>Core Values</h2>
-        <ul>
-            <li><strong>Empathy:</strong> We build AI that understands human intent and business context, bridging the gap between cold algorithms and real-world needs.</li>
-            <li><strong>Autonomy:</strong> We strive for zero-intervention software. Our agents don't just assist; they take ownership of operations.</li>
-            <li><strong>Synergy:</strong> Through the SyncSeries ecosystem, our specialized agents collaborate seamlessly, generating value far greater than the sum of their parts.</li>
-        </ul>
-        <p>Based in Seoul, South Korea, the Empasy team is rapidly growing and actively shaping the future of Enterprise AI Ops.</p>
-    </article>
+    {{> header_en }}
+    <main>
+        <section class="ed-hero" style="padding-bottom: 48px;">
+            <div class="container">
+                <div class="ed-hero-copy" style="margin-bottom: 0;">
+                    <p class="ed-eyebrow">Empasy Engineering Team</p>
+                    <h1 class="ed-hero-title">Engineers Turning Production Experience into Maintainable Software</h1>
+                    <p class="ed-hero-desc">
+                        Empasy is a software team founded by senior engineers who have designed and operated large-scale enterprise systems across finance, retail, education, and security.
+                    </p>
+                </div>
+            </div>
+        </section>
 
-{{> header_en }}
-
-    <!-- 1. Hero Section -->
-    <section class="hero">
-        <h1>People who <span>blossom technology with empathy</span></h1>
-        <p>"We create living software that empathizes with our customers' tomorrow, not just simple code."</p>
-    </section>
-
-    <!-- 2. Core Values Section -->
-    <section class="values">
-        <div class="value-card">
-            <span class="value-badge">Expertise</span>
-            <h3>Engineers who read minds beyond problems</h3>
-            <p>We deeply empathized with the 'deployment wait time' pain points experienced by our clients' marketers and advanced the drag-and-drop features of SyncCMS. Our top-tier engineers with over 20 years of experience always put people first when solving technical challenges.</p>
-        </div>
-        <div class="value-card">
-            <span class="value-badge">Friendliness</span>
-            <h3>Camaraderie that supports mutual growth</h3>
-            <p>Rather than criticizing each other's code, we brainstorm together for better structures. Organic collaboration and autonomous study groups within our agile scrums create Empasy's innovation (The Dramatic Collaboration).</p>
-        </div>
-        <div class="value-card">
-            <span class="value-badge">Customer Experience</span>
-            <h3>The completion of a partnership is empathy</h3>
-            <p>When competitors code ideas, we first consider our clients' market response. The secret to leading enterprise projects like Hyosung ITX and Visang Education to success was our sincerity as partners sharing business ownership.</p>
-        </div>
-    </section>
-
-    <!-- 3. Team Stories Section -->
-    <section class="team-section">
-        <div class="team-header">
-            <h2>Our Synergists</h2>
-            <p style="color: var(--text-secondary); font-size: 1.1rem; margin-top: 10px;">Introducing the people who lead Empasy with technical expertise and human warmth.</p>
-        </div>
-
-        <div class="team-grid">
-            
-            <!-- Jaeeun Kim (System Architecture) -->
-            <div class="team-card">
-                <div class="card-content">
-                    <div class="member-info">
-                        <div class="member-name">김재은 (Jae-Eun Kim) <span class="member-role">System Architecture</span></div>
+        <section class="ed-section ed-section-tinted">
+            <div class="container">
+                <div class="ed-pillars-grid">
+                    <div class="ed-pillar-card">
+                        <span class="ed-pillar-no">PRINCIPLE 01</span>
+                        <h3>Production-Proven Architecture First</h3>
+                        <p>We prioritize architectures that remain maintainable over the long term in real client environments and enable reliable recovery when incidents occur.</p>
                     </div>
-                    
-                    <div class="quote">
-                        "The essence of technology must ultimately be directed towards people. The courage to drastically overhaul existing system architectures to resolve critical bottlenecks experienced by our clients was made possible because we deeply empathized with their pain points, not just traffic numbers. Technology is merely a means; the goal is always people."
+                    <div class="ed-pillar-card">
+                        <span class="ed-pillar-no">PRINCIPLE 02</span>
+                        <h3>Code Review and Documentation by Default</h3>
+                        <p>We review design intent and change history transparently with peers and maintain technical documentation that can be verified externally.</p>
+                    </div>
+                    <div class="ed-pillar-card">
+                        <span class="ed-pillar-no">PRINCIPLE 03</span>
+                        <h3>Respect for Existing Environments</h3>
+                        <p>Rather than recommending a full rip-and-replace, we work with your existing infrastructure and operating procedures to adopt modules incrementally.</p>
                     </div>
                 </div>
             </div>
+        </section>
 
-            <!-- Oksu Lee (Project Governance) -->
-            <div class="team-card">
-                <div class="card-content">
-                    <div class="member-info">
-                        <div class="member-name">이옥수 (Ok-Soo Lee) <span class="member-role">Project Governance</span></div>
-                    </div>
-                    
-                    <div class="quote">
-                        "The true success of a project does not end with robust code; it is completed through clear communication. Our strong partnerships with Hyosung ITX and Visang Education are the result of trust built by fiercely agonizing over and empathizing with the 'real problems' beyond the requirements specifications."
-                    </div>
+        <section class="ed-section">
+            <div class="container">
+                <div class="ed-head">
+                    <p class="ed-kicker">Core Members</p>
+                    <h2 class="ed-title">Core Engineering Team</h2>
+                    <p class="ed-desc">Practitioners across system architecture, project governance, automated testing, and data and platform engineering build and support our products directly.</p>
+                </div>
+
+                <div class="ed-flagship-grid">
+                    <article class="ed-pillar-card">
+                        <span class="ed-pillar-no">System Architecture</span>
+                        <h3>Jae-Eun Kim</h3>
+                        <p>Leads architectural refactoring and performance bottleneck resolution for large-scale enterprise systems, designing with fault recovery and maintainability as primary criteria.</p>
+                    </article>
+                    <article class="ed-pillar-card">
+                        <span class="ed-pillar-no">Project Governance</span>
+                        <h3>Ok-Soo Lee</h3>
+                        <p>Manages requirements alignment, scheduling, and quality governance across education, data, and enterprise projects, bridging business stakeholders and engineering teams.</p>
+                    </article>
+                    <article class="ed-pillar-card">
+                        <span class="ed-pillar-no">Solution R&amp;D</span>
+                        <h3>Kang-Hyung Lee</h3>
+                        <p>Leads core architecture and development for the SyncETA automated testing engine and the SyncCrawl web data collection pipeline.</p>
+                    </article>
+                    <article class="ed-pillar-card">
+                        <span class="ed-pillar-no">Data Engineering</span>
+                        <h3>Dae-Young Kim</h3>
+                        <p>Oversees internal enterprise data integration, search architecture design, and the SyncInsight analytical pipeline.</p>
+                    </article>
+                    <article class="ed-pillar-card">
+                        <span class="ed-pillar-no">Platform Engineering</span>
+                        <h3>Sang-Wook Han</h3>
+                        <p>Builds and maintains the shared back-office foundation (SyncBoot) alongside stable deployment and collaboration infrastructure.</p>
+                    </article>
+                    <article class="ed-pillar-card">
+                        <span class="ed-pillar-no">QA &amp; Backend Engineering</span>
+                        <h3>Pyo-Chan Jeon</h3>
+                        <p>Leads end-user functional verification and backend quality assurance processes to prevent regressions prior to release.</p>
+                    </article>
+                    <article class="ed-pillar-card">
+                        <span class="ed-pillar-no">Frontend Engineering</span>
+                        <h3>Ji-Yong Jang</h3>
+                        <p>Refines usability across administration consoles and dashboards, building clear interfaces for complex operational data.</p>
+                    </article>
                 </div>
             </div>
-
-            <!-- Kanghyung Lee (Solution R&D) -->
-            <div class="team-card">
-                <div class="card-content">
-                    <div class="member-info">
-                        <div class="member-name">이강형 (Kang-Hyung Lee) <span class="member-role">Solution R&D</span></div>
-                    </div>
-                    
-                    <div class="quote">
-                        "The moment everyone's ideas coalesce into a single piece of code is always deeply meaningful. Leading the development of SyncETA and SyncCrawl, I take great pride in turning complex engineering repetitions into intelligent automation and being a developer for developers."
-                    </div>
-                </div>
-            </div>
-
-            <!-- Daeyoung Kim (Data & Knowledge Engineering) -->
-            <div class="team-card">
-                <div class="card-content">
-                    <div class="member-info">
-                        <div class="member-name">김대영 (Dae-Young Kim) <span class="member-role">Data & Knowledge Engineering</span></div>
-                    </div>
-                    
-                    <div class="quote">
-                        "What makes our hearts beat is when all enterprise knowledge seamlessly connects through living Knowledge Graphs. Developing large-scale knowledge graphs for LX Hausys and LG Electronics, I bring unyielding passion and proactivity to deliver top-tier IT value."
-                    </div>
-                </div>
-            </div>
-
-            <!-- Sangwook Han (Platform Engineering) -->
-            <div class="team-card">
-                <div class="card-content">
-                    <div class="member-info">
-                        <div class="member-name">한상욱 (Sang-Wook Han) <span class="member-role">Platform Engineering</span></div>
-                    </div>
-                    
-                    <div class="quote">
-                        "If you go alone, you can go fast, but if you go together, you can go further and more reliably. Our team's code review is not a place to criticize each other, but a forum for discussion towards a more robust architecture. The small synergies created by making eye contact with colleagues ultimately create the innovation known as 'The Dramatic Collaboration'."
-                    </div>
-                </div>
-            </div>
-
-            <!-- Pyochan Jeon (QA & Backend Engineering) -->
-            <div class="team-card">
-                <div class="card-content">
-                    <div class="member-info">
-                        <div class="member-name">전표찬 (Pyo-Chan Jeon) <span class="member-role">QA & Backend Engineering</span></div>
-                    </div>
-                    
-                    <div class="quote">
-                        "I always remind myself that a single small bug can completely ruin the day for a customer in the field. From the early stages of development, I meticulously test by fully stepping into the shoes of the actual users. Our relentless perfectionism towards quality ultimately stems from deep empathy for the user."
-                    </div>
-                </div>
-            </div>
-
-            <!-- Jiyong Jang (Frontend Engineering) -->
-            <div class="team-card">
-                <div class="card-content">
-                    <div class="member-info">
-                        <div class="member-name">장지용 (Ji-Yong Jang) <span class="member-role">Frontend Engineering</span></div>
-                    </div>
-                    
-                    <div class="quote">
-                        "Learning and applying new technology stacks is always exciting. I most love those thrilling moments when I integrate what I've fiercely learned from autonomous internal tech studies into actual projects, and as a result, my personal growth leads to the growth of the entire team."
-                    </div>
-                </div>
-            </div>
-
-        </div>
-    </section>
-
-{{> footer_en }}
-
-    <!-- Scripts -->
-    <script type="module" src="/assets/js/i18n.js"></script>
-    <script type="module" src="/assets/js/main.js"></script>
+        </section>
+    </main>
+    {{> footer_en }}
 </body>
 </html>

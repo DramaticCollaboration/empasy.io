@@ -120,7 +120,7 @@
                 <ul class="ed-exec-summary-list">
                     <li><span class="ed-exec-summary-tag">기존 문제</span><span>타임아웃·임계치·기본 AI 모델명·에이전트 시스템 프롬프트를 소스코드나 정적 YAML에 하드코딩하면 작은 정책 수정에도 빌드와 서버 재기동이 필요합니다.</span></li>
                     <li><span class="ed-exec-summary-tag">해결 방식</span><span>sync-core는 sys_config와 sys_prompt_template(이력 롤백 포함)을 PostgreSQL에서 중앙 관리하고, 변경 즉시 ClusterEventBroadcaster로 전 JVM 인스턴스 캐시를 무중단 갱신합니다.</span></li>
-                    <li><span class="ed-exec-summary-tag">기대 효과</span><span>운영 중단 없이 정책·프롬프트를 안전하게 실험하고 문제 시 이전 버전으로 원클릭 롤백하며, 민감 키는 AES-256 암호화와 화면 마스킹으로 보호합니다.</span></li>
+                    <li><span class="ed-exec-summary-tag">기대 효과</span><span>운영 중단 없이 정책·프롬프트를 안전하게 실험하고 문제 시 이전 버전으로 즉시 롤백하며, 민감 키는 AES-256 암호화와 화면 마스킹으로 보호합니다.</span></li>
                 </ul>
                 <div style="margin-top: 14px; padding-top: 12px; border-top: 1px solid #bae6fd; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px;">
                     <span style="font-size: 13.5px; color: #334155;">우리 회사 업무에 바로 적용할 수 있을지 궁금하신가요?</span>
@@ -136,11 +136,11 @@
   <ol>
     <li><a href="#sec-1">1. 무중단 설정 · 프롬프트 클러스터 동기화 파이프라인</a></li>
     <li><a href="#sec-2">2. 동적 환경설정(sys_config)과 시크릿 보호 설계</a></li>
-    <li><a href="#sec-3">3. 동적 AI 프롬프트(sys_prompt_template)와 원클릭 버전 롤백</a></li>
+    <li><a href="#sec-3">3. 동적 AI 프롬프트(sys_prompt_template)와 즉시 버전 롤백</a></li>
     <li><a href="#sec-4">4. ClusterEventBroadcaster: Redis Pub/Sub 및 공유 메모리 자동 폴백</a></li>
   </ol>
 </nav>
-<p>AI 에이전트와 기업 업무 시스템을 실제 운영하다 보면 코드 로직보다 훨씬 자주 바뀌는 값이 있습니다. LLM 타임아웃, 기본 추론 모델명, 마진 보호 하한선, 외부 API 엔드포인트, 그리고 에이전트 판정용 시스템 프롬프트입니다. 이 값들이 Java 상수나 정적 <code>application.yml</code>에 박혀 있으면 사소한 문구 보정 하나에도 Git 커밋 -> CI 빌드 -> 컨테이너 재배포가 뒤따르고, 멀티 인스턴스 환경에서는 노드 간 설정 불일치까지 발생합니다.</p>
+<p>AI 에이전트와 기업 업무 시스템을 실제 운영하다 보면 코드 로직보다 훨씬 자주 바뀌는 값이 있습니다. LLM 타임아웃, 기본 추론 모델명, 마진 보호 하한선, 외부 API 엔드포인트, 그리고 에이전트 판정용 시스템 프롬프트입니다. 이 값들이 Java 상수나 정적 <code>application.yml</code>에 하드코딩되어 있으면 사소한 문구 보정 하나에도 Git 커밋 -> CI 빌드 -> 컨테이너 재배포가 뒤따르고, 멀티 인스턴스 환경에서는 노드 간 설정 불일치까지 발생합니다.</p>
 <p>엠파시는 전 제품군이 공유하는 플랫폼 코어(<code>sync-core</code>)에 <strong>DB 기반 동적 환경설정(<code>sys_config</code>)</strong>, <strong>버전 관리형 동적 프롬프트(<code>sys_prompt_template</code> / <code>sys_prompt_history</code>)</strong>, 그리고 <strong>멀티 인스턴스 무중단 브로드캐스터(<code>ClusterEventBroadcaster</code>)</strong>를 내장해 이 문제를 해결했습니다.</p>
 
 <h2 id="sec-1">1. 무중단 설정 · 프롬프트 클러스터 동기화 파이프라인</h2>
@@ -179,11 +179,11 @@
   <li><strong>AES-256 양방향 암호화 및 화면 마스킹(<code>AesEncryptUtil</code>):</strong> <code>is_secret=true</code> 항목(API Key, Token, DB 비밀번호)은 DB에 암호문으로 저장되고, 관리자 조회 응답에서는 <code>sk-ant-***</code> 형태로 마스킹해 평문 노출을 방지합니다.</li>
 </ul>
 
-<h2 id="sec-3">3. 동적 AI 프롬프트(<code>sys_prompt_template</code>)와 원클릭 버전 롤백</h2>
+<h2 id="sec-3">3. 동적 AI 프롬프트(<code>sys_prompt_template</code>)와 즉시 버전 롤백</h2>
 <p>에이전트의 시스템 프롬프트, 라우팅 프롬프트, NL2SQL 생성 프롬프트, 보안 룰 컴파일 프롬프트는 소스코드가 아닌 <code>sys_prompt_template</code> 테이블에서 <code>app_code</code>, <code>prompt_code</code>, <code>system_prompt</code>, <code>user_prompt_template</code>, <code>variables_schema</code>, <code>model_override</code>, <code>temperature</code> 단위로 관리합니다.</p>
 <ul>
   <li><strong>변경 이력 자동 스냅샷(<code>sys_prompt_history</code>):</strong> 프롬프트를 수정할 때마다 변경 사유(<code>change_reason</code>)와 증가된 <code>version</code> 번호로 이전 전문이 자동 보관됩니다.</li>
-  <li><strong>원클릭 롤백:</strong> 새 프롬프트 적용 후 응답 품질이나 형식이 기대와 다르면 코드 롤백 없이 관리자 화면에서 직전 버전으로 즉시 되돌릴 수 있습니다.</li>
+  <li><strong>즉시 롤백:</strong> 새 프롬프트 적용 후 응답 품질이나 형식이 기대와 다르면 코드 롤백 없이 관리자 화면에서 직전 버전으로 즉시 되돌릴 수 있습니다.</li>
 </ul>
 
 <h2 id="sec-4">4. ClusterEventBroadcaster: Redis Pub/Sub 및 공유 메모리 자동 폴백</h2>

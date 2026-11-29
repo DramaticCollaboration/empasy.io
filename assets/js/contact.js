@@ -11,10 +11,10 @@ document.addEventListener('DOMContentLoaded', () => {
             loading: isEn ? 'Submitting inquiry...' : (isJa ? '送信処理中...' : '문의를 접수하는 중입니다...'),
             consentRequired: isEn 
                 ? 'Please agree to the Privacy Policy to submit your inquiry.' 
-                : (isJa ? 'プライバシーポリシーへの同意が必要です。' : '개인정보 수집 및 이용에 동의해주세요.'),
+                : (isJa ? 'プライバシーポリシーへの同意が必要です。' : '개인정보 수집 및 이용에 동의해 주십시오.'),
             error: isEn 
                 ? 'Failed to submit inquiry. Please try again or email us directly at poh@empasy.com.' 
-                : (isJa ? '送信に失敗しました。しばらく経ってから再度お試しいただくか、poh@empasy.comまでご連絡ください。' : '문의 접수 중 통신 오류가 발생했습니다. 잠시 후 다시 시도해주시거나 poh@empasy.com으로 직접 문의해 주세요.'),
+                : (isJa ? '送信に失敗しました。しばらく経ってから再度お試しいただくか、poh@empasy.comまでご連絡ください。' : '문의 접수 중 통신 오류가 발생했습니다. 잠시 후 다시 시도해 주시거나 poh@empasy.com으로 직접 문의해 주십시오.'),
             successTitle: isEn
                 ? 'Inquiry Submitted Successfully'
                 : (isJa ? 'お問い合わせを受け付けました' : '문의가 정상적으로 접수되었습니다'),
@@ -23,7 +23,7 @@ document.addEventListener('DOMContentLoaded', () => {
                 : (isJa
                     ? `ご入力いただいたメールアドレス(<strong>${email}</strong>)宛てに受付情報が記録されました。<br>専任担当者が内容を確認の上、<strong>営業日24時間以内</strong>にご連絡いたします。`
                     : `입력하신 이메일(<strong>${email}</strong>)로 접수 확인 정보가 전달되었습니다.<br>전담 실무 담당자가 업무 환경을 검토한 뒤 <strong>영업일 24시간 이내</strong>에 회신드리겠습니다.`),
-            summaryHeader: isEn ? 'Inquiry Receipt' : (isJa ? '受付控え' : '접수 확인증'),
+            summaryHeader: isEn ? 'Inquiry Summary' : (isJa ? 'お問い合わせ受付内容' : '문의 접수 내역'),
             badgeStatus: isEn ? 'Received (24h)' : (isJa ? '受付完了 (24h)' : '접수 완료 (24h)'),
             labels: {
                 time: isEn ? 'Submission Time' : (isJa ? '受付日時' : '접수 일시'),
@@ -38,8 +38,8 @@ document.addEventListener('DOMContentLoaded', () => {
                 ? 'General Consultation (Recommend Best Starting Area)'
                 : (isJa ? '全体相談（最適な構成を提案希望）' : '전체 상담 (맞춤 모듈 추천 희망)'),
             prefillPrefix: isEn
-                ? 'Recommended combination selected from the 30-second finder:'
-                : (isJa ? '30秒診断で選択されたおすすめ構成:' : '30초 맞춤 찾기에서 선택된 추천 조합:'),
+                ? 'Recommended combination selected from the Solution Finder:'
+                : (isJa ? '導入構成診断で選択された推奨構成:' : '맞춤 구성 진단에서 선택된 추천 조합:'),
             homeUrl: isEn ? '/en/pages/index.html' : (isJa ? '/ja/pages/index.html' : '/'),
             btnHome: isEn ? 'Back to Home' : (isJa ? 'ホームへ戻る' : '메인으로 이동'),
             btnNewInquiry: isEn ? 'Submit Another Inquiry' : (isJa ? '新しいお問い合わせを作成' : '추가 문의 접수하기')

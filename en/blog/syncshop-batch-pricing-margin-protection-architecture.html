@@ -119,7 +119,7 @@
                 <div class="ed-exec-summary-kicker">3-Line Executive &amp; Business Summary</div>
                 <ul class="ed-exec-summary-list">
                     <li><span class="ed-exec-summary-tag">Challenge</span><span>A single spreadsheet or discount-rule mistake during large seasonal promotions can trigger below-cost sales and mass order cancellations.</span></li>
-                    <li><span class="ed-exec-summary-tag">Approach</span><span>SyncShop validates minimum margins per SKU before applying changes, stores pre-change price snapshots per Job ID, and supports one-click rollback.</span></li>
+                    <li><span class="ed-exec-summary-tag">Approach</span><span>SyncShop validates minimum margins per SKU before applying changes, stores pre-change price snapshots per Job ID, and supports instant rollback.</span></li>
                     <li><span class="ed-exec-summary-tag">Impact</span><span>Independent microservices and chunked batch updates keep storefront checkout responsive while giving operators safe pricing control.</span></li>
                 </ul>
                 <div style="margin-top: 14px; padding-top: 12px; border-top: 1px solid #bae6fd; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px;">
@@ -136,7 +136,7 @@
   <ol>
     <li><a href="#sec-1">1. The 4-Stage Safe Bulk Pricing Pipeline</a></li>
     <li><a href="#sec-2">2. Minimum Margin Protection (Margin Guard)</a></li>
-    <li><a href="#sec-3">3. Pre-Change Snapshots &amp; One-Click Rollback</a></li>
+    <li><a href="#sec-3">3. Pre-Change Snapshots &amp; Instant Rollback</a></li>
     <li><a href="#sec-4">4. Chunked Updates Across Isolated Microservices</a></li>
   </ol>
 </nav>
@@ -181,7 +181,7 @@
   <li><strong>Pre-Execution Review:</strong> Displays exact counts of approved vs. excluded SKUs for manager sign-off before committing live price changes.</li>
 </ul>
 
-<h2 id="sec-3">3. Pre-Change Snapshots &amp; One-Click Rollback</h2>
+<h2 id="sec-3">3. Pre-Change Snapshots &amp; Instant Rollback</h2>
 <ul>
   <li><strong>Job-Scoped Snapshots:</strong> Records exact pre-update prices under a traceable Job ID before mutating <code>pms_product</code>.</li>
   <li><strong>Instant Recovery:</strong> If an external marketplace sync misbehaves or promotion terms shift, operators restore prior prices in one action using the Job ID.</li>
