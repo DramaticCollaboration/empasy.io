@@ -2,22 +2,22 @@
 
 > Empasy builds modular enterprise software that automates repetitive business work while keeping people in charge of critical approvals. Organizations start with one urgent workflow via a 1-2 week pilot—no big-bang system replacement required.
 
-## Enterprise & Institutional Track Record (By Industry, Project Names Withheld Under NDA)
-- **Global & EdTech Test Automation**: Samsung.com (Global Test Automation), Visang Education (Test Automation).
-- **Enterprise Manufacturing & Corporate IT**: LG CNS, LG Electronics, LG Chem, Hyundai Motor.
-- **Mobility & Information Security**: AUTOCRYPT (Mobility Security & Telemetry Monitoring), Penta Security (System Integration Security Monitoring).
-- **Public & Education Data Platforms**: Penta System & Gyeonggi Provincial Office of Education (Public Education Data Platform Collaboration).
+## Enterprise & Institutional Track Record (By Industry, Client & Project Names Withheld Under NDA)
+- **Global & EdTech Test Automation**: Large-scale global enterprise multi-locale web test automation and major Korean edutech regression test automation.
+- **Enterprise Manufacturing & Corporate IT**: Enterprise web, backoffice, and IT platform engineering across leading Korean electronics, chemicals, automotive, and IT conglomerate divisions.
+- **Mobility & Information Security**: Mobility cybersecurity telemetry monitoring and enterprise information security integration monitoring collaborations.
+- **Public & Education Data Platforms**: Large-scale public education data platform engineering and operational collaborations.
 
 ## Who Uses Empasy & What Problems We Solve
 Rather than asking non-IT executives and business teams to navigate a catalog of technical tools, Empasy organizes capabilities around 4 practical business goals:
 
 1. **Executives & Planning (Data Visibility, AI Cost & Approval Control)**
-   - Ask business questions in everyday language to view tables and charts under read-only safety (`SyncInsight`).
+   - Query internal operational data in natural language to view tables and charts under read-only safety (`SyncInsight`).
    - Connect corporate AI tools in one place to enforce departmental budgets, reuse repeated answers, and automatically mask sensitive personal information (`SyncLLM`).
    - Track requests, reviews, quality summaries, and staged human sign-offs in one transparent screen (`SyncVerse`).
 
 2. **Operations, Quality & IT (AI Test Automation, Self-Healing Web E2E QA & Standard Internal Apps)**
-   - Run domestic enterprise AI test automation (`SyncETA` / 씽크이티에이, Desktop v0.0.66, Korean Registered Patent No. 10-2025-0125736) with Vision-LLM selector self-healing, Visual Regression detection, and zero-LLM-cost deterministic Playwright replay: browser action recording, Excel/one-line prompt conversion, multi-account testing, scenario-free full link and text-overlap audits (with Korean virtual security keypad/cookie banner bypass and honest `[Needs Review]` triage), one-click Bug Kanban re-verification, and on-premise / air-gapped deployment with Korean engineering support.
+   - Run domestic enterprise AI test automation (`SyncETA` / 씽크이티에이, Desktop v0.0.66, Korean Registered Patent No. 10-2025-0125736) with Vision-LLM selector self-healing, Visual Regression detection, and zero-LLM-cost deterministic Playwright replay: browser action recording, Excel/one-line prompt conversion, multi-account testing, scenario-free full link and text-overlap audits (with Korean virtual security keypad/cookie banner bypass and explicit `[Needs Review]` triage), direct Bug Kanban re-verification, and on-premise / air-gapped deployment with Korean engineering support.
    - Launch or modernize internal management systems faster using ready-made sign-in, organization-linked menu/button permissions, electronic approvals, and audit trails (`SyncBoot`).
 
 3. **Marketing & Commerce (Multilingual Websites & Pricing Safeguards)**
@@ -48,7 +48,7 @@ Rather than asking non-IT executives and business teams to navigate a catalog of
 - **Unified Multilingual Website Management (`SyncCMS`)**: https://empasy.io/ko/solutions/sync-cms.html | Docs: https://doc.empasy.com/synccms/
 
 ### 7 Modular Extensions
-- **Plain-Language Data Lookup (`SyncInsight`)**: https://empasy.io/ko/solutions/sync-insight.html | Docs: https://doc.empasy.com/syncinsight/
+- **Natural-Language Data Query (`SyncInsight`)**: https://empasy.io/ko/solutions/sync-insight.html | Docs: https://doc.empasy.com/syncinsight/
 - **Corporate AI Cost & Privacy Control (`SyncLLM`)**: https://empasy.io/ko/solutions/sync-llm.html | Docs: https://doc.empasy.com/syncllm/
 - **Automated Public Web Data Collection (`SyncCrawl`)**: https://empasy.io/ko/solutions/sync-crawl.html | Docs: https://doc.empasy.com/synccrawl/
 - **System Integration Visibility & Defense (`SyncAPIM`)**: https://empasy.io/ko/solutions/sync-apim.html | Docs: https://doc.empasy.com/syncapim/
@@ -63,7 +63,7 @@ Rather than asking non-IT executives and business teams to navigate a catalog of
 - **Governance Controls**: Human-in-the-Loop (HITL) approval gates, Org/Role/Menu/Button RBAC, PII masking, emergency stop controls, and full audit trails.
 
 ## Official Resources & Corporate Credentials
-- Website (30-Second Solution Finder & Role Guides): https://empasy.io
+- Website (Solution Finder & Role Guides): https://empasy.io
 - Public Live Demo Portal (No Registration Required): https://demo.empasy.io
 - Engineering Documentation Hub: https://doc.empasy.com
 - Executive Summary Brochure PDF: https://empasy.io/downloads/proposals/SyncSeries_Brochure_v1.0.pdf
