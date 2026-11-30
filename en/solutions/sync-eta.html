@@ -19,7 +19,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>SyncETA — AI Test Automation · No-Code E2E Web QA &amp; Defect Tracking Platform | Empasy</title>
-    <meta name="description" content="Enterprise AI test automation combining Visual AI Analysis selector self-healing with deterministic Browser Automation Engine replay. Automate web checks from click recording, Excel sheets, and one-line prompts through full link/layout audits and one-click Bug Kanban re-verification.">
+    <meta name="description" content="SyncETA is an AI test automation platform that builds E2E scenarios from a one-line prompt, a test case document, or recorded clicks, and handles broken link and design defect checks through Bug Kanban [Check now] re-verification without code. Coding agents such as Claude Code and Codex can also hand browser QA to SyncETA on your PC over MCP.">
     <meta name="author" content="Empasy Inc.">
     <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
     <link rel="canonical" href="https://empasy.io/en/solutions/sync-eta.html">
@@ -31,12 +31,12 @@
     <meta property="og:site_name" content="Empasy">
     <meta property="og:locale" content="en_US">
     <meta property="og:title" content="SyncETA — AI Test Automation · No-Code E2E Web QA &amp; Defect Tracking Platform | Empasy">
-    <meta property="og:description" content="Enterprise AI test automation combining Visual AI Analysis selector self-healing with deterministic Browser Automation Engine replay. Automate web checks from click recording, Excel sheets, and one-line prompts through full link/layout audits and one-click Bug Kanban re-verification.">
+    <meta property="og:description" content="SyncETA is an AI test automation platform that builds E2E scenarios from a one-line prompt, a test case document, or recorded clicks, and handles broken link and design defect checks through Bug Kanban [Check now] re-verification without code. Coding agents such as Claude Code and Codex can also hand browser QA to SyncETA on your PC over MCP.">
     <meta property="og:url" content="https://empasy.io/en/solutions/sync-eta.html">
     <meta property="og:image" content="https://empasy.io/images/screenshots/sync-eta/screen_01.png">
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title" content="SyncETA — AI Test Automation · No-Code E2E Web QA &amp; Defect Tracking Platform | Empasy">
-    <meta name="twitter:description" content="Enterprise AI test automation combining Visual AI Analysis selector self-healing with deterministic Browser Automation Engine replay. Automate web checks from click recording, Excel sheets, and one-line prompts through full link/layout audits and one-click Bug Kanban re-verification.">
+    <meta name="twitter:description" content="SyncETA is an AI test automation platform that builds E2E scenarios from a one-line prompt, a test case document, or recorded clicks, and handles broken link and design defect checks through Bug Kanban [Check now] re-verification without code. Coding agents such as Claude Code and Codex can also hand browser QA to SyncETA on your PC over MCP.">
     <meta name="twitter:image" content="https://empasy.io/images/screenshots/sync-eta/screen_01.png">
     <link rel="icon" href="/favicon.ico" type="image/x-icon">
     <link rel="stylesheet" as="style" crossorigin href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable.min.css">
@@ -56,18 +56,21 @@
     "https://demo.empasy.io/en/products/sync-eta/"
   ],
   "featureList": [
-    "Browser Action Recorder: Record clicks, inputs, and scrolls into reusable action blocks while automatically handling security virtual keypads, global cookie consent banners, and personal data masking.",
-    "Excel & One-Line Prompt Test Conversion: Upload existing Excel/CSV test sheets or type a single sentence to generate checks, backed by representative/sample URL targeting and pre-run validation.",
-    "Multi-Account Simultaneous Testing: Open two isolated browser sessions side by side (such as customer and admin) to verify real-time cross-role workflows and separate per-role logs.",
-    "Full Link & Visual Defect Audit: Without pre-built scenarios, crawl sub-links via a site knowledge graph to catch 404 errors, destination mismatches, text overlaps, empty regions, and broken media playback.",
-    "Bug Kanban Board & [Check Now] Recheck: Auto-create tickets with defect captures across Backlog, Open, Resolved, and Closed stages, block duplicate tickets, remember [Not a Bug] decisions, and re-verify in one click.",
-    "Honest [Needs Review] Triage & Scheduled Audits: Count only verified checks as passed, separate uncertain screens with screenshots, and connect scheduled runs with Jira, Jenkins, GitHub Actions, and Slack."
+    "AI Scenarios from Words, Documents, or Clicks: Describe the test you want in a sentence and AI performs it in a real browser and turns it into a scenario. Convert Excel or QA test case documents, record clicks yourself (including a right-click assertion menu and file upload capture), or get test recommendations from just a URL, all from one screen, and pre-run comparison samples to confirm the scenario fits other pages built on the same template. Generate several scenarios side by side, and pick up a stopped generation with [Continue].",
+    "Find Broken Links and Design Defects: SyncETA opens each page and follows its links to catch broken links and wrong destinations, plus design defects such as overlapping text, broken images, blank areas, and horizontal overflow. It checks multiple viewport sizes and web accessibility in the same run and records a severity and screenshots for each defect.",
+    "Bug Kanban & [Check now] Re-verification: Defects become tickets with a ticket number, assignee, priority (P0–P4), and due date, managed across Backlog → Still present → Resolved → Closed. Re-verify with a single [Check now], items marked [Not a bug] are never filed again, and the board exports to Excel with screenshots.",
+    "Coding Agent QA over MCP: After implementing a feature, coding agents such as Claude Code, Codex, Cursor, and Antigravity request a test from SyncETA on your PC over MCP. SyncETA builds and re-runs the scenario in a real browser, returns per-case verdicts, failure details, and screenshots, and keeps the result in a folder as a regression asset.",
+    "Honest Verdicts, Fewer False Positives: Only what was clearly confirmed is recorded as passed, and ambiguous results are separated as [Needs review]. Criteria that were not requested are never filed as confirmed bugs, design defects are confirmed by a majority vote across several AI judgments, and intended behavior can be registered as an exclusion so the same ticket is not filed again.",
+    "Stable Replay, Scheduling & Version History: Saved scenarios replay as-is in a real browser. When a changed screen hides an element, SyncETA scores candidates and repairs the step only when several signals agree. Scheduled runs with Slack and email alerts, scenario version history, completion image comparison, and failure diagnosis by the project chatbot are included.",
+    "Data-Driven, Batched & Chained Runs: Run the same scenario repeatedly with multiple values from a dataset, and register login accounts in Site Auth Management so sign-in is handled automatically during generation and runs. Group scenarios into collections to run them serially or in parallel, and chain them into flows on the story canvas.",
+    "AI Test Reviews, Failure Guidance & Reports: After each run, AI writes a test review summarizing what was checked and what failed, and failed or partial runs show the cause and one next action. Period reports download as PDF, and during generation the live preview shows AI operating the browser in real time.",
+    "Team Collaboration, AI Models & Operations: Invite members by email, enforce role permissions on the server as well, and mention teammates in ticket comments. Choose the AI model for each project, such as Claude on Amazon Bedrock or an on-premises model, track token usage and estimated cost, and get alerted when spending reaches the amount you set. The app UI is available in Korean, English, Japanese, and Chinese, and new versions update right inside the app."
   ],
   "applicationCategory": "DeveloperApplication, BusinessApplication",
   "operatingSystem": "Windows 10, Windows 11, macOS 12+, Web",
   "url": "https://empasy.io/en/solutions/sync-eta.html",
   "image": "https://empasy.io/images/screenshots/sync-eta/screen_01.png",
-  "description": "Enterprise AI test automation combining Visual AI Analysis selector self-healing with deterministic Browser Automation Engine replay. Automate web checks from click recording, Excel sheets, and one-line prompts through full link/layout audits and one-click Bug Kanban re-verification.",
+  "description": "SyncETA is an AI test automation platform that builds E2E scenarios from a one-line prompt, a test case document, or recorded clicks, and handles broken link and design defect checks through Bug Kanban [Check now] re-verification without code. Coding agents such as Claude Code and Codex can also hand browser QA to SyncETA on your PC over MCP.",
   "offers": {
     "@type": "Offer",
     "price": "0",
@@ -114,50 +117,58 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "How does SyncETA AI test automation differ from traditional script-based testing tools or AI coding assistants?",
+      "name": "How is SyncETA different from script-based test frameworks or AI coding tools?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Traditional script frameworks require developers to maintain CSS/XPath selectors after every UI change, while AI coding assistants focus on drafting code that still needs developer intervention. SyncETA lets QA engineers, PMs, and developers build E2E checks via click recording, Excel sheets, or one-line prompts, replays recurring regression suites deterministically on the Browser Automation Engine with zero per-run LLM token cost, and invokes Visual AI Analysis and page-structure self-healing only when selectors break."
+        "text": "Script-based automation frameworks require developers to write code and fix selectors by hand after every UI change, and AI coding tools write code quickly but still leave real-browser verification to someone else. With SyncETA, planners and QA staff build E2E scenarios from sentences, documents, or clicks without code, and saved scenarios replay deterministically in a real browser. When a changed screen hides an element, candidates are scored and a step is repaired only when several signals agree, and coding agents can hand browser verification to SyncETA over MCP."
       }
     },
     {
       "@type": "Question",
-      "name": "Can non-developer QA staff or service operators use SyncETA immediately?",
+      "name": "Can QA staff and service operators without development experience use it right away?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes. Anyone can record everyday browser clicks, upload existing Excel/CSV test sheets, or run one-line prompts like checking sub-links and layout overlaps without writing test code."
+        "text": "Yes. Record clicks as you normally browse, upload an existing Excel test case document, or simply write a sentence such as 'check that the contact form is not submitted when required fields are empty.' You can also ask the project chatbot about failure causes or this week's bugs."
       }
     },
     {
       "@type": "Question",
-      "name": "Does it keep working when virtual security keypads or global cookie banners appear?",
+      "name": "How do I connect coding agents such as Claude Code or Codex?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes. SyncETA recognizes financial virtual security keypads, automatically closes global cookie consent popups, and masks sensitive personal information in recordings and captures."
+        "text": "Issue a connection key under [External agents] in project settings, then copy and paste the setup command provided for Claude Code, Codex, Cursor, or Antigravity. The agent sends test cases through MCP tools, and SyncETA builds and runs the scenario in a real browser on your PC, then returns per-case verdicts and screenshots. Test targets are limited to an allowlist, and the connection works on the same PC."
       }
     },
     {
       "@type": "Question",
-      "name": "How can we verify actual ROI without relying on exaggerated claims?",
+      "name": "Does it work with security virtual keypads or cookie consent popups on global sites?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Multi-page sampling, scenario-free link and overlap audits, keypad/cookie handling, photo-attached Kanban tickets, and one-click [Check Now] re-verification are guaranteed from day one. Time savings and pre-release defect counts are measured directly during a 2–4 week pilot on one live site."
+        "text": "Yes. It supports nProtect security virtual keypad input and automatically closes global cookie consent banners, and real account or personal data stored in datasets is not sent to the AI."
       }
     },
     {
       "@type": "Question",
-      "name": "Can we apply SyncETA to live websites and closed intranet systems?",
+      "name": "How can we verify the impact without exaggeration?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes. You can test existing websites without modifying application code, and run locally via the desktop app or on-premise server for VPN and air-gapped intranet systems."
+        "text": "Sentence- and document-based scenario creation, comparison sample pre-runs, broken link and design defect detection, ticket filing with screenshots, [Check now] re-verification, and coding agent MCP integration can be confirmed immediately. Time savings and defects caught before release are measured together with real numbers in a 2–4 week pilot on one live site."
       }
     },
     {
       "@type": "Question",
-      "name": "Does SyncETA integrate with Jira, Jenkins, GitHub Actions, and Slack?",
+      "name": "Does it work on live websites and air-gapped internal systems?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes. Alongside its built-in Bug Kanban board, SyncETA connects with Jira issue tracking, Jenkins and GitHub Actions deployment pipelines, and Slack or email alerts."
+        "text": "Yes. Register a URL and start checking without changing the website's code. Local execution in the desktop app or an on-premises server lets you safely check internal networks and VPN-only systems that block external access, and each project can use an on-premises AI model."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Does it connect to the tools we already use?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Bug Kanban tickets export to Excel with screenshots, and scheduler results can be delivered via Slack and email. Coding agent MCP integration plugs SyncETA into the development workflow, and release approvals can be managed by connecting to SyncVerse."
       }
     }
   ]
@@ -355,7 +366,7 @@
                 <div class="sol-hero-copy">
                     <p class="sol-eyebrow">SyncVerse Suite Core · AI Test Automation &amp; No-Code Web E2E QA</p>
                     <h1 class="sol-title">AI Test Automation · No-Code E2E Web QA &amp; Defect Tracking Platform</h1>
-                    <p class="sol-subtitle">Enterprise AI test automation combining Visual AI Analysis selector self-healing with deterministic Browser Automation Engine replay. Automate web checks from click recording, Excel sheets, and one-line prompts through full link/layout audits and one-click Bug Kanban re-verification.</p>
+                    <p class="sol-subtitle">SyncETA is an AI test automation platform that builds E2E scenarios from a one-line prompt, a test case document, or recorded clicks, and handles broken link and design defect checks through Bug Kanban [Check now] re-verification without code. Coding agents such as Claude Code and Codex can also hand browser QA to SyncETA on your PC over MCP.</p>
 
                     <div class="sol-actions">
                         <a href="/en/download_eta.html" class="btn btn-primary">Download SyncETA</a>
@@ -451,9 +462,9 @@
                             <button type="button" role="tab" class="sol-showcase-tab active"
                                 aria-selected="true"
                                 data-sol-tab
-                                data-slide-title="Project Dashboard · Pass Trends &amp; SSL Certificate Monitor"
+                                data-slide-title="Project Dashboard · Run Distribution, Pass-Rate Trend &amp; Bug Status"
                                 data-slide-route="SyncETA Desktop · Project Dashboard"
-                                data-slide-summary="Monitor test counts, pass-rate trends, failure cause ratios, active schedules, and site SSL certificate expiration in one unified dashboard with one-click reporting."
+                                data-slide-summary="See run result distribution, pass-rate trend, failure causes, bug status ratios, and SSL certificate status on one screen, and generate period reports."
                                 data-slide-img="/images/screenshots/sync-eta/screen_01.png"
                                 data-slide-demo="/en/download_eta.html"
                                 data-slide-external="false">
@@ -462,64 +473,64 @@
                             <button type="button" role="tab" class="sol-showcase-tab"
                                 aria-selected="false"
                                 data-sol-tab
-                                data-slide-title="Screen 1 · Browser Action Recorder &amp; Live Verification"
-                                data-slide-route="SyncETA Desktop · Scenario Recorder"
-                                data-slide-summary="Record real clicks, inputs, and scrolls into reusable blocks while automatically bypassing virtual security keypads, cookie banners, and masking sensitive data."
-                                data-slide-img="/images/screenshots/sync-eta/screen_02.png"
-                                data-slide-demo="/en/download_eta.html"
-                                data-slide-external="false">
-                                Action Recorder
-                            </button>
-                            <button type="button" role="tab" class="sol-showcase-tab"
-                                aria-selected="false"
-                                data-sol-tab
-                                data-slide-title="Screen 2 · Excel Test Sheet &amp; One-Line Prompt Conversion"
-                                data-slide-route="SyncETA Desktop · Studio Document Import"
-                                data-slide-summary="Upload existing Excel/CSV test specifications, select target rows, apply representative and sample URLs, and generate reusable scenarios in batch."
+                                data-slide-title="Create Scenario · Choose Words, Documents, or Clicks"
+                                data-slide-route="SyncETA Desktop · Create Scenario"
+                                data-slide-summary="Describe the test in a sentence, or pick test recommendations, a test case document, click recording, or broken link and design defect checks, and start generating right away."
                                 data-slide-img="/images/screenshots/sync-eta/screen_03.png"
                                 data-slide-demo="/en/download_eta.html"
                                 data-slide-external="false">
-                                Excel &amp; Prompt Import
+                                Create Scenario
                             </button>
                             <button type="button" role="tab" class="sol-showcase-tab"
                                 aria-selected="false"
                                 data-sol-tab
-                                data-slide-title="Screen 3 · Multi-Account Simultaneous Execution &amp; Video Replay"
-                                data-slide-route="SyncETA Desktop · Execution History Detail"
-                                data-slide-summary="Run isolated customer (Tab 0) and administrator (Tab 1) sessions together to validate end-to-end interactions with synchronized video playback and per-tab logs."
-                                data-slide-img="/images/screenshots/sync-eta/screen_04.png"
+                                data-slide-title="Scenario Management · Folder Tree, Versions &amp; Run History"
+                                data-slide-route="SyncETA Desktop · Scenarios"
+                                data-slide-summary="Organize scenarios by folder, URL, or document, and review the creating agent (such as Claude Code), case ID, version, latest result, and run history on one screen."
+                                data-slide-img="/images/screenshots/sync-eta/screen_02.png"
                                 data-slide-demo="/en/download_eta.html"
                                 data-slide-external="false">
-                                Multi-Account Test
+                                Scenario Management
                             </button>
                             <button type="button" role="tab" class="sol-showcase-tab"
                                 aria-selected="false"
                                 data-sol-tab
-                                data-slide-title="Screen 4 · Site Knowledge Graph Link Audit &amp; Overlap Detection"
-                                data-slide-route="SyncETA Desktop · Site Knowledge Graph"
-                                data-slide-summary="Automatically inspect every sub-link and detect text overlaps, empty regions, and redirect mismatches via the site knowledge graph without writing scenarios."
+                                data-slide-title="Broken Link &amp; Design Defect Inspection · Per-Viewport Checks &amp; AI Test Review"
+                                data-slide-route="SyncETA Desktop · Run History Detail"
+                                data-slide-summary="Check overlap, overflow, blank areas, image ratios, carousels, and dropdowns step by step at each viewport such as 1280px and 360px, with an AI review summarizing the run."
                                 data-slide-img="/images/screenshots/sync-eta/screen_05.png"
                                 data-slide-demo="/en/download_eta.html"
                                 data-slide-external="false">
-                                Link &amp; Visual Audit
+                                Defect Inspection
                             </button>
                             <button type="button" role="tab" class="sol-showcase-tab"
                                 aria-selected="false"
                                 data-sol-tab
-                                data-slide-title="Screen 5 · Bug Kanban Board &amp; One-Click [Check Now]"
-                                data-slide-route="SyncETA Desktop · Bug Kanban Board"
-                                data-slide-summary="Manage photo-attached defect tickets across Backlog, Open, Resolved, and Closed columns with duplicate blocking, [Not a Bug] memory, and one-click re-verification."
+                                data-slide-title="Bug Kanban · Ticket Numbers, Assignees, Priorities &amp; [Check now]"
+                                data-slide-route="SyncETA Desktop · Bug Kanban"
+                                data-slide-summary="Manage defect tickets across Backlog → Still present → Resolved → Closed, switch views by status, assignee, priority, or URL, and re-verify instantly with [Check now]."
                                 data-slide-img="/images/screenshots/sync-eta/screen_06.png"
                                 data-slide-demo="/en/download_eta.html"
                                 data-slide-external="false">
-                                Bug Kanban &amp; Recheck
+                                Bug Kanban
+                            </button>
+                            <button type="button" role="tab" class="sol-showcase-tab"
+                                aria-selected="false"
+                                data-sol-tab
+                                data-slide-title="External Agents · Claude Code, Codex, Cursor &amp; Antigravity"
+                                data-slide-route="SyncETA Desktop · Project Settings"
+                                data-slide-summary="Issue a connection key and paste the setup command for your agent. The coding agent then requests browser QA from SyncETA over MCP and receives the results."
+                                data-slide-img="/images/screenshots/sync-eta/screen_04.png"
+                                data-slide-demo="/en/download_eta.html"
+                                data-slide-external="false">
+                                Coding Agents
                             </button>
                     </div>
 
                     <div class="sol-showcase-frame">
                         <div class="sol-showcase-bar">
                             <div class="sol-showcase-bar-left">
-                                <span class="sol-showcase-title" data-sol-title>Project Dashboard · Pass Trends &amp; SSL Certificate Monitor</span>
+                                <span class="sol-showcase-title" data-sol-title>Project Dashboard · Run Distribution, Pass-Rate Trend &amp; Bug Status</span>
                                 <span class="sol-showcase-route" data-sol-route>SyncETA Desktop · Project Dashboard</span>
                             </div>
                             <div class="sol-showcase-bar-actions">
@@ -533,13 +544,13 @@
                         </div>
 
                         <div class="sol-showcase-viewport">
-                            <button type="button" class="sol-img-btn" data-sol-img-btn aria-label="SyncETA Project Dashboard · Pass Trends &amp; SSL Certificate Monitor">
-                                <img src="/images/screenshots/sync-eta/screen_01.png" alt="SyncETA - Project Dashboard · Pass Trends &amp; SSL Certificate Monitor" class="sol-showcase-img" loading="eager" data-sol-img>
+                            <button type="button" class="sol-img-btn" data-sol-img-btn aria-label="SyncETA Project Dashboard · Run Distribution, Pass-Rate Trend &amp; Bug Status">
+                                <img src="/images/screenshots/sync-eta/screen_01.png" alt="SyncETA - Project Dashboard · Run Distribution, Pass-Rate Trend &amp; Bug Status" class="sol-showcase-img" loading="eager" data-sol-img>
                             </button>
                         </div>
                     </div>
 
-                    <p class="sol-showcase-caption" data-sol-caption>Monitor test counts, pass-rate trends, failure cause ratios, active schedules, and site SSL certificate expiration in one unified dashboard with one-click reporting.</p>
+                    <p class="sol-showcase-caption" data-sol-caption>See run result distribution, pass-rate trend, failure causes, bug status ratios, and SSL certificate status on one screen, and generate period reports.</p>
                 </div>
             </div>
         </section>
@@ -549,7 +560,7 @@
                 <div class="ed-head">
                     <p class="ed-kicker">Workflow Impact</p>
                     <h2 class="ed-title">How does it improve on traditional workflows?</h2>
-                    <p class="ed-desc">Run scalable AI test automation across hundreds of regional and product pages using representative and sample URLs, self-heal broken selectors when UI changes, count only verified checks as passed, and honestly flag uncertain screens as [Needs Review] with screenshots.</p>
+                    <p class="ed-desc">Build scenarios from sentences, documents, or clicks, record only what a real browser confirmed as passed, and separate ambiguous results as [Needs review]. Changes made by coding agents can be handed straight to SyncETA for verification over MCP.</p>
                 </div>
 
                 <div class="sol-compare-grid">
@@ -558,15 +569,15 @@
                         <ul>
                             <li>
                                 <span class="sol-compare-mark is-minus" aria-hidden="true">&#8722;</span>
-                                <span>Time limits force teams to manually check only one or two of hundreds of regional/product pages, while minor layout changes break scripts.</span>
+                                <span>With hundreds of country and product pages, teams manually check only one or two representative pages, and existing scripts break whenever the screen changes slightly.</span>
                             </li>
                             <li>
                                 <span class="sol-compare-mark is-minus" aria-hidden="true">&#8722;</span>
-                                <span>Virtual security keypads and global cookie popups halt automation, leaving subtle text overlaps and broken 404 links to manual eye checks.</span>
+                                <span>Broken links, overlapping text, and broken images have to be found by eye, and re-checking mobile viewports takes even more time.</span>
                             </li>
                             <li>
                                 <span class="sol-compare-mark is-minus" aria-hidden="true">&#8722;</span>
-                                <span>Unchecked areas risk slipping through as passed, and every bug requires manual spreadsheet screenshots and full re-clicks after fixes.</span>
+                                <span>Coding agents ship features fast, but someone still has to verify them in a real browser, capture defects into spreadsheets, and click through everything again after each fix.</span>
                             </li>
                         </ul>
                     </div>
@@ -576,15 +587,15 @@
                         <ul>
                             <li>
                                 <span class="sol-compare-mark is-plus" aria-hidden="true">&#10003;</span>
-                                <span>Cover multi-region/product pages via representative &amp; sample URLs using recording, Excel, or one-line prompts with automatic UI relocation.</span>
+                                <span>Create scenarios from a one-line prompt, a test case document, or recorded clicks, and pre-run comparison samples to confirm they fit other pages on the same template.</span>
                             </li>
                             <li>
                                 <span class="sol-compare-mark is-plus" aria-hidden="true">&#10003;</span>
-                                <span>Bypass virtual keypads and cookie banners automatically, and audit every sub-link (404) and layout overlap without pre-written scripts.</span>
+                                <span>Inspect broken links and design defects across viewport sizes, record only confirmed passes, and separate ambiguous results as [Needs review].</span>
                             </li>
                             <li>
                                 <span class="sol-compare-mark is-plus" aria-hidden="true">&#10003;</span>
-                                <span>Count only verified checks as passed, flag uncertain screens as [Needs Review], and re-verify photo Kanban tickets with one click on [Check Now].</span>
+                                <span>Coding agents hand tests to SyncETA over MCP and fix issues from the results, while defects are re-verified with one [Check now] on Bug Kanban tickets.</span>
                             </li>
                         </ul>
                     </div>
@@ -602,33 +613,48 @@
                 <div class="sol-features-grid">
                     <article class="sol-feature-card">
                         <span class="sol-feature-no">01</span>
-                        <h3>Browser Action Recorder</h3>
-                        <p>Record clicks, inputs, and scrolls into reusable action blocks while automatically handling security virtual keypads, global cookie consent banners, and personal data masking.</p>
+                        <h3>AI Scenarios from Words, Documents, or Clicks</h3>
+                        <p>Describe the test you want in a sentence and AI performs it in a real browser and turns it into a scenario. Convert Excel or QA test case documents, record clicks yourself (including a right-click assertion menu and file upload capture), or get test recommendations from just a URL, all from one screen, and pre-run comparison samples to confirm the scenario fits other pages built on the same template. Generate several scenarios side by side, and pick up a stopped generation with [Continue].</p>
                     </article>
                     <article class="sol-feature-card">
                         <span class="sol-feature-no">02</span>
-                        <h3>Excel &amp; One-Line Prompt Test Conversion</h3>
-                        <p>Upload existing Excel/CSV test sheets or type a single sentence to generate checks, backed by representative/sample URL targeting and pre-run validation.</p>
+                        <h3>Find Broken Links and Design Defects</h3>
+                        <p>SyncETA opens each page and follows its links to catch broken links and wrong destinations, plus design defects such as overlapping text, broken images, blank areas, and horizontal overflow. It checks multiple viewport sizes and web accessibility in the same run and records a severity and screenshots for each defect.</p>
                     </article>
                     <article class="sol-feature-card">
                         <span class="sol-feature-no">03</span>
-                        <h3>Multi-Account Simultaneous Testing</h3>
-                        <p>Open two isolated browser sessions side by side (such as customer and admin) to verify real-time cross-role workflows and separate per-role logs.</p>
+                        <h3>Bug Kanban &amp; [Check now] Re-verification</h3>
+                        <p>Defects become tickets with a ticket number, assignee, priority (P0–P4), and due date, managed across Backlog → Still present → Resolved → Closed. Re-verify with a single [Check now], items marked [Not a bug] are never filed again, and the board exports to Excel with screenshots.</p>
                     </article>
                     <article class="sol-feature-card">
                         <span class="sol-feature-no">04</span>
-                        <h3>Full Link &amp; Visual Defect Audit</h3>
-                        <p>Without pre-built scenarios, crawl sub-links via a site knowledge graph to catch 404 errors, destination mismatches, text overlaps, empty regions, and broken media playback.</p>
+                        <h3>Coding Agent QA over MCP</h3>
+                        <p>After implementing a feature, coding agents such as Claude Code, Codex, Cursor, and Antigravity request a test from SyncETA on your PC over MCP. SyncETA builds and re-runs the scenario in a real browser, returns per-case verdicts, failure details, and screenshots, and keeps the result in a folder as a regression asset.</p>
                     </article>
                     <article class="sol-feature-card">
                         <span class="sol-feature-no">05</span>
-                        <h3>Bug Kanban Board &amp; [Check Now] Recheck</h3>
-                        <p>Auto-create tickets with defect captures across Backlog, Open, Resolved, and Closed stages, block duplicate tickets, remember [Not a Bug] decisions, and re-verify in one click.</p>
+                        <h3>Honest Verdicts, Fewer False Positives</h3>
+                        <p>Only what was clearly confirmed is recorded as passed, and ambiguous results are separated as [Needs review]. Criteria that were not requested are never filed as confirmed bugs, design defects are confirmed by a majority vote across several AI judgments, and intended behavior can be registered as an exclusion so the same ticket is not filed again.</p>
                     </article>
                     <article class="sol-feature-card">
                         <span class="sol-feature-no">06</span>
-                        <h3>Honest [Needs Review] Triage &amp; Scheduled Audits</h3>
-                        <p>Count only verified checks as passed, separate uncertain screens with screenshots, and connect scheduled runs with Jira, Jenkins, GitHub Actions, and Slack.</p>
+                        <h3>Stable Replay, Scheduling &amp; Version History</h3>
+                        <p>Saved scenarios replay as-is in a real browser. When a changed screen hides an element, SyncETA scores candidates and repairs the step only when several signals agree. Scheduled runs with Slack and email alerts, scenario version history, completion image comparison, and failure diagnosis by the project chatbot are included.</p>
+                    </article>
+                    <article class="sol-feature-card">
+                        <span class="sol-feature-no">07</span>
+                        <h3>Data-Driven, Batched &amp; Chained Runs</h3>
+                        <p>Run the same scenario repeatedly with multiple values from a dataset, and register login accounts in Site Auth Management so sign-in is handled automatically during generation and runs. Group scenarios into collections to run them serially or in parallel, and chain them into flows on the story canvas.</p>
+                    </article>
+                    <article class="sol-feature-card">
+                        <span class="sol-feature-no">08</span>
+                        <h3>AI Test Reviews, Failure Guidance &amp; Reports</h3>
+                        <p>After each run, AI writes a test review summarizing what was checked and what failed, and failed or partial runs show the cause and one next action. Period reports download as PDF, and during generation the live preview shows AI operating the browser in real time.</p>
+                    </article>
+                    <article class="sol-feature-card">
+                        <span class="sol-feature-no">09</span>
+                        <h3>Team Collaboration, AI Models &amp; Operations</h3>
+                        <p>Invite members by email, enforce role permissions on the server as well, and mention teammates in ticket comments. Choose the AI model for each project, such as Claude on Amazon Bedrock or an on-premises model, track token usage and estimated cost, and get alerted when spending reaches the amount you set. The app UI is available in Korean, English, Japanese, and Chinese, and new versions update right inside the app.</p>
                     </article>
                 </div>
 
@@ -637,18 +663,18 @@
                     <div class="sol-steps-grid">
                         <div class="sol-step-card">
                             <span class="sol-step-label">STEP 01</span>
-                            <h4>Phase 1 · Prepare Check Scenarios</h4>
-                            <p>Record browser actions or convert existing Excel sheets and one-line prompts, then pre-validate against sample URLs to prevent brittle tests.</p>
+                            <h4>Phase 1 · Prepare Scenarios</h4>
+                            <p>Describe the test in a sentence or build it from a test case document or click recording, then pre-run comparison samples. Coding agents can request tests directly over MCP.</p>
                         </div>
                         <div class="sol-step-card">
                             <span class="sol-step-label">STEP 02</span>
-                            <h4>Phase 2 · Auto-Execute &amp; Classify Screens</h4>
-                            <p>Launch real browsers to audit sub-links and layout overlaps, relocate shifted buttons automatically, and classify results into Pass, Defect, or [Needs Review].</p>
+                            <h4>Phase 2 · Run &amp; Classify</h4>
+                            <p>Replay scenarios in a real browser and inspect broken links and design defects, sorting results into passed, failed, and [Needs review]. When the screen changes, only elements backed by matching evidence are repaired.</p>
                         </div>
                         <div class="sol-step-card">
                             <span class="sol-step-label">STEP 03</span>
-                            <h4>Phase 3 · Track Defects &amp; One-Click Recheck</h4>
-                            <p>Review failure videos, plain-language causes, and photo-attached Kanban tickets, then verify fixes immediately with the [Check Now] button.</p>
+                            <h4>Phase 3 · Defect Tickets &amp; Re-verification</h4>
+                            <p>Manage tickets with screenshots of the failure and a cause summary on Bug Kanban with assignees and priorities, then re-verify with one [Check now] after the fix.</p>
                         </div>
                     </div>
                 </div>
@@ -670,7 +696,7 @@
                         <div class="sol-entry-card is-primary">
                             <div class="sol-entry-info">
                                 <div class="sol-entry-title">SyncETA Desktop App Download</div>
-                                <p class="sol-entry-desc">Download Windows and macOS installers to start browser recording, Excel conversion, and site audits right on your PC.</p>
+                                <p class="sol-entry-desc">Download the Windows and macOS installers to start AI scenario generation, defect inspection, and Bug Kanban right on your PC.</p>
                             </div>
                             <a href="/en/download_eta.html" class="btn btn-sm btn-primary">Open Download Page</a>
                         </div>
@@ -795,26 +821,26 @@
                         <div class="sol-try-card">
                             <div class="sol-try-meta">
                                 <span class="sol-try-step">01</span>
-                                <span class="sol-try-menu">Recorder &amp; Excel Import</span>
+                                <span class="sol-try-menu">Create Scenario</span>
                             </div>
-                            <h4>Record Clicks or Upload Existing Spreadsheets</h4>
-                            <p>Enter your target URL to record actions directly, or upload an existing Excel test sheet with sample URLs to generate reusable scenarios.</p>
+                            <h4>Build Your First Scenario from One Sentence</h4>
+                            <p>Choose [Describe the test you want], enter the URL and what to verify, and start generating right away.</p>
                         </div>
                         <div class="sol-try-card">
                             <div class="sol-try-meta">
                                 <span class="sol-try-step">02</span>
-                                <span class="sol-try-menu">Studio · Site Audit</span>
+                                <span class="sol-try-menu">Broken Links &amp; Design Defects</span>
                             </div>
-                            <h4>Run Full Link &amp; Visual Overlap Audits via One Line</h4>
-                            <p>Run a link and design audit without pre-written scripts to see 404 detection, text-overlap highlights, and honest [Needs Review] triage.</p>
+                            <h4>Inspect Links and Design from Just a URL</h4>
+                            <p>Review severity and screenshots for each defect, per-viewport results, and [Needs review] classifications.</p>
                         </div>
                         <div class="sol-try-card">
                             <div class="sol-try-meta">
                                 <span class="sol-try-step">03</span>
-                                <span class="sol-try-menu">Bug Kanban Board</span>
+                                <span class="sol-try-menu">Bug Kanban</span>
                             </div>
-                            <h4>Triage Photo Tickets &amp; Re-verify with [Check Now]</h4>
-                            <p>Inspect auto-generated defect cards with screenshots and click [Check Now] to verify that a specific bug is resolved.</p>
+                            <h4>Triage Tickets &amp; Re-verify with [Check now]</h4>
+                            <p>Assign owners and priorities to defect tickets and re-check only that defect with a single [Check now] button.</p>
                         </div>
                     </div>
                 </div>
@@ -832,15 +858,15 @@
                 <div class="sol-adoption-grid">
                     <div class="sol-adoption-card">
                         <h3>Phase 1 (2–4 Weeks) · Pilot One Live Website</h3>
-                        <p>Select one operating web system, set up recorded and Excel-based checks, and establish common criteria using representative and sample URLs.</p>
+                        <p>Pick one live web system, prepare scenarios from sentences, documents, or recordings, and align check criteria across same-template pages with comparison samples.</p>
                     </div>
                     <div class="sol-adoption-card">
                         <h3>Phase 2 (4–8 Weeks) · Scheduled Audits &amp; Bug Kanban</h3>
-                        <p>Run scheduled regression and full link/layout audits, operate Bug Kanban [Check Now] re-checks, and measure actual QA time savings.</p>
+                        <p>Run scheduled regression tests and broken link and design defect checks, then measure [Check now] re-verification and manual time savings directly.</p>
                     </div>
                     <div class="sol-adoption-card">
-                        <h3>Phase 3 (Scale-Out) · Multi-Site &amp; Toolchain Integration</h3>
-                        <p>Expand across departments and services while connecting Jira, Jenkins, GitHub Actions, Slack notifications, and private intranet servers.</p>
+                        <h3>Phase 3 (Scale-Out) · Multi-Site &amp; Development Workflow</h3>
+                        <p>Once value is proven, extend to other web services and settle in with coding agent MCP integration, Slack and email alerts, and air-gapped internal operation.</p>
                     </div>
                 </div>
 
@@ -849,38 +875,44 @@
                     <div class="sol-faq-list">
                     <div class="faq-item">
                         <details open>
-                            <summary>How does SyncETA AI test automation differ from traditional script-based testing tools or AI coding assistants?</summary>
-                            <div class="faq-answer">Traditional script frameworks require developers to maintain CSS/XPath selectors after every UI change, while AI coding assistants focus on drafting code that still needs developer intervention. SyncETA lets QA engineers, PMs, and developers build E2E checks via click recording, Excel sheets, or one-line prompts, replays recurring regression suites deterministically on the Browser Automation Engine with zero per-run LLM token cost, and invokes Visual AI Analysis and page-structure self-healing only when selectors break.</div>
+                            <summary>How is SyncETA different from script-based test frameworks or AI coding tools?</summary>
+                            <div class="faq-answer">Script-based automation frameworks require developers to write code and fix selectors by hand after every UI change, and AI coding tools write code quickly but still leave real-browser verification to someone else. With SyncETA, planners and QA staff build E2E scenarios from sentences, documents, or clicks without code, and saved scenarios replay deterministically in a real browser. When a changed screen hides an element, candidates are scored and a step is repaired only when several signals agree, and coding agents can hand browser verification to SyncETA over MCP.</div>
                         </details>
                     </div>
                     <div class="faq-item">
                         <details>
-                            <summary>Can non-developer QA staff or service operators use SyncETA immediately?</summary>
-                            <div class="faq-answer">Yes. Anyone can record everyday browser clicks, upload existing Excel/CSV test sheets, or run one-line prompts like checking sub-links and layout overlaps without writing test code.</div>
+                            <summary>Can QA staff and service operators without development experience use it right away?</summary>
+                            <div class="faq-answer">Yes. Record clicks as you normally browse, upload an existing Excel test case document, or simply write a sentence such as 'check that the contact form is not submitted when required fields are empty.' You can also ask the project chatbot about failure causes or this week's bugs.</div>
                         </details>
                     </div>
                     <div class="faq-item">
                         <details>
-                            <summary>Does it keep working when virtual security keypads or global cookie banners appear?</summary>
-                            <div class="faq-answer">Yes. SyncETA recognizes financial virtual security keypads, automatically closes global cookie consent popups, and masks sensitive personal information in recordings and captures.</div>
+                            <summary>How do I connect coding agents such as Claude Code or Codex?</summary>
+                            <div class="faq-answer">Issue a connection key under [External agents] in project settings, then copy and paste the setup command provided for Claude Code, Codex, Cursor, or Antigravity. The agent sends test cases through MCP tools, and SyncETA builds and runs the scenario in a real browser on your PC, then returns per-case verdicts and screenshots. Test targets are limited to an allowlist, and the connection works on the same PC.</div>
                         </details>
                     </div>
                     <div class="faq-item">
                         <details>
-                            <summary>How can we verify actual ROI without relying on exaggerated claims?</summary>
-                            <div class="faq-answer">Multi-page sampling, scenario-free link and overlap audits, keypad/cookie handling, photo-attached Kanban tickets, and one-click [Check Now] re-verification are guaranteed from day one. Time savings and pre-release defect counts are measured directly during a 2–4 week pilot on one live site.</div>
+                            <summary>Does it work with security virtual keypads or cookie consent popups on global sites?</summary>
+                            <div class="faq-answer">Yes. It supports nProtect security virtual keypad input and automatically closes global cookie consent banners, and real account or personal data stored in datasets is not sent to the AI.</div>
                         </details>
                     </div>
                     <div class="faq-item">
                         <details>
-                            <summary>Can we apply SyncETA to live websites and closed intranet systems?</summary>
-                            <div class="faq-answer">Yes. You can test existing websites without modifying application code, and run locally via the desktop app or on-premise server for VPN and air-gapped intranet systems.</div>
+                            <summary>How can we verify the impact without exaggeration?</summary>
+                            <div class="faq-answer">Sentence- and document-based scenario creation, comparison sample pre-runs, broken link and design defect detection, ticket filing with screenshots, [Check now] re-verification, and coding agent MCP integration can be confirmed immediately. Time savings and defects caught before release are measured together with real numbers in a 2–4 week pilot on one live site.</div>
                         </details>
                     </div>
                     <div class="faq-item">
                         <details>
-                            <summary>Does SyncETA integrate with Jira, Jenkins, GitHub Actions, and Slack?</summary>
-                            <div class="faq-answer">Yes. Alongside its built-in Bug Kanban board, SyncETA connects with Jira issue tracking, Jenkins and GitHub Actions deployment pipelines, and Slack or email alerts.</div>
+                            <summary>Does it work on live websites and air-gapped internal systems?</summary>
+                            <div class="faq-answer">Yes. Register a URL and start checking without changing the website's code. Local execution in the desktop app or an on-premises server lets you safely check internal networks and VPN-only systems that block external access, and each project can use an on-premises AI model.</div>
+                        </details>
+                    </div>
+                    <div class="faq-item">
+                        <details>
+                            <summary>Does it connect to the tools we already use?</summary>
+                            <div class="faq-answer">Bug Kanban tickets export to Excel with screenshots, and scheduler results can be delivered via Slack and email. Coding agent MCP integration plugs SyncETA into the development workflow, and release approvals can be managed by connecting to SyncVerse.</div>
                         </details>
                     </div>
                     </div>
@@ -1030,7 +1062,7 @@
 
     <div id="sol-lightbox" class="sol-lightbox" role="dialog" aria-modal="true" aria-label="SyncETA">
         <div class="sol-lightbox-bar">
-            <span id="sol-lightbox-title" class="sol-lightbox-title">Project Dashboard · Pass Trends &amp; SSL Certificate Monitor</span>
+            <span id="sol-lightbox-title" class="sol-lightbox-title">Project Dashboard · Run Distribution, Pass-Rate Trend &amp; Bug Status</span>
             <button type="button" id="sol-lightbox-close" class="sol-lightbox-close" aria-label="Close zoom">Close</button>
         </div>
         <div class="sol-lightbox-stage">

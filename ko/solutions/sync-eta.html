@@ -19,7 +19,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>SyncETA — AI 테스트 자동화 · 노코드 E2E 웹 화면 점검 및 결함 관리 플랫폼 | 엠파시(Empasy)</title>
-    <meta name="description" content="시각 AI 분석 기반 셀렉터 자가 치유(Self-Healing)와 결정론적 브라우저 자동화 엔진 재생을 결합한 AI 테스트 자동화 플랫폼 SyncETA(씽크이티에이). 브라우저 동작 녹화·엑셀·한 줄 문장 변환부터 링크·화면 결함 전수 검사와 버그 칸반 원클릭 재검증까지 코딩 없이 처리합니다.">
+    <meta name="description" content="문장 한 줄·테스트 케이스 문서·클릭 녹화로 E2E 시나리오를 만들고, 깨진 링크·디자인 결함 검사와 버그 칸반 [지금 확인] 재검증까지 코딩 없이 처리하는 AI 테스트 자동화 플랫폼 SyncETA(씽크이티에이). Claude Code·Codex 같은 코딩 에이전트도 MCP로 내 PC의 SyncETA에 브라우저 QA를 맡길 수 있습니다.">
     <meta name="author" content="주식회사 엠파시 (Empasy Inc.)">
     <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
     <link rel="canonical" href="https://empasy.io/ko/solutions/sync-eta.html">
@@ -31,12 +31,12 @@
     <meta property="og:site_name" content="엠파시 (Empasy)">
     <meta property="og:locale" content="ko_KR">
     <meta property="og:title" content="SyncETA — AI 테스트 자동화 · 노코드 E2E 웹 화면 점검 및 결함 관리 플랫폼 | 엠파시(Empasy)">
-    <meta property="og:description" content="시각 AI 분석 기반 셀렉터 자가 치유(Self-Healing)와 결정론적 브라우저 자동화 엔진 재생을 결합한 AI 테스트 자동화 플랫폼 SyncETA(씽크이티에이). 브라우저 동작 녹화·엑셀·한 줄 문장 변환부터 링크·화면 결함 전수 검사와 버그 칸반 원클릭 재검증까지 코딩 없이 처리합니다.">
+    <meta property="og:description" content="문장 한 줄·테스트 케이스 문서·클릭 녹화로 E2E 시나리오를 만들고, 깨진 링크·디자인 결함 검사와 버그 칸반 [지금 확인] 재검증까지 코딩 없이 처리하는 AI 테스트 자동화 플랫폼 SyncETA(씽크이티에이). Claude Code·Codex 같은 코딩 에이전트도 MCP로 내 PC의 SyncETA에 브라우저 QA를 맡길 수 있습니다.">
     <meta property="og:url" content="https://empasy.io/ko/solutions/sync-eta.html">
     <meta property="og:image" content="https://empasy.io/images/screenshots/sync-eta/screen_01.png">
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title" content="SyncETA — AI 테스트 자동화 · 노코드 E2E 웹 화면 점검 및 결함 관리 플랫폼 | 엠파시(Empasy)">
-    <meta name="twitter:description" content="시각 AI 분석 기반 셀렉터 자가 치유(Self-Healing)와 결정론적 브라우저 자동화 엔진 재생을 결합한 AI 테스트 자동화 플랫폼 SyncETA(씽크이티에이). 브라우저 동작 녹화·엑셀·한 줄 문장 변환부터 링크·화면 결함 전수 검사와 버그 칸반 원클릭 재검증까지 코딩 없이 처리합니다.">
+    <meta name="twitter:description" content="문장 한 줄·테스트 케이스 문서·클릭 녹화로 E2E 시나리오를 만들고, 깨진 링크·디자인 결함 검사와 버그 칸반 [지금 확인] 재검증까지 코딩 없이 처리하는 AI 테스트 자동화 플랫폼 SyncETA(씽크이티에이). Claude Code·Codex 같은 코딩 에이전트도 MCP로 내 PC의 SyncETA에 브라우저 QA를 맡길 수 있습니다.">
     <meta name="twitter:image" content="https://empasy.io/images/screenshots/sync-eta/screen_01.png">
     <link rel="icon" href="/favicon.ico" type="image/x-icon">
     <link rel="stylesheet" as="style" crossorigin href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable.min.css">
@@ -57,18 +57,21 @@
     "https://demo.empasy.io/products/sync-eta/"
   ],
   "featureList": [
-    "브라우저 동작 레코더: 클릭·입력·스크롤을 실시간 기록해 재사용 블록으로 저장하며, 보안 가상 키패드 자동 인식, 글로벌 쿠키 배너 닫기, 민감 개인정보 마스킹을 지원합니다.",
-    "엑셀 및 한 줄 문장 테스트 변환: 기존 엑셀·CSV 시험표를 업로드하거나 한 줄 문장으로 즉시 점검을 구성하며, 대표·표본 주소 사전 실행과 대화형 실시간 방향 조정으로 오류를 방지합니다.",
-    "멀티 계정 동시 테스트: 고객 화면과 관리자 화면처럼 서로 다른 계정 2개를 독립 로그인 세션으로 동시에 띄워 실시간 상호작용과 역할별 오류 로그를 한 번에 검증합니다.",
-    "링크 전수 검사 및 화면 디자인 진단: 시나리오 없이도 사이트 지식그래프로 하위 링크 404·의미 불일치·글자 겹침·빈 영역·미디어 재생 오류를 찾아내고, 화면 개편 시 변경된 버튼 위치도 자동으로 찾습니다.",
-    "버그 칸반 보드 및 [지금 확인] 재검증: 문제 사진이 첨부된 티켓을 자동 생성해 대기→아직 있음→해결됨→종료 단계로 관리하며, 중복 발권 차단·[버그가 아닙니다] 영구 기억·원클릭 즉시 재검증을 제공합니다.",
-    "정직한 [확인 필요] 분류 및 정기 스케줄러: 확실히 확인한 것만 정상으로 기록하고 애매한 화면은 사진과 함께 분리하며, 새벽·배포 직후 정기 자동 실행과 Jira·Jenkins·GitHub Actions·Slack 연동을 지원합니다."
+    "말·문서·클릭으로 만드는 AI 시나리오: 원하는 테스트를 문장으로 설명하면 AI가 실제 브라우저로 직접 해 보고 시나리오로 만듭니다. 엑셀·QA 테스트 케이스 문서 변환, 브라우저 직접 녹화(우클릭 검증 메뉴·파일 업로드 기록 포함), 주소만 넣는 테스트 추천까지 한 화면에서 고르고, 비교 표본 주소로 미리 실행해 같은 틀의 다른 페이지에도 맞는지 확인합니다. 여러 시나리오를 나란히 생성하고, 중간에 멈춘 생성은 [이어서 생성]으로 계속합니다.",
+    "깨진 링크·디자인 결함 찾기: 페이지를 열고 링크를 눌러 들어가 보며 깨진 링크·엉뚱한 이동과 글자 겹침·깨진 이미지·빈 영역·가로 넘침 같은 디자인 결함을 찾습니다. 데스크톱·모바일 등 여러 화면 크기와 웹 접근성까지 함께 검사하고, 결함마다 심각도와 사진을 남깁니다.",
+    "버그 칸반 · [지금 확인] 재검증: 발견된 결함은 티켓 번호·담당자·우선순위(P0~P4)·마감일이 붙은 티켓으로 백로그 → 아직 있음 → 해결됨 → 종료됨에서 관리합니다. [지금 확인] 한 번으로 재검증하고, [버그가 아닙니다]로 표시한 항목은 다시 올리지 않으며, 스크린샷이 담긴 엑셀로 내려받을 수 있습니다.",
+    "코딩 에이전트 QA 연동 (MCP): Claude Code·Codex·Cursor·Antigravity 같은 코딩 에이전트가 기능을 구현한 뒤 MCP로 내 PC의 SyncETA에 테스트를 요청합니다. SyncETA가 실제 브라우저로 시나리오를 만들고 다시 실행해 케이스별 판정·실패 내용·스크린샷을 돌려주며, 결과는 회귀 테스트 자산으로 폴더에 쌓입니다.",
+    "정직한 판정 · 오탐 줄이기: 확실히 확인한 것만 통과로 기록하고 애매한 결과는 [확인 필요]로 분리합니다. 요청에 없는 기준은 확정 버그로 올리지 않고, 디자인 결함은 여러 AI 판정의 다수결로 확정하며, 의도된 동작은 제외 기준으로 등록해 같은 티켓이 반복 발권되지 않게 합니다.",
+    "안정적인 재생 · 정기 실행 · 버전 기록: 저장된 시나리오는 실제 브라우저에서 그대로 재생하고, 화면이 바뀌어 요소를 못 찾으면 후보를 점수로 추려 여러 근거가 맞을 때만 고칩니다. 스케줄러 정기 실행과 Slack·이메일 알림, 시나리오 버전 기록과 완료 이미지 비교, 프로젝트 챗봇의 실패 원인 진단을 지원합니다.",
+    "데이터셋·콜렉션·스토리로 반복·묶음 실행: 같은 시나리오를 데이터셋의 여러 값으로 반복 실행하고, 사이트 인증 관리에 로그인 계정을 등록해 두면 생성·실행 때 로그인을 자동으로 처리합니다. 여러 시나리오는 콜렉션으로 묶어 직렬·병렬로 실행하고, 스토리 캔버스에서 흐름으로 이어 돌립니다.",
+    "AI 테스트 리뷰 · 실패 원인 안내 · 리포트: 실행이 끝나면 AI가 테스트 리뷰를 만들어 무엇을 확인했고 무엇이 걸렸는지 요약하고, 실패하거나 일부만 끝난 실행에는 원인과 다음에 할 일을 알려 줍니다. 기간별 리포트는 PDF로 내려받고, 생성 중에는 라이브 프리뷰로 AI가 브라우저를 다루는 모습을 그대로 봅니다.",
+    "팀 협업 · AI 모델 · 운영 관리: 멤버를 이메일로 초대하고 역할별 권한을 서버에서도 적용하며, 티켓 댓글에서 동료를 멘션합니다. 프로젝트마다 쓸 AI 모델(Amazon Bedrock의 Claude 또는 사내 온프레미스 모델)을 정하고, 토큰 사용량과 예상 금액을 확인하며 정한 금액에 닿으면 알림을 받습니다. 앱 화면은 한국어·영어·일본어·중국어를 지원하고, 새 버전은 앱 안에서 바로 업데이트합니다."
   ],
   "applicationCategory": "DeveloperApplication, BusinessApplication",
   "operatingSystem": "Windows 10, Windows 11, macOS 12+, Web",
   "url": "https://empasy.io/ko/solutions/sync-eta.html",
   "image": "https://empasy.io/images/screenshots/sync-eta/screen_01.png",
-  "description": "시각 AI 분석 기반 셀렉터 자가 치유(Self-Healing)와 결정론적 브라우저 자동화 엔진 재생을 결합한 AI 테스트 자동화 플랫폼 SyncETA(씽크이티에이). 브라우저 동작 녹화·엑셀·한 줄 문장 변환부터 링크·화면 결함 전수 검사와 버그 칸반 원클릭 재검증까지 코딩 없이 처리합니다.",
+  "description": "문장 한 줄·테스트 케이스 문서·클릭 녹화로 E2E 시나리오를 만들고, 깨진 링크·디자인 결함 검사와 버그 칸반 [지금 확인] 재검증까지 코딩 없이 처리하는 AI 테스트 자동화 플랫폼 SyncETA(씽크이티에이). Claude Code·Codex 같은 코딩 에이전트도 MCP로 내 PC의 SyncETA에 브라우저 QA를 맡길 수 있습니다.",
   "offers": {
     "@type": "Offer",
     "price": "0",
@@ -118,7 +121,7 @@
       "name": "기존 스크립트 기반 테스트 도구나 AI 코딩 도구와 SyncETA AI 테스트 자동화의 차이는 무엇인가요?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "기존 스크립트 기반 자동화 프레임워크는 개발자가 코드를 직접 작성하고 UI 변경마다 셀렉터를 수동 수정해야 하며, AI 코딩 도구는 코드 초안 작성에 집중되어 매 실행·수정에 개발자 개입이 필요합니다. SyncETA는 기획자·QA 담당자도 코딩 없이 클릭 녹화·엑셀·한 줄 문장으로 E2E 시나리오를 만들고, 평상시 반복 회귀 테스트는 LLM 토큰 비용 없이 결정론적 브라우저 자동화 엔진으로 고속 재생하며, UI가 바뀌어 셀렉터가 깨질 때만 시각 AI 분석과 화면 구조 문맥으로 자가 치유(Self-Healing)합니다."
+        "text": "기존 스크립트 기반 자동화 프레임워크는 개발자가 코드를 직접 작성하고 UI 변경마다 셀렉터를 수동 수정해야 하며, AI 코딩 도구는 코드는 빨리 만들어도 실제 브라우저 확인은 따로 필요합니다. SyncETA는 기획자·QA 담당자가 코딩 없이 문장·문서·클릭으로 E2E 시나리오를 만들고, 저장된 시나리오는 실제 브라우저에서 결정론적으로 재생합니다. 화면이 바뀌어 요소를 못 찾으면 후보를 점수로 추려 여러 근거가 맞을 때만 고치고, 코딩 에이전트는 MCP로 SyncETA에 브라우저 검증을 맡길 수 있습니다."
       }
     },
     {
@@ -126,7 +129,15 @@
       "name": "개발자가 아닌 QA 담당자나 서비스 운영자도 바로 쓸 수 있나요?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "네. 브라우저에서 평소처럼 클릭한 동작을 그대로 녹화하거나, 기존 엑셀 시험표 업로드 및 '하위 링크 검사해줘', '화면 깨짐 봐줘' 같은 한 줄 문장만으로 자동 점검을 실행할 수 있습니다."
+        "text": "네. 브라우저에서 평소처럼 클릭한 동작을 녹화하거나, 기존 엑셀 테스트 케이스 문서를 올리거나, '문의 폼에서 필수 항목이 비면 접수되지 않는지 확인해 줘' 같은 문장만으로 시나리오를 만들 수 있습니다. 프로젝트 챗봇에게 실패 원인이나 이번 주 버그 현황을 물어볼 수도 있습니다."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Claude Code·Codex 같은 코딩 에이전트와는 어떻게 연결하나요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "프로젝트 설정의 [외부 에이전트 연결]에서 연결 키를 발급하고, Claude Code·Codex·Cursor·Antigravity별로 제공되는 등록 명령을 복사해 붙이면 됩니다. 에이전트는 MCP 도구로 테스트 케이스를 보내고, SyncETA는 내 PC의 실제 브라우저로 시나리오를 만들어 실행한 뒤 케이스별 판정과 스크린샷을 돌려줍니다. 테스트할 주소는 허용 목록으로 제한하며, 같은 PC에서 동작합니다."
       }
     },
     {
@@ -134,7 +145,7 @@
       "name": "금융 보안 가상 키패드나 해외 사이트 쿠키 동의 팝업이 떠도 동작하나요?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "네. 보안 가상 키패드 자동 인식 입력과 글로벌 쿠키 동의 배너 자동 닫기를 기본 지원하며, 주민번호·전화번호 같은 민감 개인정보는 자동으로 가림(마스킹) 처리합니다."
+        "text": "네. nProtect 보안 가상 키패드 입력과 글로벌 쿠키 동의 배너 자동 닫기를 지원하며, 데이터셋에 넣은 실제 계정·개인정보 값은 AI에 보내지 않습니다."
       }
     },
     {
@@ -142,7 +153,7 @@
       "name": "도입 효과는 과장 없이 어떻게 확인할 수 있나요?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "대표·표본 URL 다중 점검, 시나리오 없는 링크·겹침 검출, 보안 키패드·쿠키 통과, 영상·사진 포함 티켓 발권, [지금 확인] 원클릭 재검증은 도입 즉시 확인 가능합니다. 시간 절감율과 사전 결함 검출 수는 운영 사이트 1곳에 2~4주 시범 적용해 실제 숫자로 함께 측정합니다."
+        "text": "문장·문서 기반 시나리오 생성, 비교 표본 사전 실행, 깨진 링크·디자인 결함 검출, 사진 포함 티켓 발권, [지금 확인] 재검증, 코딩 에이전트 MCP 연동은 도입 즉시 확인할 수 있습니다. 시간 절감율과 사전 결함 검출 수는 운영 사이트 1곳에 2~4주 시범 적용해 실제 숫자로 함께 측정합니다."
       }
     },
     {
@@ -150,15 +161,15 @@
       "name": "이미 운영 중인 웹사이트나 사내 폐쇄망 시스템에도 적용되나요?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "네. 기존 웹사이트 코드를 고칠 필요 없이 주소만 등록하면 바로 점검할 수 있으며, 데스크톱 앱 로컬 실행이나 사내 온프레미스 서버 설치로 외부 접속이 차단된 내부망·VPN 시스템도 안전하게 점검합니다."
+        "text": "네. 기존 웹사이트 코드를 고칠 필요 없이 주소만 등록하면 바로 점검할 수 있으며, 데스크톱 앱 로컬 실행이나 사내 온프레미스 서버 설치로 외부 접속이 차단된 내부망·VPN 시스템도 안전하게 점검합니다. 프로젝트별로 사내 온프레미스 AI 모델을 지정할 수도 있습니다."
       }
     },
     {
       "@type": "Question",
-      "name": "이미 쓰고 있는 Jira, Jenkins, GitHub Actions, Slack과 연결되나요?",
+      "name": "이미 쓰고 있는 업무 도구와 연결되나요?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "네. 자체 버그 칸반 보드 외에 Jira 이슈 연동, Jenkins·GitHub Actions 배포 파이프라인 연동, Slack·이메일 결과 통지를 모두 지원합니다."
+        "text": "버그 칸반 티켓은 스크린샷이 담긴 엑셀로 내려받을 수 있고, 스케줄러 실행 결과는 Slack·이메일로 받아볼 수 있습니다. 코딩 에이전트 MCP 연동으로 개발 흐름에 붙일 수 있으며, 배포 승인 절차는 SyncVerse와 연결해 관리합니다."
       }
     }
   ]
@@ -356,7 +367,7 @@
                 <div class="sol-hero-copy">
                     <p class="sol-eyebrow">SyncVerse 제품군 핵심 솔루션 · AI 테스트 자동화 · 노코드 웹 E2E QA</p>
                     <h1 class="sol-title">AI 테스트 자동화 · 노코드 E2E 웹 화면 점검 및 결함 관리 플랫폼</h1>
-                    <p class="sol-subtitle">시각 AI 분석 기반 셀렉터 자가 치유(Self-Healing)와 결정론적 브라우저 자동화 엔진 재생을 결합한 AI 테스트 자동화 플랫폼 SyncETA(씽크이티에이). 브라우저 동작 녹화·엑셀·한 줄 문장 변환부터 링크·화면 결함 전수 검사와 버그 칸반 원클릭 재검증까지 코딩 없이 처리합니다.</p>
+                    <p class="sol-subtitle">문장 한 줄·테스트 케이스 문서·클릭 녹화로 E2E 시나리오를 만들고, 깨진 링크·디자인 결함 검사와 버그 칸반 [지금 확인] 재검증까지 코딩 없이 처리하는 AI 테스트 자동화 플랫폼 SyncETA(씽크이티에이). Claude Code·Codex 같은 코딩 에이전트도 MCP로 내 PC의 SyncETA에 브라우저 QA를 맡길 수 있습니다.</p>
 
                     <div class="sol-actions">
                         <a href="/ko/download_eta.html" class="btn btn-primary">SyncETA 다운로드</a>
@@ -452,9 +463,9 @@
                             <button type="button" role="tab" class="sol-showcase-tab active"
                                 aria-selected="true"
                                 data-sol-tab
-                                data-slide-title="프로젝트 대시보드 · 성공률 추이 및 SSL 인증서 현황"
+                                data-slide-title="프로젝트 대시보드 · 실행 결과 분포·성공률 추이·버그 현황"
                                 data-slide-route="SyncETA Desktop · 프로젝트 대시보드"
-                                data-slide-summary="테스트 횟수·성공률 추이·실패 원인 비율·활성 스케줄과 운영 사이트 SSL 인증서 만료 일수를 한 화면에서 확인하고 원클릭 레포트를 생성합니다."
+                                data-slide-summary="실행 결과 분포와 성공률 추이, 실패 원인 비율, 버그 상태별 비율, SSL 인증서 현황을 한 화면에서 확인하고 기간 리포트를 생성합니다."
                                 data-slide-img="/images/screenshots/sync-eta/screen_01.png"
                                 data-slide-demo="/ko/download_eta.html"
                                 data-slide-external="false">
@@ -463,64 +474,64 @@
                             <button type="button" role="tab" class="sol-showcase-tab"
                                 aria-selected="false"
                                 data-sol-tab
-                                data-slide-title="화면 1 · 브라우저 동작 레코더 및 실시간 DOM 검증"
-                                data-slide-route="SyncETA Desktop · 시나리오 레코더"
-                                data-slide-summary="클릭·입력·스크롤 동작을 실시간 기록해 재사용 블록으로 저장하며, 보안 가상 키패드·글로벌 쿠키 동의 배너·개인정보 마스킹을 자동 처리합니다."
-                                data-slide-img="/images/screenshots/sync-eta/screen_02.png"
-                                data-slide-demo="/ko/download_eta.html"
-                                data-slide-external="false">
-                                브라우저 동작 레코더
-                            </button>
-                            <button type="button" role="tab" class="sol-showcase-tab"
-                                aria-selected="false"
-                                data-sol-tab
-                                data-slide-title="화면 2 · 엑셀 시험표 및 한 줄 문장 테스트 변환"
-                                data-slide-route="SyncETA Desktop · 스튜디오 문서 변환"
-                                data-slide-summary="기존 엑셀·CSV 테스트 문서를 업로드해 행별로 선택 변환하고, 대표·표본 URL 설정과 사전 실행으로 여러 페이지에 공통 적용합니다."
+                                data-slide-title="시나리오 생성 · 말·문서·클릭 중 원하는 방식 선택"
+                                data-slide-route="SyncETA Desktop · 시나리오 생성"
+                                data-slide-summary="원하는 테스트를 문장으로 설명하거나 테스트 추천받기, 테스트 케이스 문서, 브라우저 직접 녹화, 깨진 링크·디자인 결함 찾기 중에서 골라 바로 생성합니다."
                                 data-slide-img="/images/screenshots/sync-eta/screen_03.png"
                                 data-slide-demo="/ko/download_eta.html"
                                 data-slide-external="false">
-                                엑셀 · 문장 변환
+                                시나리오 생성
                             </button>
                             <button type="button" role="tab" class="sol-showcase-tab"
                                 aria-selected="false"
                                 data-sol-tab
-                                data-slide-title="화면 3 · 멀티 계정 동시 테스트 및 녹화 영상 비교"
-                                data-slide-route="SyncETA Desktop · 실행 히스토리 상세"
-                                data-slide-summary="문의자(탭 0)와 관리자(탭 1)처럼 서로 다른 계정을 독립 세션으로 동시에 실행해 역할 간 상호작용과 단계별 녹화 영상을 한 번에 검증합니다."
-                                data-slide-img="/images/screenshots/sync-eta/screen_04.png"
+                                data-slide-title="시나리오 관리 · 폴더 트리·버전·실행 히스토리"
+                                data-slide-route="SyncETA Desktop · 시나리오"
+                                data-slide-summary="폴더·URL·문서별로 시나리오를 정리하고, 생성한 에이전트(Claude Code 등)·케이스 ID·버전·마지막 실행 결과와 실행 히스토리를 한 화면에서 확인합니다."
+                                data-slide-img="/images/screenshots/sync-eta/screen_02.png"
                                 data-slide-demo="/ko/download_eta.html"
                                 data-slide-external="false">
-                                멀티 계정 테스트
+                                시나리오 관리
                             </button>
                             <button type="button" role="tab" class="sol-showcase-tab"
                                 aria-selected="false"
                                 data-sol-tab
-                                data-slide-title="화면 4 · 사이트 지식그래프 링크 전수 검사 및 디자인 결함 감지"
-                                data-slide-route="SyncETA Desktop · 사이트 지식그래프"
-                                data-slide-summary="시나리오 없이도 페이지 내 모든 하위 링크(404·의미 불일치)와 글자 겹침·빈 영역 결함을 자동 탐지하고 애매한 항목은 [확인 필요]로 분리합니다."
+                                data-slide-title="깨진 링크·디자인 결함 검사 · 화면 크기별 점검과 AI 테스트 리뷰"
+                                data-slide-route="SyncETA Desktop · 실행 히스토리 상세"
+                                data-slide-summary="1280px·360px 등 화면 크기별로 겹침·넘침·빈 영역·이미지 비율·캐러셀·드롭다운을 단계별로 검사하고, AI가 실행 결과를 리뷰해 요약합니다."
                                 data-slide-img="/images/screenshots/sync-eta/screen_05.png"
                                 data-slide-demo="/ko/download_eta.html"
                                 data-slide-external="false">
-                                링크 · 화면 결함 진단
+                                결함 검사 결과
                             </button>
                             <button type="button" role="tab" class="sol-showcase-tab"
                                 aria-selected="false"
                                 data-sol-tab
-                                data-slide-title="화면 5 · 버그 칸반 보드 및 [지금 확인] 원클릭 재검증"
-                                data-slide-route="SyncETA Desktop · 버그 칸반 보드"
-                                data-slide-summary="문제 사진이 첨부된 결함 티켓을 백로그→아직 있음→해결됨→종료로 관리하며, 중복 차단·[버그가 아닙니다] 기억·원클릭 재검증을 제공합니다."
+                                data-slide-title="버그 칸반 · 티켓 번호·담당자·우선순위와 [지금 확인]"
+                                data-slide-route="SyncETA Desktop · 버그 칸반"
+                                data-slide-summary="백로그 → 아직 있음 → 해결됨 → 종료됨으로 결함 티켓을 관리하고, 상태·담당자·우선순위·URL별로 바꿔 보며 [지금 확인]으로 바로 재검증합니다."
                                 data-slide-img="/images/screenshots/sync-eta/screen_06.png"
                                 data-slide-demo="/ko/download_eta.html"
                                 data-slide-external="false">
-                                버그 칸반 · 재검증
+                                버그 칸반
+                            </button>
+                            <button type="button" role="tab" class="sol-showcase-tab"
+                                aria-selected="false"
+                                data-sol-tab
+                                data-slide-title="외부 에이전트 연결 · Claude Code·Codex·Cursor·Antigravity"
+                                data-slide-route="SyncETA Desktop · 프로젝트 설정"
+                                data-slide-summary="연결 키를 발급하고 에이전트별 등록 명령을 복사해 붙이면, 코딩 에이전트가 MCP로 SyncETA에 브라우저 QA를 요청하고 결과를 받아 갑니다."
+                                data-slide-img="/images/screenshots/sync-eta/screen_04.png"
+                                data-slide-demo="/ko/download_eta.html"
+                                data-slide-external="false">
+                                코딩 에이전트 연동
                             </button>
                     </div>
 
                     <div class="sol-showcase-frame">
                         <div class="sol-showcase-bar">
                             <div class="sol-showcase-bar-left">
-                                <span class="sol-showcase-title" data-sol-title>프로젝트 대시보드 · 성공률 추이 및 SSL 인증서 현황</span>
+                                <span class="sol-showcase-title" data-sol-title>프로젝트 대시보드 · 실행 결과 분포·성공률 추이·버그 현황</span>
                                 <span class="sol-showcase-route" data-sol-route>SyncETA Desktop · 프로젝트 대시보드</span>
                             </div>
                             <div class="sol-showcase-bar-actions">
@@ -534,13 +545,13 @@
                         </div>
 
                         <div class="sol-showcase-viewport">
-                            <button type="button" class="sol-img-btn" data-sol-img-btn aria-label="SyncETA 프로젝트 대시보드 · 성공률 추이 및 SSL 인증서 현황">
-                                <img src="/images/screenshots/sync-eta/screen_01.png" alt="SyncETA - 프로젝트 대시보드 · 성공률 추이 및 SSL 인증서 현황" class="sol-showcase-img" loading="eager" data-sol-img>
+                            <button type="button" class="sol-img-btn" data-sol-img-btn aria-label="SyncETA 프로젝트 대시보드 · 실행 결과 분포·성공률 추이·버그 현황">
+                                <img src="/images/screenshots/sync-eta/screen_01.png" alt="SyncETA - 프로젝트 대시보드 · 실행 결과 분포·성공률 추이·버그 현황" class="sol-showcase-img" loading="eager" data-sol-img>
                             </button>
                         </div>
                     </div>
 
-                    <p class="sol-showcase-caption" data-sol-caption>테스트 횟수·성공률 추이·실패 원인 비율·활성 스케줄과 운영 사이트 SSL 인증서 만료 일수를 한 화면에서 확인하고 원클릭 레포트를 생성합니다.</p>
+                    <p class="sol-showcase-caption" data-sol-caption>실행 결과 분포와 성공률 추이, 실패 원인 비율, 버그 상태별 비율, SSL 인증서 현황을 한 화면에서 확인하고 기간 리포트를 생성합니다.</p>
                 </div>
             </div>
         </section>
@@ -550,7 +561,7 @@
                 <div class="ed-head">
                     <p class="ed-kicker">업무의 변화</p>
                     <h2 class="ed-title">기존 방식과 무엇이 다른가요?</h2>
-                    <p class="ed-desc">국가별·상품별 페이지가 수백 개인 운영 사이트에서도 대표·표본 주소만으로 폭넓게 AI 테스트 자동화를 실행하고, UI 개편 시 깨진 셀렉터를 자가 치유하며, 확인된 것만 정상으로 기록하고 애매한 화면은 사진과 함께 [확인 필요]로 정직하게 분류합니다.</p>
+                    <p class="ed-desc">문장·문서·클릭으로 시나리오를 만들고, 실제 브라우저로 확인한 것만 통과로 기록하며, 애매한 결과는 [확인 필요]로 분리합니다. 코딩 에이전트가 만든 변경도 MCP로 SyncETA에 바로 검증을 맡길 수 있습니다.</p>
                 </div>
 
                 <div class="sol-compare-grid">
@@ -563,11 +574,11 @@
                             </li>
                             <li>
                                 <span class="sol-compare-mark is-minus" aria-hidden="true">&#8722;</span>
-                                <span>금융 보안 가상 키보드나 글로벌 쿠키 동의 팝업 앞에서 점검이 멈추며, 글자 겹침과 404 하위 링크를 눈으로 하나씩 찾아야 합니다.</span>
+                                <span>깨진 링크와 글자 겹침·깨진 이미지를 눈으로 하나씩 찾아야 하고, 모바일 화면 크기까지 다시 확인하기는 더 어렵습니다.</span>
                             </li>
                             <li>
                                 <span class="sol-compare-mark is-minus" aria-hidden="true">&#8722;</span>
-                                <span>놓치고 못 본 요소가 정상으로 넘어갈 위험이 있고, 문제를 찾을 때마다 캡처해 엑셀에 정리한 뒤 수정 후 처음부터 다시 눌러야 합니다.</span>
+                                <span>코딩 에이전트로 기능은 빨리 만들어도 실제 브라우저 확인은 사람이 다시 해야 하고, 결함은 캡처해 엑셀에 정리한 뒤 수정 후 처음부터 다시 눌러야 합니다.</span>
                             </li>
                         </ul>
                     </div>
@@ -577,15 +588,15 @@
                         <ul>
                             <li>
                                 <span class="sol-compare-mark is-plus" aria-hidden="true">&#10003;</span>
-                                <span>대표·표본 주소만으로 여러 국가·상품 페이지를 폭넓게 점검하고, 동작 녹화·엑셀·한 줄 문장 변환과 변경 위치 자동 찾기를 지원합니다.</span>
+                                <span>문장 한 줄·테스트 케이스 문서·클릭 녹화로 시나리오를 만들고, 비교 표본 주소로 같은 틀의 다른 페이지에도 맞는지 미리 실행해 봅니다.</span>
                             </li>
                             <li>
                                 <span class="sol-compare-mark is-plus" aria-hidden="true">&#10003;</span>
-                                <span>보안 가상 키패드·쿠키 배너를 자동 통과하고, 시나리오 없이도 하위 링크 404와 글자 겹침·화면 깨짐을 전수 검사합니다.</span>
+                                <span>깨진 링크·디자인 결함을 여러 화면 크기에서 검사하고, 확실한 것만 통과로 기록하며 애매한 결과는 [확인 필요]로 분리합니다.</span>
                             </li>
                             <li>
                                 <span class="sol-compare-mark is-plus" aria-hidden="true">&#10003;</span>
-                                <span>확인한 것만 정상 집계하며 애매한 화면은 [확인 필요]로 분리하고, 사진 첨부 버그 칸반 티켓에서 [지금 확인] 버튼 하나로 재검증합니다.</span>
+                                <span>코딩 에이전트가 MCP로 SyncETA에 테스트를 맡기고 결과를 받아 고치며, 결함은 버그 칸반 티켓에서 [지금 확인] 한 번으로 재검증합니다.</span>
                             </li>
                         </ul>
                     </div>
@@ -603,33 +614,48 @@
                 <div class="sol-features-grid">
                     <article class="sol-feature-card">
                         <span class="sol-feature-no">01</span>
-                        <h3>브라우저 동작 레코더</h3>
-                        <p>클릭·입력·스크롤을 실시간 기록해 재사용 블록으로 저장하며, 보안 가상 키패드 자동 인식, 글로벌 쿠키 배너 닫기, 민감 개인정보 마스킹을 지원합니다.</p>
+                        <h3>말·문서·클릭으로 만드는 AI 시나리오</h3>
+                        <p>원하는 테스트를 문장으로 설명하면 AI가 실제 브라우저로 직접 해 보고 시나리오로 만듭니다. 엑셀·QA 테스트 케이스 문서 변환, 브라우저 직접 녹화(우클릭 검증 메뉴·파일 업로드 기록 포함), 주소만 넣는 테스트 추천까지 한 화면에서 고르고, 비교 표본 주소로 미리 실행해 같은 틀의 다른 페이지에도 맞는지 확인합니다. 여러 시나리오를 나란히 생성하고, 중간에 멈춘 생성은 [이어서 생성]으로 계속합니다.</p>
                     </article>
                     <article class="sol-feature-card">
                         <span class="sol-feature-no">02</span>
-                        <h3>엑셀 및 한 줄 문장 테스트 변환</h3>
-                        <p>기존 엑셀·CSV 시험표를 업로드하거나 한 줄 문장으로 즉시 점검을 구성하며, 대표·표본 주소 사전 실행과 대화형 실시간 방향 조정으로 오류를 방지합니다.</p>
+                        <h3>깨진 링크·디자인 결함 찾기</h3>
+                        <p>페이지를 열고 링크를 눌러 들어가 보며 깨진 링크·엉뚱한 이동과 글자 겹침·깨진 이미지·빈 영역·가로 넘침 같은 디자인 결함을 찾습니다. 데스크톱·모바일 등 여러 화면 크기와 웹 접근성까지 함께 검사하고, 결함마다 심각도와 사진을 남깁니다.</p>
                     </article>
                     <article class="sol-feature-card">
                         <span class="sol-feature-no">03</span>
-                        <h3>멀티 계정 동시 테스트</h3>
-                        <p>고객 화면과 관리자 화면처럼 서로 다른 계정 2개를 독립 로그인 세션으로 동시에 띄워 실시간 상호작용과 역할별 오류 로그를 한 번에 검증합니다.</p>
+                        <h3>버그 칸반 · [지금 확인] 재검증</h3>
+                        <p>발견된 결함은 티켓 번호·담당자·우선순위(P0~P4)·마감일이 붙은 티켓으로 백로그 → 아직 있음 → 해결됨 → 종료됨에서 관리합니다. [지금 확인] 한 번으로 재검증하고, [버그가 아닙니다]로 표시한 항목은 다시 올리지 않으며, 스크린샷이 담긴 엑셀로 내려받을 수 있습니다.</p>
                     </article>
                     <article class="sol-feature-card">
                         <span class="sol-feature-no">04</span>
-                        <h3>링크 전수 검사 및 화면 디자인 진단</h3>
-                        <p>시나리오 없이도 사이트 지식그래프로 하위 링크 404·의미 불일치·글자 겹침·빈 영역·미디어 재생 오류를 찾아내고, 화면 개편 시 변경된 버튼 위치도 자동으로 찾습니다.</p>
+                        <h3>코딩 에이전트 QA 연동 (MCP)</h3>
+                        <p>Claude Code·Codex·Cursor·Antigravity 같은 코딩 에이전트가 기능을 구현한 뒤 MCP로 내 PC의 SyncETA에 테스트를 요청합니다. SyncETA가 실제 브라우저로 시나리오를 만들고 다시 실행해 케이스별 판정·실패 내용·스크린샷을 돌려주며, 결과는 회귀 테스트 자산으로 폴더에 쌓입니다.</p>
                     </article>
                     <article class="sol-feature-card">
                         <span class="sol-feature-no">05</span>
-                        <h3>버그 칸반 보드 및 [지금 확인] 재검증</h3>
-                        <p>문제 사진이 첨부된 티켓을 자동 생성해 대기→아직 있음→해결됨→종료 단계로 관리하며, 중복 발권 차단·[버그가 아닙니다] 영구 기억·원클릭 즉시 재검증을 제공합니다.</p>
+                        <h3>정직한 판정 · 오탐 줄이기</h3>
+                        <p>확실히 확인한 것만 통과로 기록하고 애매한 결과는 [확인 필요]로 분리합니다. 요청에 없는 기준은 확정 버그로 올리지 않고, 디자인 결함은 여러 AI 판정의 다수결로 확정하며, 의도된 동작은 제외 기준으로 등록해 같은 티켓이 반복 발권되지 않게 합니다.</p>
                     </article>
                     <article class="sol-feature-card">
                         <span class="sol-feature-no">06</span>
-                        <h3>정직한 [확인 필요] 분류 및 정기 스케줄러</h3>
-                        <p>확실히 확인한 것만 정상으로 기록하고 애매한 화면은 사진과 함께 분리하며, 새벽·배포 직후 정기 자동 실행과 Jira·Jenkins·GitHub Actions·Slack 연동을 지원합니다.</p>
+                        <h3>안정적인 재생 · 정기 실행 · 버전 기록</h3>
+                        <p>저장된 시나리오는 실제 브라우저에서 그대로 재생하고, 화면이 바뀌어 요소를 못 찾으면 후보를 점수로 추려 여러 근거가 맞을 때만 고칩니다. 스케줄러 정기 실행과 Slack·이메일 알림, 시나리오 버전 기록과 완료 이미지 비교, 프로젝트 챗봇의 실패 원인 진단을 지원합니다.</p>
+                    </article>
+                    <article class="sol-feature-card">
+                        <span class="sol-feature-no">07</span>
+                        <h3>데이터셋·콜렉션·스토리로 반복·묶음 실행</h3>
+                        <p>같은 시나리오를 데이터셋의 여러 값으로 반복 실행하고, 사이트 인증 관리에 로그인 계정을 등록해 두면 생성·실행 때 로그인을 자동으로 처리합니다. 여러 시나리오는 콜렉션으로 묶어 직렬·병렬로 실행하고, 스토리 캔버스에서 흐름으로 이어 돌립니다.</p>
+                    </article>
+                    <article class="sol-feature-card">
+                        <span class="sol-feature-no">08</span>
+                        <h3>AI 테스트 리뷰 · 실패 원인 안내 · 리포트</h3>
+                        <p>실행이 끝나면 AI가 테스트 리뷰를 만들어 무엇을 확인했고 무엇이 걸렸는지 요약하고, 실패하거나 일부만 끝난 실행에는 원인과 다음에 할 일을 알려 줍니다. 기간별 리포트는 PDF로 내려받고, 생성 중에는 라이브 프리뷰로 AI가 브라우저를 다루는 모습을 그대로 봅니다.</p>
+                    </article>
+                    <article class="sol-feature-card">
+                        <span class="sol-feature-no">09</span>
+                        <h3>팀 협업 · AI 모델 · 운영 관리</h3>
+                        <p>멤버를 이메일로 초대하고 역할별 권한을 서버에서도 적용하며, 티켓 댓글에서 동료를 멘션합니다. 프로젝트마다 쓸 AI 모델(Amazon Bedrock의 Claude 또는 사내 온프레미스 모델)을 정하고, 토큰 사용량과 예상 금액을 확인하며 정한 금액에 닿으면 알림을 받습니다. 앱 화면은 한국어·영어·일본어·중국어를 지원하고, 새 버전은 앱 안에서 바로 업데이트합니다.</p>
                     </article>
                 </div>
 
@@ -638,18 +664,18 @@
                     <div class="sol-steps-grid">
                         <div class="sol-step-card">
                             <span class="sol-step-label">STEP 01</span>
-                            <h4>1단계 · 점검 시나리오 준비</h4>
-                            <p>브라우저 클릭 동작을 녹화하거나 기존 엑셀 시험표·한 줄 문장으로 점검을 구성하고, 표본 주소 사전 검증으로 오류를 미리 막습니다.</p>
+                            <h4>1단계 · 시나리오 준비</h4>
+                            <p>원하는 테스트를 문장으로 설명하거나 테스트 케이스 문서·브라우저 녹화로 만들고, 비교 표본 주소로 미리 실행해 봅니다. 코딩 에이전트는 MCP로 바로 테스트를 요청할 수 있습니다.</p>
                         </div>
                         <div class="sol-step-card">
                             <span class="sol-step-label">STEP 02</span>
-                            <h4>2단계 · 자동 실행 및 화면 판정</h4>
-                            <p>실제 브라우저로 하위 링크와 글자 겹침·화면 깨짐을 전수 검사하고, 화면이 바뀌어도 버튼을 스스로 찾아 정상·결함·[확인 필요]로 분류합니다.</p>
+                            <h4>2단계 · 실행 및 판정</h4>
+                            <p>실제 브라우저로 시나리오를 재생하고 깨진 링크·디자인 결함을 검사해 통과·실패·[확인 필요]로 나눕니다. 화면이 바뀌어도 근거가 맞는 요소만 골라 고칩니다.</p>
                         </div>
                         <div class="sol-step-card">
                             <span class="sol-step-label">STEP 03</span>
-                            <h4>3단계 · 결함 티켓 및 원클릭 재검증</h4>
-                            <p>실패 순간의 녹화 영상·한글 원인 요약과 사진이 담긴 버그 칸반 티켓을 관리하고, 조치 완료 후 [지금 확인] 버튼 하나로 즉시 재검증합니다.</p>
+                            <h4>3단계 · 결함 티켓 및 재검증</h4>
+                            <p>실패 순간의 사진과 원인 요약이 담긴 티켓을 버그 칸반에서 담당자·우선순위와 함께 관리하고, 조치 후 [지금 확인] 한 번으로 재검증합니다.</p>
                         </div>
                     </div>
                 </div>
@@ -671,7 +697,7 @@
                         <div class="sol-entry-card is-primary">
                             <div class="sol-entry-info">
                                 <div class="sol-entry-title">SyncETA 데스크톱 앱 다운로드</div>
-                                <p class="sol-entry-desc">Windows · macOS 설치 파일을 내려받아 내 PC에서 동작 녹화·엑셀 변환·전수 검사를 바로 시작할 수 있습니다.</p>
+                                <p class="sol-entry-desc">Windows · macOS 설치 파일을 내려받아 내 PC에서 AI 시나리오 생성·결함 검사·버그 칸반을 바로 시작할 수 있습니다.</p>
                             </div>
                             <a href="/ko/download_eta.html" class="btn btn-sm btn-primary">다운로드 페이지 열기</a>
                         </div>
@@ -796,26 +822,26 @@
                         <div class="sol-try-card">
                             <div class="sol-try-meta">
                                 <span class="sol-try-step">01</span>
-                                <span class="sol-try-menu">레코더 · 엑셀 변환</span>
+                                <span class="sol-try-menu">시나리오 생성</span>
                             </div>
-                            <h4>클릭 녹화 또는 엑셀 업로드로 빠른 시나리오 구성</h4>
-                            <p>운영 사이트 URL을 입력해 동작을 녹화하거나 기존 엑셀 시험표와 표본 주소를 올려 바로 실행해 보세요.</p>
+                            <h4>문장 한 줄로 첫 시나리오 만들기</h4>
+                            <p>[원하는 테스트 말로 설명하기]를 고르고 점검할 주소와 확인할 내용을 적어 바로 생성해 보세요.</p>
                         </div>
                         <div class="sol-try-card">
                             <div class="sol-try-meta">
                                 <span class="sol-try-step">02</span>
-                                <span class="sol-try-menu">스튜디오 · 전수 검사</span>
+                                <span class="sol-try-menu">깨진 링크·디자인 결함 찾기</span>
                             </div>
-                            <h4>한 줄 문장으로 하위 링크와 글자 겹침 진단</h4>
-                            <p>시나리오 없이도 링크 전수 검사와 디자인 결함 진단을 실행해 404·글자 겹침·[확인 필요] 분류를 확인해 보세요.</p>
+                            <h4>주소만 넣고 링크·디자인 결함 검사</h4>
+                            <p>검사 결과에서 결함별 심각도와 사진, 화면 크기별 점검 결과, [확인 필요] 분류를 확인해 보세요.</p>
                         </div>
                         <div class="sol-try-card">
                             <div class="sol-try-meta">
                                 <span class="sol-try-step">03</span>
-                                <span class="sol-try-menu">버그 칸반 보드</span>
+                                <span class="sol-try-menu">버그 칸반</span>
                             </div>
-                            <h4>자동 발권 티켓 확인 및 [지금 확인] 원클릭 재검증</h4>
-                            <p>검출된 문제 화면이 첨부된 티켓에서 [지금 확인] 버튼 하나로 해당 결함만 즉시 재검증하는 흐름을 확인해 보세요.</p>
+                            <h4>티켓 관리와 [지금 확인] 재검증</h4>
+                            <p>결함 티켓의 담당자·우선순위를 정하고 [지금 확인] 버튼 하나로 해당 결함만 다시 확인하는 흐름을 체험해 보세요.</p>
                         </div>
                     </div>
                 </div>
@@ -833,15 +859,15 @@
                 <div class="sol-adoption-grid">
                     <div class="sol-adoption-card">
                         <h3>1단계 (2~4주) · 대상 사이트 1곳 시범 구성</h3>
-                        <p>운영 중인 웹 시스템 1곳을 골라 동작 녹화와 엑셀 문서 기반 점검을 준비하고, 대표·표본 주소로 공통 점검 기준을 설정합니다.</p>
+                        <p>운영 중인 웹 시스템 1곳을 골라 문장·문서·녹화로 시나리오를 준비하고, 비교 표본 주소로 같은 틀의 페이지까지 점검 기준을 맞춥니다.</p>
                     </div>
                     <div class="sol-adoption-card">
                         <h3>2단계 (4~8주) · 정기 자동 점검 &amp; 버그 칸반 운용</h3>
-                        <p>정기 회귀 점검과 링크·화면 전수 검사를 가동하고, 버그 칸반 [지금 확인] 재검증과 수작업 시간 절감율을 직접 측정합니다.</p>
+                        <p>정기 회귀 실행과 깨진 링크·디자인 결함 검사를 가동하고, 버그 칸반 [지금 확인] 재검증과 수작업 시간 절감율을 직접 측정합니다.</p>
                     </div>
                     <div class="sol-adoption-card">
-                        <h3>3단계 (확대) · 전사 사이트 확장 &amp; 업무 도구 연동</h3>
-                        <p>효과를 확인한 뒤 다른 웹 서비스로 넓히고, Jira·Jenkins·GitHub Actions·Slack 알림 및 사내 폐쇄망 운영으로 정착시킵니다.</p>
+                        <h3>3단계 (확대) · 전사 사이트 확장 &amp; 개발 흐름 연동</h3>
+                        <p>효과를 확인한 뒤 다른 웹 서비스로 넓히고, 코딩 에이전트 MCP 연동과 Slack·이메일 알림, 사내 폐쇄망 운영으로 정착시킵니다.</p>
                     </div>
                 </div>
 
@@ -851,37 +877,43 @@
                     <div class="faq-item">
                         <details open>
                             <summary>기존 스크립트 기반 테스트 도구나 AI 코딩 도구와 SyncETA AI 테스트 자동화의 차이는 무엇인가요?</summary>
-                            <div class="faq-answer">기존 스크립트 기반 자동화 프레임워크는 개발자가 코드를 직접 작성하고 UI 변경마다 셀렉터를 수동 수정해야 하며, AI 코딩 도구는 코드 초안 작성에 집중되어 매 실행·수정에 개발자 개입이 필요합니다. SyncETA는 기획자·QA 담당자도 코딩 없이 클릭 녹화·엑셀·한 줄 문장으로 E2E 시나리오를 만들고, 평상시 반복 회귀 테스트는 LLM 토큰 비용 없이 결정론적 브라우저 자동화 엔진으로 고속 재생하며, UI가 바뀌어 셀렉터가 깨질 때만 시각 AI 분석과 화면 구조 문맥으로 자가 치유(Self-Healing)합니다.</div>
+                            <div class="faq-answer">기존 스크립트 기반 자동화 프레임워크는 개발자가 코드를 직접 작성하고 UI 변경마다 셀렉터를 수동 수정해야 하며, AI 코딩 도구는 코드는 빨리 만들어도 실제 브라우저 확인은 따로 필요합니다. SyncETA는 기획자·QA 담당자가 코딩 없이 문장·문서·클릭으로 E2E 시나리오를 만들고, 저장된 시나리오는 실제 브라우저에서 결정론적으로 재생합니다. 화면이 바뀌어 요소를 못 찾으면 후보를 점수로 추려 여러 근거가 맞을 때만 고치고, 코딩 에이전트는 MCP로 SyncETA에 브라우저 검증을 맡길 수 있습니다.</div>
                         </details>
                     </div>
                     <div class="faq-item">
                         <details>
                             <summary>개발자가 아닌 QA 담당자나 서비스 운영자도 바로 쓸 수 있나요?</summary>
-                            <div class="faq-answer">네. 브라우저에서 평소처럼 클릭한 동작을 그대로 녹화하거나, 기존 엑셀 시험표 업로드 및 '하위 링크 검사해줘', '화면 깨짐 봐줘' 같은 한 줄 문장만으로 자동 점검을 실행할 수 있습니다.</div>
+                            <div class="faq-answer">네. 브라우저에서 평소처럼 클릭한 동작을 녹화하거나, 기존 엑셀 테스트 케이스 문서를 올리거나, '문의 폼에서 필수 항목이 비면 접수되지 않는지 확인해 줘' 같은 문장만으로 시나리오를 만들 수 있습니다. 프로젝트 챗봇에게 실패 원인이나 이번 주 버그 현황을 물어볼 수도 있습니다.</div>
+                        </details>
+                    </div>
+                    <div class="faq-item">
+                        <details>
+                            <summary>Claude Code·Codex 같은 코딩 에이전트와는 어떻게 연결하나요?</summary>
+                            <div class="faq-answer">프로젝트 설정의 [외부 에이전트 연결]에서 연결 키를 발급하고, Claude Code·Codex·Cursor·Antigravity별로 제공되는 등록 명령을 복사해 붙이면 됩니다. 에이전트는 MCP 도구로 테스트 케이스를 보내고, SyncETA는 내 PC의 실제 브라우저로 시나리오를 만들어 실행한 뒤 케이스별 판정과 스크린샷을 돌려줍니다. 테스트할 주소는 허용 목록으로 제한하며, 같은 PC에서 동작합니다.</div>
                         </details>
                     </div>
                     <div class="faq-item">
                         <details>
                             <summary>금융 보안 가상 키패드나 해외 사이트 쿠키 동의 팝업이 떠도 동작하나요?</summary>
-                            <div class="faq-answer">네. 보안 가상 키패드 자동 인식 입력과 글로벌 쿠키 동의 배너 자동 닫기를 기본 지원하며, 주민번호·전화번호 같은 민감 개인정보는 자동으로 가림(마스킹) 처리합니다.</div>
+                            <div class="faq-answer">네. nProtect 보안 가상 키패드 입력과 글로벌 쿠키 동의 배너 자동 닫기를 지원하며, 데이터셋에 넣은 실제 계정·개인정보 값은 AI에 보내지 않습니다.</div>
                         </details>
                     </div>
                     <div class="faq-item">
                         <details>
                             <summary>도입 효과는 과장 없이 어떻게 확인할 수 있나요?</summary>
-                            <div class="faq-answer">대표·표본 URL 다중 점검, 시나리오 없는 링크·겹침 검출, 보안 키패드·쿠키 통과, 영상·사진 포함 티켓 발권, [지금 확인] 원클릭 재검증은 도입 즉시 확인 가능합니다. 시간 절감율과 사전 결함 검출 수는 운영 사이트 1곳에 2~4주 시범 적용해 실제 숫자로 함께 측정합니다.</div>
+                            <div class="faq-answer">문장·문서 기반 시나리오 생성, 비교 표본 사전 실행, 깨진 링크·디자인 결함 검출, 사진 포함 티켓 발권, [지금 확인] 재검증, 코딩 에이전트 MCP 연동은 도입 즉시 확인할 수 있습니다. 시간 절감율과 사전 결함 검출 수는 운영 사이트 1곳에 2~4주 시범 적용해 실제 숫자로 함께 측정합니다.</div>
                         </details>
                     </div>
                     <div class="faq-item">
                         <details>
                             <summary>이미 운영 중인 웹사이트나 사내 폐쇄망 시스템에도 적용되나요?</summary>
-                            <div class="faq-answer">네. 기존 웹사이트 코드를 고칠 필요 없이 주소만 등록하면 바로 점검할 수 있으며, 데스크톱 앱 로컬 실행이나 사내 온프레미스 서버 설치로 외부 접속이 차단된 내부망·VPN 시스템도 안전하게 점검합니다.</div>
+                            <div class="faq-answer">네. 기존 웹사이트 코드를 고칠 필요 없이 주소만 등록하면 바로 점검할 수 있으며, 데스크톱 앱 로컬 실행이나 사내 온프레미스 서버 설치로 외부 접속이 차단된 내부망·VPN 시스템도 안전하게 점검합니다. 프로젝트별로 사내 온프레미스 AI 모델을 지정할 수도 있습니다.</div>
                         </details>
                     </div>
                     <div class="faq-item">
                         <details>
-                            <summary>이미 쓰고 있는 Jira, Jenkins, GitHub Actions, Slack과 연결되나요?</summary>
-                            <div class="faq-answer">네. 자체 버그 칸반 보드 외에 Jira 이슈 연동, Jenkins·GitHub Actions 배포 파이프라인 연동, Slack·이메일 결과 통지를 모두 지원합니다.</div>
+                            <summary>이미 쓰고 있는 업무 도구와 연결되나요?</summary>
+                            <div class="faq-answer">버그 칸반 티켓은 스크린샷이 담긴 엑셀로 내려받을 수 있고, 스케줄러 실행 결과는 Slack·이메일로 받아볼 수 있습니다. 코딩 에이전트 MCP 연동으로 개발 흐름에 붙일 수 있으며, 배포 승인 절차는 SyncVerse와 연결해 관리합니다.</div>
                         </details>
                     </div>
                     </div>
@@ -1031,7 +1063,7 @@
 
     <div id="sol-lightbox" class="sol-lightbox" role="dialog" aria-modal="true" aria-label="SyncETA">
         <div class="sol-lightbox-bar">
-            <span id="sol-lightbox-title" class="sol-lightbox-title">프로젝트 대시보드 · 성공률 추이 및 SSL 인증서 현황</span>
+            <span id="sol-lightbox-title" class="sol-lightbox-title">프로젝트 대시보드 · 실행 결과 분포·성공률 추이·버그 현황</span>
             <button type="button" id="sol-lightbox-close" class="sol-lightbox-close" aria-label="확대 닫기">닫기</button>
         </div>
         <div class="sol-lightbox-stage">
