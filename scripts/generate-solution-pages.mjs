@@ -20,7 +20,7 @@ const PRODUCTS = [
   { id: 'sync-apim', pdfFile: 'SyncAPIM_Proposal.pdf' },
   { id: 'sync-watch', pdfFile: 'SyncWatch_Proposal.pdf' },
   { id: 'sync-shop', pdfFile: 'SyncShop_Proposal.pdf' },
-  { id: 'sync-ops', pdfFile: 'SyncOps_Proposal.pdf' },
+  { id: 'sync-ops', pdfFile: 'SyncSeries_Master_Proposal.pdf' },
 ];
 
 const CATALOG_FILES = {
