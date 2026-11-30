@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>SyncETA — AIテスト自動化 · ノーコードE2E Web画面点検・欠陥管理プラットフォーム | Empasy</title>
-    <meta name="description" content="視覚AI分析によるセレクター自己修復（Self-Healing）と決定論的なブラウザ自動化エンジン再生を組み合わせたAIテスト自動化プラットフォームSyncETA。操作録画・Excel/一行指示変換からリンク・画面崩れの全数検査、バグカンバン再検証までノーコードで一貫対応します。">
+    <meta name="description" content="一文の指示・テストケース文書・クリック録画からE2Eシナリオを作成し、リンク切れ・デザイン欠陥の検査からバグかんばんの[今すぐ確認]再検証までコーディングなしで処理するAIテスト自動化プラットフォーム SyncETA。Claude Code・Codexなどのコーディングエージェントも、MCPで自分のPCのSyncETAにブラウザQAを任せられます。">
     <meta name="author" content="株式会社エムパシー (Empasy Inc.)">
     <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
     <link rel="canonical" href="https://empasy.io/ja/solutions/sync-eta.html">
@@ -16,12 +16,12 @@
     <meta property="og:site_name" content="Empasy">
     <meta property="og:locale" content="ja_JP">
     <meta property="og:title" content="SyncETA — AIテスト自動化 · ノーコードE2E Web画面点検・欠陥管理プラットフォーム | Empasy">
-    <meta property="og:description" content="視覚AI分析によるセレクター自己修復（Self-Healing）と決定論的なブラウザ自動化エンジン再生を組み合わせたAIテスト自動化プラットフォームSyncETA。操作録画・Excel/一行指示変換からリンク・画面崩れの全数検査、バグカンバン再検証までノーコードで一貫対応します。">
+    <meta property="og:description" content="一文の指示・テストケース文書・クリック録画からE2Eシナリオを作成し、リンク切れ・デザイン欠陥の検査からバグかんばんの[今すぐ確認]再検証までコーディングなしで処理するAIテスト自動化プラットフォーム SyncETA。Claude Code・Codexなどのコーディングエージェントも、MCPで自分のPCのSyncETAにブラウザQAを任せられます。">
     <meta property="og:url" content="https://empasy.io/ja/solutions/sync-eta.html">
     <meta property="og:image" content="https://empasy.io/images/screenshots/sync-eta/screen_01.png">
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title" content="SyncETA — AIテスト自動化 · ノーコードE2E Web画面点検・欠陥管理プラットフォーム | Empasy">
-    <meta name="twitter:description" content="視覚AI分析によるセレクター自己修復（Self-Healing）と決定論的なブラウザ自動化エンジン再生を組み合わせたAIテスト自動化プラットフォームSyncETA。操作録画・Excel/一行指示変換からリンク・画面崩れの全数検査、バグカンバン再検証までノーコードで一貫対応します。">
+    <meta name="twitter:description" content="一文の指示・テストケース文書・クリック録画からE2Eシナリオを作成し、リンク切れ・デザイン欠陥の検査からバグかんばんの[今すぐ確認]再検証までコーディングなしで処理するAIテスト自動化プラットフォーム SyncETA。Claude Code・Codexなどのコーディングエージェントも、MCPで自分のPCのSyncETAにブラウザQAを任せられます。">
     <meta name="twitter:image" content="https://empasy.io/images/screenshots/sync-eta/screen_01.png">
     <link rel="icon" href="/favicon.ico" type="image/x-icon">
     <link rel="stylesheet" as="style" crossorigin href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable.min.css">
@@ -42,18 +42,21 @@
     "https://demo.empasy.io/ja/products/sync-eta/"
   ],
   "featureList": [
-    "ブラウザ操作レコーダー: クリック・入力・スクロールをリアルタイム録画して再利用ブロック化し、仮想セキュリティキーパッド入力・Cookie同意バナー自動処理・個人情報マスキングに対応します。",
-    "Excel・一行文テスト変換: 既存のExcel・CSV試験表のアップロードや一行の指示文から検証手順を生成し、代表・標本URLへの共通適用と事前試行で誤検知を防ぎます。",
-    "マルチアカウント同時テスト: 顧客画面と管理者画面のように異なる2アカウントを独立セッションで同時起動し、リアルタイム連携フローと役割別エラーログを一括検証します。",
-    "リンク全数検査・画面デザイン診断: シナリオなしでもサイト知識グラフで下位リンクの404・遷移先不一致・文字重なり・空白領域・動画再生異常を検出し、画面変更時も代替要素を自動探索します。",
-    "バグカンバン・[今すぐ確認]再検証: 問題写真付きチケットを自動起票してステータス管理し、重複起票ブロック・[バグではありません]判定の永続記憶・ワンクリック再検証を提供します。",
-    "誠実な[確認必要]分類・定期スケジューラ: 確認済みの項目のみを正常集計して曖昧な画面を写真付きで分離し、夜間・リリース直後の定期自動実行やJira・Jenkins・GitHub Actions・Slack連携に対応します。"
+    "言葉・文書・クリックで作るAIシナリオ: やりたいテストを文章で説明すると、AIが実際のブラウザで操作してシナリオにします。Excel・QAのテストケース文書の変換、ブラウザでの直接録画（右クリックの検証メニュー・ファイルアップロードの記録を含む）、URLだけでのテスト推薦まで1つの画面から選べ、比較サンプルのURLで事前実行して同じテンプレートの別ページにも合うか確認します。複数のシナリオを並行して作成でき、途中で止まった作成は[続きを生成]で再開します。",
+    "リンク切れ・デザイン欠陥を見つける: ページを開いてリンクをたどりながら、リンク切れ・誤った遷移と、文字の重なり・壊れた画像・空白領域・横はみ出しなどのデザイン欠陥を見つけます。デスクトップ・モバイルなど複数の画面サイズとWebアクセシビリティも同時に検査し、欠陥ごとに重要度と写真を残します。",
+    "バグかんばん・[今すぐ確認]再検証: 検出した欠陥は、チケット番号・担当者・優先度（P0〜P4）・期限付きのチケットとして、バックログ → 未修正 → 解決済み → 終了で管理します。[今すぐ確認]ひとつで再検証し、[バグではありません]とした項目は再起票せず、スクリーンショット付きのExcelで書き出せます。",
+    "コーディングエージェントQA連携（MCP）: Claude Code・Codex・Cursor・Antigravityなどのコーディングエージェントが機能を実装した後、MCPで自分のPCのSyncETAにテストを依頼します。SyncETAが実際のブラウザでシナリオを作成・再実行し、ケースごとの判定・失敗内容・スクリーンショットを返し、結果は回帰テスト資産としてフォルダーに蓄積されます。",
+    "誠実な判定・誤検知の削減: 確実に確認できたものだけを合格として記録し、曖昧な結果は[要確認]として分けます。依頼にない基準は確定バグにせず、デザイン欠陥は複数のAI判定の多数決で確定し、意図された動作は除外基準として登録して同じチケットの重複起票を防ぎます。",
+    "安定した再生・定期実行・バージョン履歴: 保存したシナリオは実際のブラウザでそのまま再生し、画面が変わって要素が見つからない場合は候補をスコアで絞り、複数の根拠が一致したときだけ修正します。スケジューラーによる定期実行とSlack・メール通知、シナリオのバージョン履歴、完了画像の比較、プロジェクトのチャットボットによる失敗原因の診断に対応します。",
+    "データセット・コレクション・ストーリーで反復・一括実行: 同じシナリオをデータセットの複数の値で繰り返し実行し、サイト認証管理にログインアカウントを登録しておけば、作成・実行時のログインを自動で処理します。複数のシナリオはコレクションにまとめて直列・並列で実行し、ストーリーのキャンバスでフローとしてつないで実行します。",
+    "AIテストレビュー・失敗原因の案内・レポート: 実行が終わるとAIがテストレビューを作成し、何を確認して何が失敗したかを要約します。失敗または一部のみ完了した実行には、原因と次に行うことを案内します。期間別レポートはPDFで書き出せ、作成中はライブプレビューでAIがブラウザを操作する様子をそのまま確認できます。",
+    "チーム連携・AIモデル・運用管理: メンバーをメールで招待し、役割ごとの権限をサーバー側でも適用し、チケットのコメントで同僚をメンションできます。プロジェクトごとに使うAIモデル（Amazon BedrockのClaudeや社内オンプレミスモデル）を選び、トークン使用量と予想金額を確認し、設定した金額に達すると通知を受け取れます。アプリ画面は韓国語・英語・日本語・中国語に対応し、新しいバージョンはアプリ内でそのまま更新できます。"
   ],
   "applicationCategory": "DeveloperApplication, BusinessApplication",
   "operatingSystem": "Windows 10, Windows 11, macOS 12+, Web",
   "url": "https://empasy.io/ja/solutions/sync-eta.html",
   "image": "https://empasy.io/images/screenshots/sync-eta/screen_01.png",
-  "description": "視覚AI分析によるセレクター自己修復（Self-Healing）と決定論的なブラウザ自動化エンジン再生を組み合わせたAIテスト自動化プラットフォームSyncETA。操作録画・Excel/一行指示変換からリンク・画面崩れの全数検査、バグカンバン再検証までノーコードで一貫対応します。",
+  "description": "一文の指示・テストケース文書・クリック録画からE2Eシナリオを作成し、リンク切れ・デザイン欠陥の検査からバグかんばんの[今すぐ確認]再検証までコーディングなしで処理するAIテスト自動化プラットフォーム SyncETA。Claude Code・Codexなどのコーディングエージェントも、MCPで自分のPCのSyncETAにブラウザQAを任せられます。",
   "offers": {
     "@type": "Offer",
     "price": "0",
@@ -100,50 +103,58 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "従来のスクリプト型テストツールやAIコーディング支援ツールとSyncETAのAIテスト自動化の違いは何ですか？",
+      "name": "既存のスクリプト型テストツールやAIコーディングツールとSyncETAの違いは何ですか？",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "従来のスクリプト型ツールはUI改修のたびに開発者がセレクターを手動修正する必要があり、AIコーディング支援はテストコード下書きに留まります。SyncETAは操作録画・Excel試験表・一行指示でノーコードにE2Eシナリオを作成でき、日常の反復回帰テストはLLMトークン費用ゼロのブラウザ自動化エンジン再生で高速実行しつつ、UI変更で要素が見つからない時だけ視覚AI分析と画面構造コンテキストによる自己修復（Self-Healing）を行います。"
+        "text": "スクリプト型の自動化フレームワークは開発者がコードを書き、UI変更のたびにセレクターを手動で修正する必要があり、AIコーディングツールはコードを素早く書けても実際のブラウザでの確認は別途必要です。SyncETAでは企画者・QA担当者がコーディングなしで文章・文書・クリックからE2Eシナリオを作成し、保存したシナリオは実際のブラウザで決定論的に再生します。画面が変わって要素が見つからない場合は候補をスコアで絞り、複数の根拠が一致したときだけ修正します。コーディングエージェントはMCPでブラウザ検証をSyncETAに任せられます。"
       }
     },
     {
       "@type": "Question",
-      "name": "エンジニアではないQA担当やサービス運用担当でも使えますか？",
+      "name": "開発者ではないQA担当者やサービス運営者もすぐに使えますか？",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "はい。ブラウザ上のクリック操作録画、既存Excel/CSV試験表のアップロード、一行の指示文だけでコーディング不要の自動点検を開始できます。"
+        "text": "はい。ブラウザで普段どおりクリックした操作を録画するか、既存のExcelテストケース文書をアップロードするか、「お問い合わせフォームで必須項目が空のときに送信されないか確認して」のような文章だけでシナリオを作成できます。プロジェクトのチャットボットに失敗原因や今週のバグ状況を尋ねることもできます。"
       }
     },
     {
       "@type": "Question",
-      "name": "仮想セキュリティキーパッドや海外サイトのCookie同意ポップアップにも対応しますか？",
+      "name": "Claude CodeやCodexなどのコーディングエージェントとはどう連携しますか？",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "はい。金融向け仮想キーパッドの自動認識入力、グローバルCookie同意バナーの自動閉鎖、個人情報の自動マスキングを標準搭載しています。"
+        "text": "プロジェクト設定の[外部エージェント連携]で接続キーを発行し、Claude Code・Codex・Cursor・Antigravityごとに用意された登録コマンドをコピーして貼り付けるだけです。エージェントはMCPツールでテストケースを送り、SyncETAは自分のPCの実際のブラウザでシナリオを作成・実行し、ケースごとの判定とスクリーンショットを返します。テスト対象のURLは許可リストで制限され、同じPC上で動作します。"
       }
     },
     {
       "@type": "Question",
-      "name": "導入効果はどのように確認できますか？",
+      "name": "金融系のセキュリティ仮想キーパッドや海外サイトのCookie同意ポップアップが出ても動作しますか？",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "代表・標本URLによる多ページ点検、シナリオ不要のリンク・重なり検出、キーパッド・Cookie通過、写真付きチケット起票、[今すぐ確認]再検証は導入直後から確実にご利用いただけます。削減時間や事前検出件数は運用サイト1件での2〜4週間試行で実測します。"
+        "text": "はい。nProtectのセキュリティ仮想キーパッド入力とグローバルなCookie同意バナーの自動クローズに対応し、データセットに登録した実際のアカウント・個人情報の値はAIに送信しません。"
       }
     },
     {
       "@type": "Question",
-      "name": "すでに運用中のサイトや社内閉域網システムにも適用できますか？",
+      "name": "導入効果は誇張なしにどう確認できますか？",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "はい。既存サイトを改修せずURL登録だけで点検でき、デスクトップアプリのローカル実行や社内オンプレミス導入によりVPN・閉域網システムも安全に検証できます。"
+        "text": "文章・文書ベースのシナリオ作成、比較サンプルの事前実行、リンク切れ・デザイン欠陥の検出、写真付きチケットの起票、[今すぐ確認]による再検証、コーディングエージェントのMCP連携は導入直後に確認できます。時間削減率とリリース前の欠陥検出数は、稼働中のサイト1件で2〜4週間試行し、実際の数字で一緒に計測します。"
       }
     },
     {
       "@type": "Question",
-      "name": "すでに利用中のJira、Jenkins、GitHub Actions、Slackと連携できますか？",
+      "name": "すでに運用中のWebサイトや社内閉域網のシステムにも適用できますか？",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "はい。内蔵バグカンバンに加え、Jira課題連携、Jenkins・GitHub Actionsのリリース連携、Slack・メール通知に対応しています。"
+        "text": "はい。既存サイトのコードを変更せずにURLを登録するだけで点検でき、デスクトップアプリのローカル実行や社内オンプレミスサーバーの設置により、外部接続が遮断された内部網・VPNのシステムも安全に点検できます。プロジェクトごとに社内オンプレミスのAIモデルを指定することもできます。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "すでに使っている業務ツールと連携できますか？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "バグかんばんのチケットはスクリーンショット付きのExcelで書き出せ、スケジューラーの実行結果はSlack・メールで受け取れます。コーディングエージェントのMCP連携で開発フローにつなげられ、リリース承認はSyncVerseと連携して管理できます。"
       }
     }
   ]
@@ -167,7 +178,7 @@
                 <div class="sol-hero-copy">
                     <p class="sol-eyebrow">SyncVerse 製品群 中核ソリューション · AIテスト自動化・ノーコードWeb E2E QA</p>
                     <h1 class="sol-title">AIテスト自動化 · ノーコードE2E Web画面点検・欠陥管理プラットフォーム</h1>
-                    <p class="sol-subtitle">視覚AI分析によるセレクター自己修復（Self-Healing）と決定論的なブラウザ自動化エンジン再生を組み合わせたAIテスト自動化プラットフォームSyncETA。操作録画・Excel/一行指示変換からリンク・画面崩れの全数検査、バグカンバン再検証までノーコードで一貫対応します。</p>
+                    <p class="sol-subtitle">一文の指示・テストケース文書・クリック録画からE2Eシナリオを作成し、リンク切れ・デザイン欠陥の検査からバグかんばんの[今すぐ確認]再検証までコーディングなしで処理するAIテスト自動化プラットフォーム SyncETA。Claude Code・Codexなどのコーディングエージェントも、MCPで自分のPCのSyncETAにブラウザQAを任せられます。</p>
 
                     <div class="sol-actions">
                         <a href="/ja/download_eta.html" class="btn btn-primary">SyncETA ダウンロード</a>
@@ -263,76 +274,76 @@
                             <button type="button" role="tab" class="sol-showcase-tab active"
                                 aria-selected="true"
                                 data-sol-tab
-                                data-slide-title="プロジェクトダッシュボード · 成功率推移・SSL証明書監視"
-                                data-slide-route="SyncETA Desktop · ダッシュボード"
-                                data-slide-summary="テスト回数・成功率推移・失敗原因比率・有効スケジュールおよびSSL証明書の有効期限を一画面で把握し、ワンクリックでレポートを生成します。"
+                                data-slide-title="プロジェクトダッシュボード · 実行結果分布・成功率推移・バグ状況"
+                                data-slide-route="SyncETA Desktop · プロジェクトダッシュボード"
+                                data-slide-summary="実行結果の分布と成功率の推移、失敗原因の比率、バグの状態別比率、SSL証明書の状況を1つの画面で確認し、期間レポートを作成します。"
                                 data-slide-img="/images/screenshots/sync-eta/screen_01.png"
                                 data-slide-demo="/ja/download_eta.html"
                                 data-slide-external="false">
-                                ダッシュボード
+                                プロジェクトダッシュボード
                             </button>
                             <button type="button" role="tab" class="sol-showcase-tab"
                                 aria-selected="false"
                                 data-sol-tab
-                                data-slide-title="画面1 · ブラウザ操作レコーダー・リアルタイムDOM検証"
-                                data-slide-route="SyncETA Desktop · シナリオレコーダー"
-                                data-slide-summary="クリック・入力・スクロールをリアルタイム記録してブロック再利用でき、仮想セキュリティキーパッド・Cookie同意バナー・個人情報マスキングを自動処理します。"
-                                data-slide-img="/images/screenshots/sync-eta/screen_02.png"
-                                data-slide-demo="/ja/download_eta.html"
-                                data-slide-external="false">
-                                操作レコーダー
-                            </button>
-                            <button type="button" role="tab" class="sol-showcase-tab"
-                                aria-selected="false"
-                                data-sol-tab
-                                data-slide-title="画面2 · Excel試験表・一行文テスト変換"
-                                data-slide-route="SyncETA Desktop · スタジオ文書変換"
-                                data-slide-summary="既存のExcel・CSVテスト仕様書をアップロードして対象行を選択変換し、代表・標本URLの共通適用と事前実行で複数ページをまとめて検証します。"
+                                data-slide-title="シナリオ作成 · 言葉・文書・クリックから方法を選択"
+                                data-slide-route="SyncETA Desktop · シナリオ作成"
+                                data-slide-summary="やりたいテストを文章で説明するか、テスト推薦・テストケース文書・ブラウザでの直接録画・リンク切れとデザイン欠陥の検査から選んですぐに作成します。"
                                 data-slide-img="/images/screenshots/sync-eta/screen_03.png"
                                 data-slide-demo="/ja/download_eta.html"
                                 data-slide-external="false">
-                                Excel・文変換
+                                シナリオ作成
                             </button>
                             <button type="button" role="tab" class="sol-showcase-tab"
                                 aria-selected="false"
                                 data-sol-tab
-                                data-slide-title="画面3 · マルチアカウント同時テスト・録画動画比較"
-                                data-slide-route="SyncETA Desktop · 実行履歴詳細"
-                                data-slide-summary="問い合わせ側(タブ0)と管理者側(タブ1)を独立ログイン状態で同時実行し、役割間のリアルタイム連携と録画動画・ログをまとめて検証します。"
-                                data-slide-img="/images/screenshots/sync-eta/screen_04.png"
+                                data-slide-title="シナリオ管理 · フォルダーツリー・バージョン・実行履歴"
+                                data-slide-route="SyncETA Desktop · シナリオ"
+                                data-slide-summary="フォルダー・URL・文書ごとにシナリオを整理し、作成したエージェント（Claude Codeなど）・ケースID・バージョン・最新の実行結果と実行履歴を1つの画面で確認します。"
+                                data-slide-img="/images/screenshots/sync-eta/screen_02.png"
                                 data-slide-demo="/ja/download_eta.html"
                                 data-slide-external="false">
-                                マルチアカウント
+                                シナリオ管理
                             </button>
                             <button type="button" role="tab" class="sol-showcase-tab"
                                 aria-selected="false"
                                 data-sol-tab
-                                data-slide-title="画面4 · サイト知識グラフによるリンク全数検査・デザイン欠陥検出"
-                                data-slide-route="SyncETA Desktop · サイト知識グラフ"
-                                data-slide-summary="シナリオ未作成でも下位リンクの404・遷移不一致や文字重なり・空白領域を自動検出し、曖昧な項目は写真付きで[確認必要]に分離します。"
+                                data-slide-title="リンク切れ・デザイン欠陥検査 · 画面サイズ別の点検とAIテストレビュー"
+                                data-slide-route="SyncETA Desktop · 実行履歴詳細"
+                                data-slide-summary="1280px・360pxなど画面サイズごとに、重なり・はみ出し・空白領域・画像比率・カルーセル・ドロップダウンを段階的に検査し、AIが実行結果をレビューして要約します。"
                                 data-slide-img="/images/screenshots/sync-eta/screen_05.png"
                                 data-slide-demo="/ja/download_eta.html"
                                 data-slide-external="false">
-                                リンク・画面診断
+                                欠陥検査結果
                             </button>
                             <button type="button" role="tab" class="sol-showcase-tab"
                                 aria-selected="false"
                                 data-sol-tab
-                                data-slide-title="画面5 · バグカンバンボード・[今すぐ確認]ワンクリック再検証"
-                                data-slide-route="SyncETA Desktop · バグカンバンボード"
-                                data-slide-summary="写真付きチケットをバックログ→未解決→解決済み→終了で管理し、重複起票防止・[バグではありません]記憶・ボタン一つの即時再検証を実現します。"
+                                data-slide-title="バグかんばん · チケット番号・担当者・優先度と[今すぐ確認]"
+                                data-slide-route="SyncETA Desktop · バグかんばん"
+                                data-slide-summary="バックログ → 未修正 → 解決済み → 終了で欠陥チケットを管理し、状態・担当者・優先度・URL別に切り替えながら[今すぐ確認]ですぐに再検証します。"
                                 data-slide-img="/images/screenshots/sync-eta/screen_06.png"
                                 data-slide-demo="/ja/download_eta.html"
                                 data-slide-external="false">
-                                バグカンバン
+                                バグかんばん
+                            </button>
+                            <button type="button" role="tab" class="sol-showcase-tab"
+                                aria-selected="false"
+                                data-sol-tab
+                                data-slide-title="外部エージェント連携 · Claude Code・Codex・Cursor・Antigravity"
+                                data-slide-route="SyncETA Desktop · プロジェクト設定"
+                                data-slide-summary="接続キーを発行し、エージェントごとの登録コマンドをコピーして貼り付けると、コーディングエージェントがMCPでSyncETAにブラウザQAを依頼し、結果を受け取ります。"
+                                data-slide-img="/images/screenshots/sync-eta/screen_04.png"
+                                data-slide-demo="/ja/download_eta.html"
+                                data-slide-external="false">
+                                コーディングエージェント連携
                             </button>
                     </div>
 
                     <div class="sol-showcase-frame">
                         <div class="sol-showcase-bar">
                             <div class="sol-showcase-bar-left">
-                                <span class="sol-showcase-title" data-sol-title>プロジェクトダッシュボード · 成功率推移・SSL証明書監視</span>
-                                <span class="sol-showcase-route" data-sol-route>SyncETA Desktop · ダッシュボード</span>
+                                <span class="sol-showcase-title" data-sol-title>プロジェクトダッシュボード · 実行結果分布・成功率推移・バグ状況</span>
+                                <span class="sol-showcase-route" data-sol-route>SyncETA Desktop · プロジェクトダッシュボード</span>
                             </div>
                             <div class="sol-showcase-bar-actions">
                                 <button type="button" class="sol-zoom-btn" data-sol-zoom aria-label="プレビューを拡大表示">拡大</button>
@@ -345,13 +356,13 @@
                         </div>
 
                         <div class="sol-showcase-viewport">
-                            <button type="button" class="sol-img-btn" data-sol-img-btn aria-label="SyncETA プロジェクトダッシュボード · 成功率推移・SSL証明書監視">
-                                <img src="/images/screenshots/sync-eta/screen_01.png" alt="SyncETA - プロジェクトダッシュボード · 成功率推移・SSL証明書監視" class="sol-showcase-img" loading="eager" data-sol-img>
+                            <button type="button" class="sol-img-btn" data-sol-img-btn aria-label="SyncETA プロジェクトダッシュボード · 実行結果分布・成功率推移・バグ状況">
+                                <img src="/images/screenshots/sync-eta/screen_01.png" alt="SyncETA - プロジェクトダッシュボード · 実行結果分布・成功率推移・バグ状況" class="sol-showcase-img" loading="eager" data-sol-img>
                             </button>
                         </div>
                     </div>
 
-                    <p class="sol-showcase-caption" data-sol-caption>テスト回数・成功率推移・失敗原因比率・有効スケジュールおよびSSL証明書の有効期限を一画面で把握し、ワンクリックでレポートを生成します。</p>
+                    <p class="sol-showcase-caption" data-sol-caption>実行結果の分布と成功率の推移、失敗原因の比率、バグの状態別比率、SSL証明書の状況を1つの画面で確認し、期間レポートを作成します。</p>
                 </div>
             </div>
         </section>
@@ -361,7 +372,7 @@
                 <div class="ed-head">
                     <p class="ed-kicker">業務の変化</p>
                     <h2 class="ed-title">従来の業務方式と何が違いますか？</h2>
-                    <p class="ed-desc">国別・商品別に数百ページあるサイトでも代表URLと標本URLだけでAIテスト自動化を幅広く実行し、UI変更時のセレクターを自己修復。確認できた項目のみを正常記録し、判断が曖昧な画面は写真付きで[確認必要]として誠実に分類します。</p>
+                    <p class="ed-desc">文章・文書・クリックでシナリオを作り、実際のブラウザで確認できたものだけを合格として記録し、曖昧な結果は[要確認]として分けます。コーディングエージェントによる変更も、MCPでそのままSyncETAに検証を任せられます。</p>
                 </div>
 
                 <div class="sol-compare-grid">
@@ -370,15 +381,15 @@
                         <ul>
                             <li>
                                 <span class="sol-compare-mark is-minus" aria-hidden="true">&#8722;</span>
-                                <span>数百の国別・商品ページのうち代表1〜2件しか手動確認できず、画面が少し変わるだけで既存スクリプトが停止します。</span>
+                                <span>数百ある国別・商品別ページのうち、時間不足で代表ページ1〜2件だけを手動で確認し、画面が少し変わるだけで既存スクリプトが壊れます。</span>
                             </li>
                             <li>
                                 <span class="sol-compare-mark is-minus" aria-hidden="true">&#8722;</span>
-                                <span>仮想セキュリティキーパッドやCookie同意ポップアップで自動化が止まり、文字重なりや404リンクを目視確認する必要があります。</span>
+                                <span>リンク切れや文字の重なり、壊れた画像を目で1つずつ探す必要があり、モバイルの画面サイズまで確認し直すのはさらに困難です。</span>
                             </li>
                             <li>
                                 <span class="sol-compare-mark is-minus" aria-hidden="true">&#8722;</span>
-                                <span>見落としが正常扱いになる恐れがあり、不具合のたびにExcelへキャプチャ整理して修正後は最初から押し直す手間がかかります。</span>
+                                <span>コーディングエージェントで機能はすぐ作れても、実際のブラウザでの確認は人が改めて行い、欠陥はキャプチャしてExcelにまとめ、修正後に最初から操作し直す必要があります。</span>
                             </li>
                         </ul>
                     </div>
@@ -388,15 +399,15 @@
                         <ul>
                             <li>
                                 <span class="sol-compare-mark is-plus" aria-hidden="true">&#10003;</span>
-                                <span>代表・標本URLだけで複数国・商品ページを幅広く点検し、録画・Excel・一行文変換と画面変更時のボタン自動探索に対応します。</span>
+                                <span>一文の指示・テストケース文書・クリック録画でシナリオを作り、比較サンプルのURLで同じテンプレートの別ページにも合うか事前に実行します。</span>
                             </li>
                             <li>
                                 <span class="sol-compare-mark is-plus" aria-hidden="true">&#10003;</span>
-                                <span>仮想キーパッドとCookieバナーを自動通過し、シナリオ未作成でも下位リンク404や文字重なり・画面崩れを全数検査します。</span>
+                                <span>リンク切れ・デザイン欠陥を複数の画面サイズで検査し、確実なものだけを合格として記録し、曖昧な結果は[要確認]として分けます。</span>
                             </li>
                             <li>
                                 <span class="sol-compare-mark is-plus" aria-hidden="true">&#10003;</span>
-                                <span>確認済みのみ正常集計して曖昧な画面を[確認必要]に分類し、写真付きバグカンバンから[今すぐ確認]ボタン一つで再検証できます。</span>
+                                <span>コーディングエージェントがMCPでSyncETAにテストを任せて結果から修正し、欠陥はバグかんばんのチケットで[今すぐ確認]ひとつで再検証します。</span>
                             </li>
                         </ul>
                     </div>
@@ -414,33 +425,48 @@
                 <div class="sol-features-grid">
                     <article class="sol-feature-card">
                         <span class="sol-feature-no">01</span>
-                        <h3>ブラウザ操作レコーダー</h3>
-                        <p>クリック・入力・スクロールをリアルタイム録画して再利用ブロック化し、仮想セキュリティキーパッド入力・Cookie同意バナー自動処理・個人情報マスキングに対応します。</p>
+                        <h3>言葉・文書・クリックで作るAIシナリオ</h3>
+                        <p>やりたいテストを文章で説明すると、AIが実際のブラウザで操作してシナリオにします。Excel・QAのテストケース文書の変換、ブラウザでの直接録画（右クリックの検証メニュー・ファイルアップロードの記録を含む）、URLだけでのテスト推薦まで1つの画面から選べ、比較サンプルのURLで事前実行して同じテンプレートの別ページにも合うか確認します。複数のシナリオを並行して作成でき、途中で止まった作成は[続きを生成]で再開します。</p>
                     </article>
                     <article class="sol-feature-card">
                         <span class="sol-feature-no">02</span>
-                        <h3>Excel・一行文テスト変換</h3>
-                        <p>既存のExcel・CSV試験表のアップロードや一行の指示文から検証手順を生成し、代表・標本URLへの共通適用と事前試行で誤検知を防ぎます。</p>
+                        <h3>リンク切れ・デザイン欠陥を見つける</h3>
+                        <p>ページを開いてリンクをたどりながら、リンク切れ・誤った遷移と、文字の重なり・壊れた画像・空白領域・横はみ出しなどのデザイン欠陥を見つけます。デスクトップ・モバイルなど複数の画面サイズとWebアクセシビリティも同時に検査し、欠陥ごとに重要度と写真を残します。</p>
                     </article>
                     <article class="sol-feature-card">
                         <span class="sol-feature-no">03</span>
-                        <h3>マルチアカウント同時テスト</h3>
-                        <p>顧客画面と管理者画面のように異なる2アカウントを独立セッションで同時起動し、リアルタイム連携フローと役割別エラーログを一括検証します。</p>
+                        <h3>バグかんばん・[今すぐ確認]再検証</h3>
+                        <p>検出した欠陥は、チケット番号・担当者・優先度（P0〜P4）・期限付きのチケットとして、バックログ → 未修正 → 解決済み → 終了で管理します。[今すぐ確認]ひとつで再検証し、[バグではありません]とした項目は再起票せず、スクリーンショット付きのExcelで書き出せます。</p>
                     </article>
                     <article class="sol-feature-card">
                         <span class="sol-feature-no">04</span>
-                        <h3>リンク全数検査・画面デザイン診断</h3>
-                        <p>シナリオなしでもサイト知識グラフで下位リンクの404・遷移先不一致・文字重なり・空白領域・動画再生異常を検出し、画面変更時も代替要素を自動探索します。</p>
+                        <h3>コーディングエージェントQA連携（MCP）</h3>
+                        <p>Claude Code・Codex・Cursor・Antigravityなどのコーディングエージェントが機能を実装した後、MCPで自分のPCのSyncETAにテストを依頼します。SyncETAが実際のブラウザでシナリオを作成・再実行し、ケースごとの判定・失敗内容・スクリーンショットを返し、結果は回帰テスト資産としてフォルダーに蓄積されます。</p>
                     </article>
                     <article class="sol-feature-card">
                         <span class="sol-feature-no">05</span>
-                        <h3>バグカンバン・[今すぐ確認]再検証</h3>
-                        <p>問題写真付きチケットを自動起票してステータス管理し、重複起票ブロック・[バグではありません]判定の永続記憶・ワンクリック再検証を提供します。</p>
+                        <h3>誠実な判定・誤検知の削減</h3>
+                        <p>確実に確認できたものだけを合格として記録し、曖昧な結果は[要確認]として分けます。依頼にない基準は確定バグにせず、デザイン欠陥は複数のAI判定の多数決で確定し、意図された動作は除外基準として登録して同じチケットの重複起票を防ぎます。</p>
                     </article>
                     <article class="sol-feature-card">
                         <span class="sol-feature-no">06</span>
-                        <h3>誠実な[確認必要]分類・定期スケジューラ</h3>
-                        <p>確認済みの項目のみを正常集計して曖昧な画面を写真付きで分離し、夜間・リリース直後の定期自動実行やJira・Jenkins・GitHub Actions・Slack連携に対応します。</p>
+                        <h3>安定した再生・定期実行・バージョン履歴</h3>
+                        <p>保存したシナリオは実際のブラウザでそのまま再生し、画面が変わって要素が見つからない場合は候補をスコアで絞り、複数の根拠が一致したときだけ修正します。スケジューラーによる定期実行とSlack・メール通知、シナリオのバージョン履歴、完了画像の比較、プロジェクトのチャットボットによる失敗原因の診断に対応します。</p>
+                    </article>
+                    <article class="sol-feature-card">
+                        <span class="sol-feature-no">07</span>
+                        <h3>データセット・コレクション・ストーリーで反復・一括実行</h3>
+                        <p>同じシナリオをデータセットの複数の値で繰り返し実行し、サイト認証管理にログインアカウントを登録しておけば、作成・実行時のログインを自動で処理します。複数のシナリオはコレクションにまとめて直列・並列で実行し、ストーリーのキャンバスでフローとしてつないで実行します。</p>
+                    </article>
+                    <article class="sol-feature-card">
+                        <span class="sol-feature-no">08</span>
+                        <h3>AIテストレビュー・失敗原因の案内・レポート</h3>
+                        <p>実行が終わるとAIがテストレビューを作成し、何を確認して何が失敗したかを要約します。失敗または一部のみ完了した実行には、原因と次に行うことを案内します。期間別レポートはPDFで書き出せ、作成中はライブプレビューでAIがブラウザを操作する様子をそのまま確認できます。</p>
+                    </article>
+                    <article class="sol-feature-card">
+                        <span class="sol-feature-no">09</span>
+                        <h3>チーム連携・AIモデル・運用管理</h3>
+                        <p>メンバーをメールで招待し、役割ごとの権限をサーバー側でも適用し、チケットのコメントで同僚をメンションできます。プロジェクトごとに使うAIモデル（Amazon BedrockのClaudeや社内オンプレミスモデル）を選び、トークン使用量と予想金額を確認し、設定した金額に達すると通知を受け取れます。アプリ画面は韓国語・英語・日本語・中国語に対応し、新しいバージョンはアプリ内でそのまま更新できます。</p>
                     </article>
                 </div>
 
@@ -449,18 +475,18 @@
                     <div class="sol-steps-grid">
                         <div class="sol-step-card">
                             <span class="sol-step-label">STEP 01</span>
-                            <h4>第1段階 · 点検シナリオ準備</h4>
-                            <p>ブラウザ操作録画や既存Excel試験表・一行文から点検手順を作成し、標本URLでの事前実行により誤動作を防ぎます。</p>
+                            <h4>第1段階 · シナリオ準備</h4>
+                            <p>やりたいテストを文章で説明するか、テストケース文書・ブラウザ録画で作成し、比較サンプルのURLで事前に実行します。コーディングエージェントはMCPで直接テストを依頼できます。</p>
                         </div>
                         <div class="sol-step-card">
                             <span class="sol-step-label">STEP 02</span>
-                            <h4>第2段階 · 自動実行・画面判定</h4>
-                            <p>実ブラウザで下位リンクと文字重なり・画面崩れを全数検査し、画面変更時もボタン位置を自動探索して正常・欠陥・[確認必要]に分類します。</p>
+                            <h4>第2段階 · 実行・判定</h4>
+                            <p>実際のブラウザでシナリオを再生し、リンク切れ・デザイン欠陥を検査して合格・失敗・[要確認]に分けます。画面が変わっても、根拠が一致する要素だけを選んで修正します。</p>
                         </div>
                         <div class="sol-step-card">
                             <span class="sol-step-label">STEP 03</span>
-                            <h4>第3段階 · 欠陥チケット・ワンクリック再検証</h4>
-                            <p>失敗瞬間の録画動画・日本語/分かりやすい原因要約・写真付きバグカンバンで管理し、修正後は[今すぐ確認]ボタン一つで即時再検証します。</p>
+                            <h4>第3段階 · 欠陥チケット・再検証</h4>
+                            <p>失敗時の写真と原因の要約を含むチケットを、バグかんばんで担当者・優先度とともに管理し、対応後は[今すぐ確認]ひとつで再検証します。</p>
                         </div>
                     </div>
                 </div>
@@ -482,7 +508,7 @@
                         <div class="sol-entry-card is-primary">
                             <div class="sol-entry-info">
                                 <div class="sol-entry-title">SyncETA デスクトップアプリ ダウンロード</div>
-                                <p class="sol-entry-desc">Windows・macOSインストーラーを入手し、自分のPCで操作録画・Excel変換・全数検査をすぐ開始できます。</p>
+                                <p class="sol-entry-desc">Windows・macOSインストーラーを入手し、自分のPCでAIシナリオ作成・欠陥検査・バグかんばんをすぐ開始できます。</p>
                             </div>
                             <a href="/ja/download_eta.html" class="btn btn-sm btn-primary">ダウンロードページを開く</a>
                         </div>
@@ -607,26 +633,26 @@
                         <div class="sol-try-card">
                             <div class="sol-try-meta">
                                 <span class="sol-try-step">01</span>
-                                <span class="sol-try-menu">レコーダー · Excel変換</span>
+                                <span class="sol-try-menu">シナリオ作成</span>
                             </div>
-                            <h4>クリック録画やExcelアップロードで素早く構成</h4>
-                            <p>対象URLを入力して操作を録画するか、既存のExcel試験表と標本URLを登録して自動点検を実行してみてください。</p>
+                            <h4>一文から最初のシナリオを作成</h4>
+                            <p>[やりたいテストを言葉で説明する]を選び、点検するURLと確認内容を書いてすぐに作成してみてください。</p>
                         </div>
                         <div class="sol-try-card">
                             <div class="sol-try-meta">
                                 <span class="sol-try-step">02</span>
-                                <span class="sol-try-menu">スタジオ · 全数検査</span>
+                                <span class="sol-try-menu">リンク切れ・デザイン欠陥</span>
                             </div>
-                            <h4>一行指示で下位リンクと文字重なりを自動診断</h4>
-                            <p>シナリオなしでもリンク全数検査とデザイン欠陥診断を実行し、404や文字重なり、[確認必要]の分類結果を確認してみてください。</p>
+                            <h4>URLだけでリンク・デザイン欠陥を検査</h4>
+                            <p>検査結果で欠陥ごとの重要度と写真、画面サイズ別の点検結果、[要確認]の分類を確認してみてください。</p>
                         </div>
                         <div class="sol-try-card">
                             <div class="sol-try-meta">
                                 <span class="sol-try-step">03</span>
-                                <span class="sol-try-menu">バグカンバンボード</span>
+                                <span class="sol-try-menu">バグかんばん</span>
                             </div>
-                            <h4>写真付きチケット確認と[今すぐ確認]再検証</h4>
-                            <p>検出された不具合カードから[今すぐ確認]ボタン一つで該当項目のみを即時再検証する流れを体験してみてください。</p>
+                            <h4>チケット管理と[今すぐ確認]再検証</h4>
+                            <p>欠陥チケットの担当者・優先度を決め、[今すぐ確認]ボタンひとつでその欠陥だけを再確認する流れを体験してみてください。</p>
                         </div>
                     </div>
                 </div>
@@ -644,15 +670,15 @@
                 <div class="sol-adoption-grid">
                     <div class="sol-adoption-card">
                         <h3>第1段階（2〜4週） · 対象サイト1件でスモールスタート</h3>
-                        <p>運用中のWebシステムを1つ選び、操作録画・Excelベースの点検と代表・標本URLの共通基準を構成します。</p>
+                        <p>稼働中のWebシステムを1件選び、文章・文書・録画でシナリオを準備し、比較サンプルのURLで同じテンプレートのページまで点検基準を揃えます。</p>
                     </div>
                     <div class="sol-adoption-card">
-                        <h3>第2段階（4〜8週） · 定期自動点検・バグカンバン運用</h3>
-                        <p>定期回帰点検とリンク・画面全数検査を稼働させ、バグカンバンの再検証と手作業工数の削減率を実測します。</p>
+                        <h3>第2段階（4〜8週） · 定期自動点検・バグかんばん運用</h3>
+                        <p>定期的な回帰実行とリンク切れ・デザイン欠陥の検査を稼働させ、バグかんばんの[今すぐ確認]再検証と手作業時間の削減率を直接計測します。</p>
                     </div>
                     <div class="sol-adoption-card">
-                        <h3>第3段階（拡大） · 全社サイト展開・既存ツール連携</h3>
-                        <p>効果を確認した上で他サイトへ展開し、Jira・Jenkins・GitHub Actions・Slack通知および社内閉域網運用を定着させます。</p>
+                        <h3>第3段階（拡大） · 全社サイト展開・開発フロー連携</h3>
+                        <p>効果を確認した後に他のWebサービスへ広げ、コーディングエージェントのMCP連携、Slack・メール通知、社内閉域網での運用で定着させます。</p>
                     </div>
                 </div>
 
@@ -661,38 +687,44 @@
                     <div class="sol-faq-list">
                     <div class="faq-item">
                         <details open>
-                            <summary>従来のスクリプト型テストツールやAIコーディング支援ツールとSyncETAのAIテスト自動化の違いは何ですか？</summary>
-                            <div class="faq-answer">従来のスクリプト型ツールはUI改修のたびに開発者がセレクターを手動修正する必要があり、AIコーディング支援はテストコード下書きに留まります。SyncETAは操作録画・Excel試験表・一行指示でノーコードにE2Eシナリオを作成でき、日常の反復回帰テストはLLMトークン費用ゼロのブラウザ自動化エンジン再生で高速実行しつつ、UI変更で要素が見つからない時だけ視覚AI分析と画面構造コンテキストによる自己修復（Self-Healing）を行います。</div>
+                            <summary>既存のスクリプト型テストツールやAIコーディングツールとSyncETAの違いは何ですか？</summary>
+                            <div class="faq-answer">スクリプト型の自動化フレームワークは開発者がコードを書き、UI変更のたびにセレクターを手動で修正する必要があり、AIコーディングツールはコードを素早く書けても実際のブラウザでの確認は別途必要です。SyncETAでは企画者・QA担当者がコーディングなしで文章・文書・クリックからE2Eシナリオを作成し、保存したシナリオは実際のブラウザで決定論的に再生します。画面が変わって要素が見つからない場合は候補をスコアで絞り、複数の根拠が一致したときだけ修正します。コーディングエージェントはMCPでブラウザ検証をSyncETAに任せられます。</div>
                         </details>
                     </div>
                     <div class="faq-item">
                         <details>
-                            <summary>エンジニアではないQA担当やサービス運用担当でも使えますか？</summary>
-                            <div class="faq-answer">はい。ブラウザ上のクリック操作録画、既存Excel/CSV試験表のアップロード、一行の指示文だけでコーディング不要の自動点検を開始できます。</div>
+                            <summary>開発者ではないQA担当者やサービス運営者もすぐに使えますか？</summary>
+                            <div class="faq-answer">はい。ブラウザで普段どおりクリックした操作を録画するか、既存のExcelテストケース文書をアップロードするか、「お問い合わせフォームで必須項目が空のときに送信されないか確認して」のような文章だけでシナリオを作成できます。プロジェクトのチャットボットに失敗原因や今週のバグ状況を尋ねることもできます。</div>
                         </details>
                     </div>
                     <div class="faq-item">
                         <details>
-                            <summary>仮想セキュリティキーパッドや海外サイトのCookie同意ポップアップにも対応しますか？</summary>
-                            <div class="faq-answer">はい。金融向け仮想キーパッドの自動認識入力、グローバルCookie同意バナーの自動閉鎖、個人情報の自動マスキングを標準搭載しています。</div>
+                            <summary>Claude CodeやCodexなどのコーディングエージェントとはどう連携しますか？</summary>
+                            <div class="faq-answer">プロジェクト設定の[外部エージェント連携]で接続キーを発行し、Claude Code・Codex・Cursor・Antigravityごとに用意された登録コマンドをコピーして貼り付けるだけです。エージェントはMCPツールでテストケースを送り、SyncETAは自分のPCの実際のブラウザでシナリオを作成・実行し、ケースごとの判定とスクリーンショットを返します。テスト対象のURLは許可リストで制限され、同じPC上で動作します。</div>
                         </details>
                     </div>
                     <div class="faq-item">
                         <details>
-                            <summary>導入効果はどのように確認できますか？</summary>
-                            <div class="faq-answer">代表・標本URLによる多ページ点検、シナリオ不要のリンク・重なり検出、キーパッド・Cookie通過、写真付きチケット起票、[今すぐ確認]再検証は導入直後から確実にご利用いただけます。削減時間や事前検出件数は運用サイト1件での2〜4週間試行で実測します。</div>
+                            <summary>金融系のセキュリティ仮想キーパッドや海外サイトのCookie同意ポップアップが出ても動作しますか？</summary>
+                            <div class="faq-answer">はい。nProtectのセキュリティ仮想キーパッド入力とグローバルなCookie同意バナーの自動クローズに対応し、データセットに登録した実際のアカウント・個人情報の値はAIに送信しません。</div>
                         </details>
                     </div>
                     <div class="faq-item">
                         <details>
-                            <summary>すでに運用中のサイトや社内閉域網システムにも適用できますか？</summary>
-                            <div class="faq-answer">はい。既存サイトを改修せずURL登録だけで点検でき、デスクトップアプリのローカル実行や社内オンプレミス導入によりVPN・閉域網システムも安全に検証できます。</div>
+                            <summary>導入効果は誇張なしにどう確認できますか？</summary>
+                            <div class="faq-answer">文章・文書ベースのシナリオ作成、比較サンプルの事前実行、リンク切れ・デザイン欠陥の検出、写真付きチケットの起票、[今すぐ確認]による再検証、コーディングエージェントのMCP連携は導入直後に確認できます。時間削減率とリリース前の欠陥検出数は、稼働中のサイト1件で2〜4週間試行し、実際の数字で一緒に計測します。</div>
                         </details>
                     </div>
                     <div class="faq-item">
                         <details>
-                            <summary>すでに利用中のJira、Jenkins、GitHub Actions、Slackと連携できますか？</summary>
-                            <div class="faq-answer">はい。内蔵バグカンバンに加え、Jira課題連携、Jenkins・GitHub Actionsのリリース連携、Slack・メール通知に対応しています。</div>
+                            <summary>すでに運用中のWebサイトや社内閉域網のシステムにも適用できますか？</summary>
+                            <div class="faq-answer">はい。既存サイトのコードを変更せずにURLを登録するだけで点検でき、デスクトップアプリのローカル実行や社内オンプレミスサーバーの設置により、外部接続が遮断された内部網・VPNのシステムも安全に点検できます。プロジェクトごとに社内オンプレミスのAIモデルを指定することもできます。</div>
+                        </details>
+                    </div>
+                    <div class="faq-item">
+                        <details>
+                            <summary>すでに使っている業務ツールと連携できますか？</summary>
+                            <div class="faq-answer">バグかんばんのチケットはスクリーンショット付きのExcelで書き出せ、スケジューラーの実行結果はSlack・メールで受け取れます。コーディングエージェントのMCP連携で開発フローにつなげられ、リリース承認はSyncVerseと連携して管理できます。</div>
                         </details>
                     </div>
                     </div>
@@ -782,7 +814,7 @@
 
     <div id="sol-lightbox" class="sol-lightbox" role="dialog" aria-modal="true" aria-label="SyncETA">
         <div class="sol-lightbox-bar">
-            <span id="sol-lightbox-title" class="sol-lightbox-title">プロジェクトダッシュボード · 成功率推移・SSL証明書監視</span>
+            <span id="sol-lightbox-title" class="sol-lightbox-title">プロジェクトダッシュボード · 実行結果分布・成功率推移・バグ状況</span>
             <button type="button" id="sol-lightbox-close" class="sol-lightbox-close" aria-label="拡大表示を閉じる">閉じる</button>
         </div>
         <div class="sol-lightbox-stage">
