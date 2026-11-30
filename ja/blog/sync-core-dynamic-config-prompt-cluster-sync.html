@@ -184,7 +184,7 @@
 </ul>
 
 <h2 id="sec-4">4. ClusterEventBroadcaster：Redis Pub/Sub と共有メモリ自動切替</h2>
-<p>チャネル<code>syncseries:cluster:events</code>を通じて<code>CONFIG_REFRESH</code>・<code>PROMPT_REFRESH</code>・<code>POLICY_CACHE_SYNC</code>・<code>WEBSOCKET_BROADCAST</code>を全インスタンスへ伝播します。</p>
+<p>チャネル<code>SyncVerse 製品群:cluster:events</code>を通じて<code>CONFIG_REFRESH</code>・<code>PROMPT_REFRESH</code>・<code>POLICY_CACHE_SYNC</code>・<code>WEBSOCKET_BROADCAST</code>を全インスタンスへ伝播します。</p>
 <ul>
   <li><strong>自己エコー抑止：</strong><code>originInstanceId</code>を比較し発行元ノードの重複処理を自動スキップします。</li>
   <li><strong>2種のBackingStore：</strong>クラスタ環境では<code>RedisClusterStateBackingStore</code>、単体環境では<code>SharedMemoryClusterStateBackingStore</code>へ自動フォールバックし、<code>DistributedLockExecutor</code>による分散ロックも併用します。</li>

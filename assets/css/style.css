@@ -3689,8 +3689,14 @@ body {
 
 .ed-flagship-grid {
   display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 24px;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 20px;
+}
+
+@media (max-width: 1080px) {
+  .ed-flagship-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
 }
 
 .ed-flagship-card {
@@ -6157,8 +6163,12 @@ article pre {
 
 .emp-arch-flagship-grid {
   display: grid;
-  grid-template-columns: repeat(4, minmax(0, 1fr));
+  grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: 12px;
+}
+
+.emp-arch-flagship-grid > .emp-arch-node-wrap:nth-child(-n+3) .emp-arch-stem {
+  display: none;
 }
 
 .emp-arch-node-wrap {
@@ -6317,7 +6327,7 @@ article pre {
 
 .emp-arch-ext-groups {
   display: grid;
-  grid-template-columns: 3fr 2fr 2fr;
+  grid-template-columns: 2fr 1fr 2fr;
   gap: 12px;
 }
 
@@ -6362,6 +6372,10 @@ article pre {
 
 .emp-arch-ext-grid.cols-2 {
   grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.emp-arch-ext-grid.cols-1 {
+  grid-template-columns: 1fr;
 }
 
 .emp-arch-node-ext {
@@ -6884,6 +6898,14 @@ article pre {
   grid-template-columns: repeat(4, minmax(0, 1fr));
 }
 
+.sol-mini-grid.cols-6 {
+  grid-template-columns: repeat(6, minmax(0, 1fr));
+}
+
+.sol-mini-grid.cols-5 {
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+}
+
 .sol-mini-grid.cols-7 {
   grid-template-columns: repeat(7, minmax(0, 1fr));
 }
@@ -6955,9 +6977,11 @@ article pre {
 }
 
 @media (max-width: 960px) {
-  .sol-mini-grid.cols-4 {
+  .sol-mini-grid.cols-4,
+  .sol-mini-grid.cols-6 {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
+  .sol-mini-grid.cols-5,
   .sol-mini-grid.cols-7 {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }

@@ -112,12 +112,12 @@ function renderContextStripHtml(product, topologyNodes, lang, ui) {
                     </div>
                     <div class="sol-context-drawer" data-sol-ctx-drawer hidden>
                         <div class="sol-mini-group-label">${escapeHtml(ui.ctxFlagshipHeading)}</div>
-                        <div class="sol-mini-grid cols-4">
+                        <div class="sol-mini-grid cols-6">
                             ${flagshipNodes.map(renderMiniNode).join('\n                            ')}
                         </div>
                         <div class="sol-mini-bus">${escapeHtml(ui.ctxBusLabel)}</div>
                         <div class="sol-mini-group-label">${escapeHtml(ui.ctxExtHeading)}</div>
-                        <div class="sol-mini-grid cols-7">
+                        <div class="sol-mini-grid cols-5">
                             ${extNodes.map(renderMiniNode).join('\n                            ')}
                         </div>
                         <div class="sol-mini-foundation">${escapeHtml(ui.ctxFoundationLabel)}</div>

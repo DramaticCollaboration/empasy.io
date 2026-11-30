@@ -1,6 +1,6 @@
-# Empasy Inc. (주식회사 엠파시) — Practical Enterprise Software SyncSeries
+# Empasy Inc. (주식회사 엠파시) — Integrated Enterprise Software SyncVerse Suite (SyncVerse 제품군)
 
-> Empasy builds modular enterprise software that automates repetitive business work while keeping people in charge of critical approvals. Organizations start with one urgent workflow via a 1-2 week pilot—no big-bang system replacement required.
+> Empasy builds SyncVerse Suite—11 modular enterprise software capabilities connecting collaboration & approvals, automated QA, AI governance, API security, internal systems, multilingual web, and data analytics on one shared foundation. Organizations validate one urgent workflow via a 1-2 week pilot and expand under human approval controls.
 
 ## Enterprise & Institutional Track Record (By Industry, Client & Project Names Withheld Under NDA)
 - **Global & EdTech Test Automation**: Large-scale global enterprise multi-locale web test automation and major Korean edutech regression test automation.
@@ -34,9 +34,9 @@ Rather than asking non-IT executives and business teams to navigate a catalog of
 - **Step 3 (Staged Expansion)**: Safe rollout, team onboarding, and optional connection of additional modules sharing the same sign-in and permission foundation.
 - **Safety Guarantees**: Human review before critical changes, automatic pre-change snapshots for instant rollback, and full support for private/air-gapped internal networks.
 
-## Product Directory (4 Core Areas + 7 Modular Extensions)
+## Product Directory (6 Core Areas + 5 Modular Extensions)
 
-### 4 Core Areas
+### 6 Core Areas
 - **Collaboration & Staged Approval Hub (`SyncVerse`)**: https://empasy.io/ko/solutions/sync-verse.html | Docs: https://doc.empasy.com/syncverse/
 - **AI Test Automation & Self-Healing Web QA Platform (`SyncETA` / 씽크이티에이 — 국산 AI 테스트 자동화 솔루션)**: https://empasy.io/ko/solutions/sync-eta.html | Standalone Site: https://eta.empasy.io/ | Desktop App (v0.0.66): https://empasy.io/ko/download_eta.html | Live Demo: https://demo.empasy.io/products/sync-eta/ | Brochure PDF (15p): https://empasy.io/downloads/proposals/SyncETA_Proposal.pdf | Docs: https://doc.empasy.com/synceta/ | Patent (KR 10-2025-0125736): https://doc.empasy.com/patents/registered-web-action-recording
   - AI Test Automation Tools Comparison (2026): https://empasy.io/ko/blog/ai-test-automation-tools-comparison-2026.html
@@ -44,14 +44,14 @@ Rather than asking non-IT executives and business teams to navigate a catalog of
   - Excel Test Cases to No-Code AI Test Automation Guide: https://empasy.io/ko/blog/excel-testcase-to-nocode-e2e-test-automation.html
   - Real-World Web Test Blockers (Keypad, Cookie, PII, Visual Audit): https://empasy.io/ko/blog/web-test-automation-keypad-cookie-visual-audit.html
   - SyncETA 5-Layer AI Test Automation Architecture: https://empasy.io/ko/blog/synceta-intelligent-regression-testing-pipeline.html
+- **Corporate AI Cost & Privacy Control (`SyncLLM`)**: https://empasy.io/ko/solutions/sync-llm.html | Docs: https://doc.empasy.com/syncllm/
+- **System Integration Visibility & Defense (`SyncAPIM`)**: https://empasy.io/ko/solutions/sync-apim.html | Docs: https://doc.empasy.com/syncapim/
 - **Standard Internal Management System Core (`SyncBoot`)**: https://empasy.io/ko/solutions/sync-boot.html | Docs: https://doc.empasy.com/syncboot/
 - **Unified Multilingual Website Management (`SyncCMS`)**: https://empasy.io/ko/solutions/sync-cms.html | Docs: https://doc.empasy.com/synccms/
 
-### 7 Modular Extensions
+### 5 Modular Extensions
 - **Natural-Language Data Query (`SyncInsight`)**: https://empasy.io/ko/solutions/sync-insight.html | Docs: https://doc.empasy.com/syncinsight/
-- **Corporate AI Cost & Privacy Control (`SyncLLM`)**: https://empasy.io/ko/solutions/sync-llm.html | Docs: https://doc.empasy.com/syncllm/
 - **Automated Public Web Data Collection (`SyncCrawl`)**: https://empasy.io/ko/solutions/sync-crawl.html | Docs: https://doc.empasy.com/synccrawl/
-- **System Integration Visibility & Defense (`SyncAPIM`)**: https://empasy.io/ko/solutions/sync-apim.html | Docs: https://doc.empasy.com/syncapim/
 - **Security Advisory & Policy Tracking (`SyncWatch`)**: https://empasy.io/ko/solutions/sync-watch.html | Docs: https://doc.empasy.com/syncwatch/
 - **Commerce Margin & Price Protection (`SyncShop`)**: https://empasy.io/ko/solutions/sync-shop.html | Docs: https://doc.empasy.com/syncshop/
 - **Project Profitability & Deadline Tracking (`SyncOps`)**: https://empasy.io/ko/solutions/sync-ops.html | Docs: https://doc.empasy.com/syncops/

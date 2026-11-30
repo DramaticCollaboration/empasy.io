@@ -141,7 +141,7 @@
   </ol>
 </nav>
 <p>In production AI systems, operational parameters change far more frequently than application code—LLM timeouts, default models, margin thresholds, integration endpoints, and agent system prompts. Keeping them hardcoded in Java constants or static YAML triggers unnecessary rebuilds and risks configuration drift across scaled-out nodes.</p>
-<p>Empasy solves this across every SyncSeries module through <code>sync-core</code>: <strong>database-backed runtime config (<code>sys_config</code>)</strong>, <strong>versioned AI prompts (<code>sys_prompt_template</code> &amp; <code>sys_prompt_history</code>)</strong>, and <strong><code>ClusterEventBroadcaster</code></strong>.</p>
+<p>Empasy solves this across every SyncVerse Suite module through <code>sync-core</code>: <strong>database-backed runtime config (<code>sys_config</code>)</strong>, <strong>versioned AI prompts (<code>sys_prompt_template</code> &amp; <code>sys_prompt_history</code>)</strong>, and <strong><code>ClusterEventBroadcaster</code></strong>.</p>
 
 <h2 id="sec-1">1. Zero-Restart Cluster Sync Pipeline</h2>
 
@@ -184,7 +184,7 @@
 </ul>
 
 <h2 id="sec-4">4. ClusterEventBroadcaster: Redis Pub/Sub With Shared-Memory Fallback</h2>
-<p><code>ClusterEventBroadcaster</code> propagates <code>CONFIG_REFRESH</code>, <code>PROMPT_REFRESH</code>, <code>POLICY_CACHE_SYNC</code>, and <code>WEBSOCKET_BROADCAST</code> events over channel <code>syncseries:cluster:events</code>:</p>
+<p><code>ClusterEventBroadcaster</code> propagates <code>CONFIG_REFRESH</code>, <code>PROMPT_REFRESH</code>, <code>POLICY_CACHE_SYNC</code>, and <code>WEBSOCKET_BROADCAST</code> events over channel <code>SyncVerse Suite:cluster:events</code>:</p>
 <ul>
   <li><strong>Self-Echo Suppression:</strong> Each <code>ClusterEventMessage</code> tags its <code>originInstanceId</code> so the publisher skips redundant self-processing.</li>
   <li><strong>Dual Backing Stores:</strong> Uses <code>RedisClusterStateBackingStore</code> in multi-node clusters and falls back cleanly to <code>SharedMemoryClusterStateBackingStore</code> on single-host setups, complemented by <code>DistributedLockExecutor</code> for concurrency safety.</li>
@@ -195,7 +195,7 @@
         <div class="ed-article-footer-cta">
             <div class="ed-article-footer-cta-copy">
                 <strong>Explore SyncBoot &amp; sync-core Runtime Operations</strong>
-                <span>See how dynamic config, prompt versioning, and cluster sync power every SyncSeries module.</span>
+                <span>See how dynamic config, prompt versioning, and cluster sync power every SyncVerse Suite module.</span>
             </div>
             <div class="ed-article-footer-cta-actions">
                 <a href="/en/solutions/sync-boot.html" class="btn btn-primary btn-sm">Visit SyncBoot &#8594;</a>

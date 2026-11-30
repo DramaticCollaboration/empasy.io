@@ -39,13 +39,13 @@
     <!-- End Google Tag Manager -->
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>ひとつの共通基盤で構成された SyncSeries 中核製品群の全体像 | Empasy</title>
-    <meta name="description" content="Java 25、Spring Boot 4.0、PostgreSQL 18.6(pgvector)、MCP共通基盤上に構築されたSyncSeries 4中核領域と7拡張モジュールの全体アーキテクチャ解説。">
-    <meta name="keywords" content="SyncSeries, SyncVerse, SyncETA, SyncBoot, SyncCMS, SyncInsight, SyncLLM, SyncCrawl, SyncShop, SyncOps, SyncAPIM, SyncWatch">
+    <title>ひとつの共通基盤で構成された SyncVerse 製品群の全体像 | Empasy</title>
+    <meta name="description" content="Java 25、Spring Boot 4.0、PostgreSQL 18.6(pgvector)、MCP共通基盤上に構築されたSyncVerse 製品群 中核6製品と拡張5モジュールの全体アーキテクチャ解説。">
+    <meta name="keywords" content="SyncVerse 製品群, SyncVerse, SyncETA, SyncLLM, SyncAPIM, SyncBoot, SyncCMS, SyncInsight, SyncCrawl, SyncWatch, SyncShop, SyncOps">
     <meta name="author" content="株式会社Empasy (Empasy Inc.)">
     <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
-    <meta property="og:title" content="ひとつの共通基盤で構成された SyncSeries 中核製品群の全体像 | Empasy">
-    <meta property="og:description" content="Java 25、Spring Boot 4.0、PostgreSQL 18.6(pgvector)、MCP共通基盤上に構築されたSyncSeries 4中核領域と7拡張モジュールの全体アーキテクチャ解説。">
+    <meta property="og:title" content="ひとつの共通基盤で構成された SyncVerse 製品群の全体像 | Empasy">
+    <meta property="og:description" content="Java 25、Spring Boot 4.0、PostgreSQL 18.6(pgvector)、MCP共通基盤上に構築されたSyncVerse 製品群 中核6製品と拡張5モジュールの全体アーキテクチャ解説。">
     <meta property="og:type" content="article">
     <meta property="og:locale" content="ja_JP">
     <meta property="og:url" content="https://empasy.io/ja/blog/empasy-core-solution-architecture-syncverse.html">
@@ -65,8 +65,8 @@
 {
   "@context": "https://schema.org",
   "@type": "Article",
-  "headline": "ひとつの共通基盤で構成された SyncSeries 中核製品群の全体像",
-  "description": "Java 25、Spring Boot 4.0、PostgreSQL 18.6(pgvector)、MCP共通基盤上に構築されたSyncSeries 4中核領域と7拡張モジュールの全体アーキテクチャ解説。",
+  "headline": "ひとつの共通基盤で構成された SyncVerse 製品群の全体像",
+  "description": "Java 25、Spring Boot 4.0、PostgreSQL 18.6(pgvector)、MCP共通基盤上に構築されたSyncVerse 製品群 中核6製品と拡張5モジュールの全体アーキテクチャ解説。",
   "datePublished": "2026-02-28",
   "dateModified": "2026-11-23",
   "inLanguage": "ja",
@@ -113,13 +113,13 @@
                 <span class="ed-blog-meta-cat">製品群まとめ・設計</span>
             </div>
 
-            <h1 class="ed-blog-title">ひとつの共通基盤で構成された SyncSeries 中核製品群の全体像</h1>
+            <h1 class="ed-blog-title">ひとつの共通基盤で構成された SyncVerse 製品群の全体像</h1>
 
             <div class="ed-exec-summary" aria-label="経営層・現場担当者のための3行要約">
                 <div class="ed-exec-summary-kicker">経営層・現場担当者のための3行要約</div>
                 <ul class="ed-exec-summary-list">
                     <li><span class="ed-exec-summary-tag">従来の課題</span><span>部門ごとに別々の製品を導入すると、アカウント・権限・監査ログが分断され、運用統合コストが膨らみます。</span></li>
-                    <li><span class="ed-exec-summary-tag">解決アプローチ</span><span>承認管制(SyncVerse)、画面自動点検(SyncETA)、社内基盤(SyncBoot)、多言語Web(SyncCMS)と7つの拡張モジュールを共通コア上に統合しました。</span></li>
+                    <li><span class="ed-exec-summary-tag">解決アプローチ</span><span>中核6製品（SyncVerse、SyncETA、SyncLLM、SyncAPIM、SyncBoot、SyncCMS）と5つの拡張モジュールを共通コア上に統合しました。</span></li>
                     <li><span class="ed-exec-summary-tag">導入効果</span><span>今すぐ必要な1領域から小さく導入し、将来他業務を連携する際も同一の権限・監査基盤でスムーズに拡張できます。</span></li>
                 </ul>
                 <div style="margin-top: 14px; padding-top: 12px; border-top: 1px solid #bae6fd; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px;">
@@ -134,47 +134,16 @@
 <nav class="ed-article-toc" aria-label="この記事の目次">
   <div class="ed-article-toc-title">この記事の目次</div>
   <ol>
-    <li><a href="#sec-1">1. SyncETA：クリック記録と自己修復による画面自動点検</a></li>
-    <li><a href="#sec-2">2. SyncCMS：特定製品に依存しない多言語Webサイト統合基盤</a></li>
-    <li><a href="#sec-3">3. SyncBoot：組織権限・電子決裁・動的設定を備えた社内業務基盤</a></li>
-    <li><a href="#sec-4">4. SyncVerse：要件整理から段階別承認までをつなぐ中央管制ハブ</a></li>
-    <li><a href="#sec-5">5. SyncInsight：社内閉域環境を守る経営データ照会</a></li>
-    <li><a href="#sec-6">6. 共通コア上に拡張できるその他の専門モジュール（SyncInsight除く6種）</a></li>
+    <li><a href="#sec-1">1. SyncVerse：要件整理から段階別承認までをつなぐ中央管制ハブ</a></li>
+    <li><a href="#sec-2">2. SyncETA：クリック記録と自己修復による画面自動点検</a></li>
+    <li><a href="#sec-3">3. SyncLLM・SyncAPIM：AI費用・個人情報ゲートウェイとAPIセキュリティ防御</a></li>
+    <li><a href="#sec-4">4. SyncBoot・SyncCMS：標準社内業務基盤と多言語Webサイト統合基盤</a></li>
+    <li><a href="#sec-5">5. 共通コア上に拡張できる目的別拡張モジュール 5製品（SyncInsight・SyncCrawl・SyncWatch・SyncShop・SyncOps）</a></li>
   </ol>
 </nav>
-<p>SyncSeriesは、Empasyの企業向けソフトウェア群を共通の技術基盤（<strong>Java 25、Spring Boot 4.0、PostgreSQL 18.6 <code>pgvector</code>、Vue 3 / Nuxt 3、Playwright、MCP/A2A</strong>）上に整理したモジュール型プラットフォームです。本記事では4つの中核業務領域と7つの拡張モジュールが解決する現場課題を全体構成から解説します。</p>
+<p>SyncVerse 製品群は、Empasyの企業向けソフトウェア群を共通の技術基盤（<strong>Java 25、Spring Boot 4.0、PostgreSQL 18.6 <code>pgvector</code>、Vue 3 / Nuxt 3、Playwright、MCP/A2A</strong>）上に整理したモジュール型プラットフォームです。本記事では中核ソリューション6製品と拡張モジュール5製品が解決する現場課題を全体構成から解説します。</p>
 
-<h2 id="sec-1">1. SyncETA：クリック記録と自己修復による画面自動点検</h2>
-<h3>現場のボトルネック</h3>
-<p>頻繁なUI改修によりボタンIDや配置が変わるたび、従来のE2Eテストスクリプトが破損し、リリース前の検証と修正に多大な工数がかかります。</p>
-<h3>設計アプローチ</h3>
-<ul>
-  <li><strong>クリック操作からのExcelシナリオ生成：</strong>操作イベントとDOMアクセシビリティツリーを取得し、非エンジニアでも編集できる標準Excel形式の点検手順へ変換します。</li>
-  <li><strong>Playwrightによる決定論的な高速並列実行：</strong>定常的な回帰テストでは外部LLMを呼び出さず再生エンジンで実行し、反復実行コストを抑えます。</li>
-  <li><strong>自己修復（Self-Healing）と品質ゲート：</strong>画面構造の変化で要素が見つからない場合のみ文脈解析で代替ロケータを補完し、負荷・カオス検証とあわせて品質ゲートを判定します。</li>
-</ul>
-
-<h2 id="sec-2">2. SyncCMS：特定製品に依存しない多言語Webサイト統合基盤</h2>
-<h3>現場のボトルネック</h3>
-<p>国別・ブランド別のWebサイトが分散していると、文言修正やキャンペーン公開のたびに開発部門のリリース待ちが発生します。</p>
-<h3>設計アプローチ</h3>
-<ul>
-  <li><strong>Spring Boot + Nuxt 3 SSR ハイブリッドヘッドレス：</strong>高いSEO性能とRESTful APIによる柔軟な外部連携を両立します。</li>
-  <li><strong>3-Agent コンテンツ検収フロー：</strong>執筆・SEO/アクセシビリティ/広告表記チェック・承認後公開を一貫管理し、本番反映は必ず担当者承認を経ます。</li>
-  <li><strong>単一管理画面でのマルチサイト統制：</strong>拠点ごとの権限分離、コンテンツモデル継承、版管理を1画面で行えます。</li>
-</ul>
-
-<h2 id="sec-3">3. SyncBoot：組織権限・電子決裁・動的設定を備えた社内業務基盤</h2>
-<h3>現場のボトルネック</h3>
-<p>社内システムを新設するたびに認証、組織権限、電子決裁、監査ログを一から作り直すと、納期遅延と保守の属人化を招きます。</p>
-<h3>設計アプローチ</h3>
-<ul>
-  <li><strong>業務共通機能の標準装備：</strong>組織・役職連動RBAC（メニュー・ボタン単位）、多段階電子決裁、データポータル、監査ログを標準提供します。</li>
-  <li><strong>DB駆動の動的設定・プロンプトハブ：</strong>運用設定（<code>sys_config</code>）やAIプロンプト（<code>sys_prompt_template</code>）を再起動なしで更新し、<code>ClusterEventBroadcaster</code>で全インスタンスへ即時同期します。</li>
-  <li><strong>分散信頼性と可観測性：</strong><code>SagaCoordinator</code>による補償処理、<code>Trace ID</code>追跡、Slow SQL検知を備えています。</li>
-</ul>
-
-<h2 id="sec-4">4. SyncVerse：要件整理から段階別承認までをつなぐ中央管制ハブ</h2>
+<h2 id="sec-1">1. SyncVerse：要件整理から段階別承認までをつなぐ中央管制ハブ</h2>
 <h3>現場のボトルネック</h3>
 <p>個別にAIツールを導入しても、依頼・コード差分・テスト結果・承認履歴が分散していると、変更統制と監査対応が困難になります。</p>
 <h3>設計アプローチ</h3>
@@ -184,33 +153,50 @@
   <li><strong>多段階承認（Multi-Party HITL）と3段階ハーネス：</strong>高リスク変更は開発・QA・セキュリティ担当者の承認を経て反映されます。</li>
 </ul>
 
-<h2 id="sec-5">5. SyncInsight：社内閉域環境を守る経営データ照会</h2>
+<h2 id="sec-2">2. SyncETA：クリック記録と自己修復による画面自動点検</h2>
 <h3>現場のボトルネック</h3>
-<p>部門ごとに分断されたERPデータや機密文書は、情報漏えい懸念から外部パブリックAIへ直接投入できません。</p>
+<p>頻繁なUI改修によりボタンIDや配置が変わるたび、従来のE2Eテストスクリプトが破損し、リリース前の検証と修正に多大な工数がかかります。</p>
 <h3>設計アプローチ</h3>
 <ul>
-  <li><strong>オンプレミス・閉域網対応：</strong>データ基盤とローカルLLMランタイム（vLLM、Ollama等）を社内サーバーや専用VPC内に配置できます。</li>
-  <li><strong>読み取り専用NL2SQLファイアウォール＆ハイブリッドRAG：</strong>Apache CalciteとJSqlParserでSELECT専用制御を徹底し、<code>pgvector</code> + BM25 + ナレッジグラフで根拠付き回答を生成します。</li>
-  <li><strong>分析から実行への安全な連携：</strong>表・グラフ・要因分析を提示し、承認された改善アクションをSyncVerseへ引き継ぎます。</li>
+  <li><strong>クリック操作からのExcelシナリオ生成：</strong>操作イベントとDOMアクセシビリティツリーを取得し、非エンジニアでも編集できる標準Excel形式の点検手順へ変換します。</li>
+  <li><strong>Playwrightによる決定論的な高速並列実行：</strong>定常的な回帰テストでは外部LLMを呼び出さず再生エンジンで実行し、反復実行コストを抑えます。</li>
+  <li><strong>自己修復（Self-Healing）と品質ゲート：</strong>画面構造の変化で要素が見つからない場合のみ文脈解析で代替ロケータを補完し、負荷・カオス検証とあわせて品質ゲートを判定します。</li>
 </ul>
 
-<h2 id="sec-6">6. 共通コア上に拡張できるその他の専門モジュール（SyncInsight除く6種）</h2>
-<p>上記で解説したSyncInsightに加え、同じ共通基盤モジュール上で必要に応じて次の6種の拡張モジュールを組み合わせられます。</p>
+<h2 id="sec-3">3. SyncLLM・SyncAPIM：AI費用・個人情報ゲートウェイとAPIセキュリティ防御</h2>
+<h3>現場のボトルネック</h3>
+<p>生成AIと外部API連携が広がるにつれ、部門ごとのトークン費用や機密情報送信の統制、未把握のシャドーAPIによるセキュリティ盲点が課題となります。</p>
+<h3>設計アプローチ</h3>
 <ul>
-  <li><strong>SyncLLM：</strong>意味キャッシュ、部門別予算上限、個人情報マスキング、マルチモデル自動迂回を備えたAIゲートウェイ。</li>
-  <li><strong>SyncCrawl：</strong><code>robots.txt</code>遵守、Playwrightロケータ自己修復、ノイズ除去で社内検索向け文書を整える収集基盤。</li>
-  <li><strong>SyncShop：</strong>9つの独立MSA構成で最低利益率保護とスナップショット即時復元を提供するEC運用基盤。</li>
-  <li><strong>SyncOps：</strong>単価別損益ピボット、保証証券期限、下請法支払期限（15日/60日）を自動監視する事業運営基盤。</li>
-  <li><strong>SyncAPIM：</strong>構文トークン解析、シャドーAPI検知、正常トラフィック検証済み仮想パッチとeBPF防御を行うAPIセキュリティ基盤。</li>
-  <li><strong>SyncWatch：</strong>国内外の脆弱性情報（NVD、CISA KEV、KISA等）を収集・検証し、SyncVerse監査パックとSyncAPIM防御パックを同時配信する脅威インテリジェンス基盤。</li>
+  <li><strong>SyncLLM（社内AIコスト・セキュリティゲートウェイ）：</strong><code>pgvector</code>意味キャッシュ、部門別予算上限、8種個人情報自動マスキング、クラウド・オンプレミス（vLLM/Ollama）のマルチモデル自動迂回を一元統制します。</li>
+  <li><strong>SyncAPIM（外部連携APIセキュリティ・eBPF防御）：</strong>構文トークン解析、シャドーAPI自動検知、正常トラフィック検証済み仮想パッチ、レスポンス機密情報マスキング、eBPFカーネル防御を提供します。</li>
+</ul>
+
+<h2 id="sec-4">4. SyncBoot・SyncCMS：標準社内業務基盤と多言語Webサイト統合基盤</h2>
+<h3>現場のボトルネック</h3>
+<p>社内システムを新設するたびに認証・権限・決裁を作り直す工数がかさみ、国別・ブランド別Webサイトでは文言修正のたびに開発リリース待ちが発生します。</p>
+<h3>設計アプローチ</h3>
+<ul>
+  <li><strong>SyncBoot（標準社内業務システム基盤）：</strong>組織・役職連動RBAC（メニュー・ボタン単位）、多段階電子決裁、DB駆動の動的設定（<code>sys_config</code>）・プロンプトハブ（<code>sys_prompt_template</code>）、<code>SagaCoordinator</code>補償処理と<code>Trace ID</code>追跡を標準搭載しています。</li>
+  <li><strong>SyncCMS（多言語Webサイト統合基盤）：</strong>Spring Boot + Nuxt 3 SSRハイブリッドヘッドレス構造に3-Agentコンテンツ検収フロー（執筆・SEO/アクセシビリティ点検・承認後公開）と単一管理画面マルチサイト統制を備えています。</li>
+</ul>
+
+<h2 id="sec-5">5. 共通コア上に拡張できる目的別拡張モジュール 5製品（SyncInsight・SyncCrawl・SyncWatch・SyncShop・SyncOps）</h2>
+<p>中核ソリューション6製品と同じ共通基盤モジュール上で、必要に応じて次の5種の目的別拡張モジュールを組み合わせられます。</p>
+<ul>
+  <li><strong>SyncInsight（データ・分析）：</strong>オンプレミス・閉域網優先設計のもと、読み取り専用NL2SQLファイアウォール（Apache Calcite・JSqlParser）とハイブリッドRAG（<code>pgvector</code> + BM25 + ナレッジグラフ）で安全な経営データ照会を実現します。</li>
+  <li><strong>SyncCrawl（データ・分析）：</strong><code>robots.txt</code>遵守、Playwrightロケータ自己修復、ノイズ除去で社内検索向け文書を整える収集基盤です。</li>
+  <li><strong>SyncWatch（セキュリティ）：</strong>国内外の脆弱性情報（NVD、CISA KEV、KISA等）を収集・検証し、SyncVerse監査パックとSyncAPIM防御パックを同時配信する脅威インテリジェンス基盤です。</li>
+  <li><strong>SyncShop（コマース・運営）：</strong>9つの独立MSA構成で最低利益率保護とスナップショット即時復元を提供するEC運用基盤です。</li>
+  <li><strong>SyncOps（コマース・運営）：</strong>単価別損益ピボット、保証証券期限、下請法支払期限（15日/60日）を自動監視する事業運営基盤です。</li>
 </ul>
                 </div>
             </details>
 
         <div class="ed-article-footer-cta">
             <div class="ed-article-footer-cta-copy">
-                <strong>SyncSeries 全体パンフレットと実画面デモをご覧ください</strong>
-                <span>11モジュールが共通ログイン・権限・監査基盤上でどのように連携するかを実画面で確認できます。</span>
+                <strong>SyncVerse 製品群 全体パンフレットとライブデモをご覧ください</strong>
+                <span>11モジュールが共通ログイン・権限・監査基盤上でどのように連携するかをライブ環境で体験できます。</span>
             </div>
             <div class="ed-article-footer-cta-actions">
                 <a href="https://demo.empasy.io/" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">デモポータルを開く &#8599;</a>
