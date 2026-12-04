@@ -59,24 +59,24 @@
     {
       "@context": "https://schema.org",
       "@type": "Organization",
+      "@id": "https://empasy.io/#organization",
       "name": "株式会社エムパシー (Empasy Inc.)",
       "url": "https://empasy.io/",
       "logo": "https://empasy.io/empasy-logo.png",
-      "description": "協業・承認管理(SyncVerse)、AIテスト自動化(SyncETA)、社内AI管理(SyncLLM)、APIセキュリティ(SyncAPIM)、社内管理基盤(SyncBoot)、多言語Web(SyncCMS)など11の業務モジュールを単一基盤でつなぐ SyncVerse 製品群を開発・提供しています。",
+      "description": "協業・承認管理(SyncVerse)、AIテスト自動化ソリューション(SyncETA)、社内AI管理(SyncLLM)、APIセキュリティ(SyncAPIM)、社内管理基盤(SyncBoot)、多言語Web(SyncCMS)など11の業務モジュールを単一基盤でつなぐ SyncVerse 製品群を開発・提供しています。",
       "founder": { "@type": "Person", "name": "オ・ビョンムン" },
       "taxID": "547-81-03408",
       "award": "革新成長型ベンチャー企業認証 (第20261111030084号)",
       "sameAs": [
-        "https://eta.empasy.io/ja/",
-        "https://doc.empasy.com/ja/",
-        "https://demo.empasy.io/ja/",
         "https://github.com/DramaticCollaboration/"
       ],
       "knowsAbout": [
+        "テスト自動化ソリューション",
         "AIテスト自動化",
         "ノーコードE2Eテスト",
-        "セレクター自己修復（Self-Healing）",
-        "視覚的回帰検証（Visual Regression）",
+        "Playwrightセレクター自己修復（Self-Healing）",
+        "Vision-LLM視覚的回帰検証（Visual Regression）",
+        "コーディングエージェントMCPブラウザQA",
         "エンタープライズAIオーケストレーション"
       ],
       "hasOfferCatalog": {
@@ -97,10 +97,13 @@
             "@type": "Offer",
             "itemOffered": {
               "@type": "SoftwareApplication",
+              "@id": "https://empasy.io/#synceta",
               "name": "SyncETA",
-              "applicationCategory": "DeveloperApplication, BusinessApplication",
+              "alternateName": ["SyncETA Desktop", "Empasy SyncETA"],
+              "applicationCategory": ["DeveloperApplication", "BusinessApplication"],
+              "applicationSubCategory": "Test Automation Software",
               "url": "https://empasy.io/ja/solutions/sync-eta.html",
-              "description": "AIテスト自動化・セレクター自己修復・ノーコードWeb E2E QAプラットフォーム"
+              "description": "AIテスト自動化ソリューション・Playwright再生・Vision-LLMセレクター自己修復（Self-Healing）・ノーコードE2E回帰テスト・MCPブラウザQAプラットフォーム"
             }
           },
           {
@@ -108,7 +111,7 @@
             "itemOffered": {
               "@type": "SoftwareApplication",
               "name": "SyncLLM",
-              "applicationCategory": "DeveloperApplication, BusinessApplication",
+              "applicationCategory": ["DeveloperApplication", "BusinessApplication"],
               "url": "https://empasy.io/ja/solutions/sync-llm.html",
               "description": "社内マルチAIモデル統合ゲートウェイ・部門別予算と個人情報マスキング統制"
             }
@@ -118,7 +121,7 @@
             "itemOffered": {
               "@type": "SoftwareApplication",
               "name": "SyncAPIM",
-              "applicationCategory": "DeveloperApplication, BusinessApplication",
+              "applicationCategory": ["DeveloperApplication", "BusinessApplication"],
               "url": "https://empasy.io/ja/solutions/sync-apim.html",
               "description": "未登録API検知・リアルタイム防御と機密情報マスキングを提供するAPIセキュリティ基盤"
             }

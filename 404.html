@@ -29,8 +29,16 @@
             if (path.indexOf('/docs/') === 0 || path === '/docs') {
                 var docSubPath = rawPath.replace(/^\/docs(\/ko)?/i, '') || '/';
                 window.location.replace('https://doc.empasy.com' + docSubPath);
-            } else if (path.includes('synceta')) {
+            } else if (path.includes('synceta') || path.includes('sync-eta')) {
                 window.location.replace('/ko/solutions/sync-eta.html');
+            } else if (path === '/ko' || path === '/ko/') {
+                window.location.replace('/');
+            } else if (path === '/ko/blog' || path === '/ko/blog/') {
+                window.location.replace('/ko/blog/blog.html');
+            } else if (path === '/en/blog' || path === '/en/blog/') {
+                window.location.replace('/en/blog/blog.html');
+            } else if (path === '/ja/blog' || path === '/ja/blog/') {
+                window.location.replace('/ja/blog/blog.html');
             } else if (path === '/en' || path === '/en/') {
                 window.location.replace('/en/pages/index.html');
             } else if (path === '/ja' || path === '/ja/') {

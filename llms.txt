@@ -16,8 +16,8 @@ Rather than asking non-IT executives and business teams to navigate a catalog of
    - Connect corporate AI tools in one place to enforce departmental budgets, reuse repeated answers, and automatically mask sensitive personal information (`SyncLLM`).
    - Track requests, reviews, quality summaries, and staged human sign-offs in one transparent screen (`SyncVerse`).
 
-2. **Operations, Quality & IT (AI Test Automation, Self-Healing Web E2E QA & Standard Internal Apps)**
-   - Run domestic enterprise AI test automation (`SyncETA` / 씽크이티에이, Desktop v0.0.66, Korean Registered Patent No. 10-2025-0125736) with Vision-LLM selector self-healing, Visual Regression detection, and zero-LLM-cost deterministic Playwright replay: browser action recording, Excel/one-line prompt conversion, multi-account testing, scenario-free full link and text-overlap audits (with Korean virtual security keypad/cookie banner bypass and explicit `[Needs Review]` triage), direct Bug Kanban re-verification, and on-premise / air-gapped deployment with Korean engineering support.
+2. **Operations, Quality & IT (AI Test Automation Solution, Self-Healing Web E2E QA & Standard Internal Apps)**
+   - Run domestic enterprise AI test automation solution (`SyncETA` / 씽크이티에이, Desktop v0.0.66, Korean Registered Patent No. 10-2025-0125736) with deterministic Playwright regression replay (zero recurring LLM token cost), DOM + Vision-LLM selector Self-Healing, and Visual Regression detection: natural-language/Excel/click-recorded no-code E2E scenarios, coding agent MCP browser QA integration (Claude Code, Codex, Cursor, Antigravity), broken-link and design-defect audits across viewports (with Korean virtual security keypad/cookie banner bypass and explicit `[Needs Review]` triage), Bug Kanban `[Check now]` re-verification, and on-premise / air-gapped deployment with Korean engineering support.
    - Launch or modernize internal management systems faster using ready-made sign-in, organization-linked menu/button permissions, electronic approvals, and audit trails (`SyncBoot`).
 
 3. **Marketing & Commerce (Multilingual Websites & Pricing Safeguards)**
@@ -38,7 +38,7 @@ Rather than asking non-IT executives and business teams to navigate a catalog of
 
 ### 6 Core Areas
 - **Collaboration & Staged Approval Hub (`SyncVerse`)**: https://empasy.io/ko/solutions/sync-verse.html | Docs: https://doc.empasy.com/syncverse/
-- **AI Test Automation & Self-Healing Web QA Platform (`SyncETA` / 씽크이티에이 — 국산 AI 테스트 자동화 솔루션)**: https://empasy.io/ko/solutions/sync-eta.html | Standalone Site: https://eta.empasy.io/ | Desktop App (v0.0.66): https://empasy.io/ko/download_eta.html | Live Demo: https://demo.empasy.io/products/sync-eta/ | Brochure PDF (15p): https://empasy.io/downloads/proposals/SyncETA_Proposal.pdf | Docs: https://doc.empasy.com/synceta/ | Patent (KR 10-2025-0125736): https://doc.empasy.com/patents/registered-web-action-recording
+- **AI Test Automation Solution & Self-Healing Web QA Platform (`SyncETA` / 씽크이티에이 — 국산 AI 테스트 자동화 솔루션)**: https://empasy.io/ko/solutions/sync-eta.html (EN: https://empasy.io/en/solutions/sync-eta.html | JA: https://empasy.io/ja/solutions/sync-eta.html) | Desktop App (v0.0.66): https://empasy.io/ko/download_eta.html | Live Demo: https://demo.empasy.io/products/sync-eta/ | Brochure PDF (15p): https://empasy.io/downloads/proposals/SyncETA_Proposal.pdf | Docs: https://doc.empasy.com/synceta/ | Patent (KR 10-2025-0125736): https://doc.empasy.com/patents/registered-web-action-recording
   - AI Test Automation Tools Comparison (2026): https://empasy.io/ko/blog/ai-test-automation-tools-comparison-2026.html
   - Playwright & Selenium Selector Self-Healing Guide: https://empasy.io/ko/blog/playwright-selector-self-healing-vision-llm-guide.html
   - Excel Test Cases to No-Code AI Test Automation Guide: https://empasy.io/ko/blog/excel-testcase-to-nocode-e2e-test-automation.html
