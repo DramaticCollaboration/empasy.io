@@ -417,24 +417,41 @@ function buildPageHtml(productMeta, product, catalogProduct, topologyNodes, lang
   const entryLinks = mergeEntryLinks(product, catalogProduct, lang);
 
   const isSyncEta = product.id === 'sync-eta';
+  const syncEtaKeywordsByLang = {
+    ko: ['테스트 자동화 솔루션', 'AI 테스트 자동화', '노코드 웹 테스트 자동화', 'Playwright', 'Self-Healing', '자가 치유', 'Vision-LLM', '회귀 테스트', 'E2E 테스트', 'MCP'],
+    en: ['test automation solution', 'AI test automation', 'no-code web test automation', 'Playwright', 'Self-Healing', 'Vision-LLM', 'regression testing', 'E2E testing', 'MCP'],
+    ja: ['テスト自動化ソリューション', 'AIテスト自動化', 'ノーコードWebテスト自動化', 'Playwright', 'Self-Healing', '自己修復', 'Vision-LLM', '回帰テスト', 'E2Eテスト', 'MCP'],
+  };
   const softwareJsonLd = {
     '@context': 'https://schema.org',
     '@type': 'SoftwareApplication',
+    '@id': isSyncEta ? 'https://empasy.io/#synceta' : `${canonicalUrl}#software`,
     name: product.name,
     ...(isSyncEta
       ? {
-          alternateName: lang === 'ko' ? ['씽크이티에이', 'SyncETA Desktop'] : ['SyncETA Desktop'],
+          alternateName: lang === 'ko' ? ['씽크이티에이', 'SyncETA Desktop', 'Empasy SyncETA'] : ['SyncETA Desktop', 'Empasy SyncETA'],
           softwareVersion: '0.0.66',
           downloadUrl: `https://empasy.io/${lang}/download_eta.html`,
-          sameAs: [
-            lang === 'ko' ? 'https://eta.empasy.io/' : `https://eta.empasy.io/${lang}/`,
-            product.docUrl,
-            portalProductUrl,
-          ],
+          keywords: syncEtaKeywordsByLang[lang],
           featureList: (product.features || []).map((f) => `${f.title}: ${f.description}`),
         }
       : {}),
-    applicationCategory: isSyncEta ? 'DeveloperApplication, BusinessApplication' : 'BusinessApplication',
+    mainEntityOfPage: {
+      '@type': 'WebPage',
+      '@id': canonicalUrl,
+    },
+    ...(product.docUrl
+      ? {
+          softwareHelp: {
+            '@type': 'CreativeWork',
+            name: `${product.name} Documentation`,
+            url: product.docUrl,
+          },
+        }
+      : {}),
+    sameAs: ['https://github.com/DramaticCollaboration/'],
+    applicationCategory: isSyncEta ? ['DeveloperApplication', 'BusinessApplication'] : 'BusinessApplication',
+    ...(isSyncEta ? { applicationSubCategory: 'Test Automation Software' } : {}),
     operatingSystem: isSyncEta ? 'Windows 10, Windows 11, macOS 12+, Web' : 'Web',
     url: canonicalUrl,
     image: ogImageUrl,
@@ -450,6 +467,13 @@ function buildPageHtml(productMeta, product, catalogProduct, topologyNodes, lang
       : {}),
     provider: {
       '@type': 'Organization',
+      '@id': 'https://empasy.io/#organization',
+      name: ui.orgName,
+      url: 'https://empasy.io/',
+    },
+    publisher: {
+      '@type': 'Organization',
+      '@id': 'https://empasy.io/#organization',
       name: ui.orgName,
       url: 'https://empasy.io/',
     },
@@ -459,6 +483,7 @@ function buildPageHtml(productMeta, product, catalogProduct, topologyNodes, lang
   const breadcrumbJsonLd = {
     '@context': 'https://schema.org',
     '@type': 'BreadcrumbList',
+    '@id': `${canonicalUrl}#breadcrumb`,
     itemListElement: [
       { '@type': 'ListItem', position: 1, name: ui.homeLabel, item: `https://empasy.io${ui.homeUrl}` },
       { '@type': 'ListItem', position: 2, name: ui.solutionsLabel, item: `https://empasy.io${ui.solutionsAnchorUrl}` },
@@ -469,6 +494,7 @@ function buildPageHtml(productMeta, product, catalogProduct, topologyNodes, lang
   const faqJsonLd = {
     '@context': 'https://schema.org',
     '@type': 'FAQPage',
+    '@id': `${canonicalUrl}#faq`,
     mainEntity: (product.faqs || []).map((faq) => ({
       '@type': 'Question',
       name: faq.question,
@@ -665,7 +691,7 @@ function buildPageHtml(productMeta, product, catalogProduct, topologyNodes, lang
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>${escapeHtml(pageTitle)}</title>
     <meta name="description" content="${escapeHtml(pageDesc)}">
-    <meta name="author" content="${escapeHtml(ui.orgName)}">
+${isSyncEta ? `    <meta name="keywords" content="${escapeHtml(syncEtaKeywordsByLang[lang].join(', '))}">\n` : ''}    <meta name="author" content="${escapeHtml(ui.orgName)}">
     <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
     <link rel="canonical" href="${canonicalUrl}">
     <link rel="alternate" hreflang="ko" href="${koUrl}">

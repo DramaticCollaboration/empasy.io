@@ -3,8 +3,9 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>SyncETA — AI Test Automation · No-Code E2E Web QA &amp; Defect Tracking Platform | Empasy</title>
-    <meta name="description" content="SyncETA is an AI test automation platform that builds E2E scenarios from a one-line prompt, a test case document, or recorded clicks, and handles broken link and design defect checks through Bug Kanban [Check now] re-verification without code. Coding agents such as Claude Code and Codex can also hand browser QA to SyncETA on your PC over MCP.">
+    <title>SyncETA — AI Test Automation Solution · No-Code E2E Web QA &amp; Self-Healing Platform | Empasy</title>
+    <meta name="description" content="SyncETA is an AI test automation solution that builds no-code E2E regression test scenarios from a one-line prompt, Excel test case documents, or recorded clicks, with deterministic Playwright replay, Vision-LLM self-healing, broken link and design defect inspection, Bug Kanban [Check now] re-verification, and coding agent MCP integration.">
+    <meta name="keywords" content="test automation solution, AI test automation, no-code web test automation, E2E testing, regression testing, self-healing, Playwright, Vision-LLM, MCP, coding agent QA, Bug Kanban, SyncETA, Empasy">
     <meta name="author" content="Empasy Inc.">
     <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
     <link rel="canonical" href="https://empasy.io/en/solutions/sync-eta.html">
@@ -15,13 +16,13 @@
     <meta property="og:type" content="website">
     <meta property="og:site_name" content="Empasy">
     <meta property="og:locale" content="en_US">
-    <meta property="og:title" content="SyncETA — AI Test Automation · No-Code E2E Web QA &amp; Defect Tracking Platform | Empasy">
-    <meta property="og:description" content="SyncETA is an AI test automation platform that builds E2E scenarios from a one-line prompt, a test case document, or recorded clicks, and handles broken link and design defect checks through Bug Kanban [Check now] re-verification without code. Coding agents such as Claude Code and Codex can also hand browser QA to SyncETA on your PC over MCP.">
+    <meta property="og:title" content="SyncETA — AI Test Automation Solution · No-Code E2E Web QA &amp; Self-Healing Platform | Empasy">
+    <meta property="og:description" content="SyncETA is an AI test automation solution that builds no-code E2E regression test scenarios from a one-line prompt, Excel test case documents, or recorded clicks, with deterministic Playwright replay, Vision-LLM self-healing, broken link and design defect inspection, Bug Kanban [Check now] re-verification, and coding agent MCP integration.">
     <meta property="og:url" content="https://empasy.io/en/solutions/sync-eta.html">
     <meta property="og:image" content="https://empasy.io/images/screenshots/sync-eta/screen_01.png">
     <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="SyncETA — AI Test Automation · No-Code E2E Web QA &amp; Defect Tracking Platform | Empasy">
-    <meta name="twitter:description" content="SyncETA is an AI test automation platform that builds E2E scenarios from a one-line prompt, a test case document, or recorded clicks, and handles broken link and design defect checks through Bug Kanban [Check now] re-verification without code. Coding agents such as Claude Code and Codex can also hand browser QA to SyncETA on your PC over MCP.">
+    <meta name="twitter:title" content="SyncETA — AI Test Automation Solution · No-Code E2E Web QA &amp; Self-Healing Platform | Empasy">
+    <meta name="twitter:description" content="SyncETA is an AI test automation solution that builds no-code E2E regression test scenarios from a one-line prompt, Excel test case documents, or recorded clicks, with deterministic Playwright replay, Vision-LLM self-healing, broken link and design defect inspection, Bug Kanban [Check now] re-verification, and coding agent MCP integration.">
     <meta name="twitter:image" content="https://empasy.io/images/screenshots/sync-eta/screen_01.png">
     <link rel="icon" href="/favicon.ico" type="image/x-icon">
     <link rel="stylesheet" as="style" crossorigin href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable.min.css">
@@ -30,16 +31,36 @@
 {
   "@context": "https://schema.org",
   "@type": "SoftwareApplication",
+  "@id": "https://empasy.io/#synceta",
   "name": "SyncETA",
   "alternateName": [
-    "SyncETA Desktop"
+    "SyncETA Desktop",
+    "Empasy SyncETA"
   ],
   "softwareVersion": "0.0.66",
   "downloadUrl": "https://empasy.io/en/download_eta.html",
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://empasy.io/en/solutions/sync-eta.html"
+  },
+  "softwareHelp": {
+    "@type": "CreativeWork",
+    "name": "SyncETA Official Technical Documentation",
+    "url": "https://doc.empasy.com/en/synceta/"
+  },
   "sameAs": [
-    "https://eta.empasy.io/en/",
-    "https://doc.empasy.com/en/synceta/",
-    "https://demo.empasy.io/en/products/sync-eta/"
+    "https://github.com/DramaticCollaboration/"
+  ],
+  "keywords": [
+    "test automation solution",
+    "AI test automation",
+    "no-code web test automation",
+    "Playwright",
+    "Self-Healing",
+    "Vision-LLM",
+    "regression testing",
+    "E2E testing",
+    "MCP"
   ],
   "featureList": [
     "AI Scenarios from Words, Documents, or Clicks: Describe the test you want in a sentence and AI performs it in a real browser and turns it into a scenario. Convert Excel or QA test case documents, record clicks yourself (including a right-click assertion menu and file upload capture), or get test recommendations from just a URL, all from one screen, and pre-run comparison samples to confirm the scenario fits other pages built on the same template. Generate several scenarios side by side, and pick up a stopped generation with [Continue].",
@@ -47,16 +68,20 @@
     "Bug Kanban & [Check now] Re-verification: Defects become tickets with a ticket number, assignee, priority (P0–P4), and due date, managed across Backlog → Still present → Resolved → Closed. Re-verify with a single [Check now], items marked [Not a bug] are never filed again, and the board exports to Excel with screenshots.",
     "Coding Agent QA over MCP: After implementing a feature, coding agents such as Claude Code, Codex, Cursor, and Antigravity request a test from SyncETA on your PC over MCP. SyncETA builds and re-runs the scenario in a real browser, returns per-case verdicts, failure details, and screenshots, and keeps the result in a folder as a regression asset.",
     "Honest Verdicts, Fewer False Positives: Only what was clearly confirmed is recorded as passed, and ambiguous results are separated as [Needs review]. Criteria that were not requested are never filed as confirmed bugs, design defects are confirmed by a majority vote across several AI judgments, and intended behavior can be registered as an exclusion so the same ticket is not filed again.",
-    "Stable Replay, Scheduling & Version History: Saved scenarios replay as-is in a real browser. When a changed screen hides an element, SyncETA scores candidates and repairs the step only when several signals agree. Scheduled runs with Slack and email alerts, scenario version history, completion image comparison, and failure diagnosis by the project chatbot are included.",
+    "Deterministic Playwright Replay, Self-Healing & Scheduling: Saved regression test scenarios replay deterministically in a Playwright-based real browser. When a UI change hides an element, SyncETA scores candidates with DOM context and Vision-LLM and performs self-healing only when several signals agree. Scheduled runs with Slack and email alerts, scenario version history, completion image comparison, and failure diagnosis by the project chatbot are included.",
     "Data-Driven, Batched & Chained Runs: Run the same scenario repeatedly with multiple values from a dataset, and register login accounts in Site Auth Management so sign-in is handled automatically during generation and runs. Group scenarios into collections to run them serially or in parallel, and chain them into flows on the story canvas.",
     "AI Test Reviews, Failure Guidance & Reports: After each run, AI writes a test review summarizing what was checked and what failed, and failed or partial runs show the cause and one next action. Period reports download as PDF, and during generation the live preview shows AI operating the browser in real time.",
     "Team Collaboration, AI Models & Operations: Invite members by email, enforce role permissions on the server as well, and mention teammates in ticket comments. Choose the AI model for each project, such as Claude on Amazon Bedrock or an on-premises model, track token usage and estimated cost, and get alerted when spending reaches the amount you set. The app UI is available in Korean, English, Japanese, and Chinese, and new versions update right inside the app."
   ],
-  "applicationCategory": "DeveloperApplication, BusinessApplication",
+  "applicationCategory": [
+    "DeveloperApplication",
+    "BusinessApplication"
+  ],
+  "applicationSubCategory": "Test Automation Software",
   "operatingSystem": "Windows 10, Windows 11, macOS 12+, Web",
   "url": "https://empasy.io/en/solutions/sync-eta.html",
   "image": "https://empasy.io/images/screenshots/sync-eta/screen_01.png",
-  "description": "SyncETA is an AI test automation platform that builds E2E scenarios from a one-line prompt, a test case document, or recorded clicks, and handles broken link and design defect checks through Bug Kanban [Check now] re-verification without code. Coding agents such as Claude Code and Codex can also hand browser QA to SyncETA on your PC over MCP.",
+  "description": "SyncETA is an AI test automation solution that builds no-code E2E regression test scenarios from a one-line prompt, Excel test case documents, or recorded clicks, with deterministic Playwright replay, Vision-LLM self-healing, broken link and design defect inspection, Bug Kanban [Check now] re-verification, and coding agent MCP integration.",
   "offers": {
     "@type": "Offer",
     "price": "0",
@@ -64,6 +89,13 @@
   },
   "provider": {
     "@type": "Organization",
+    "@id": "https://empasy.io/#organization",
+    "name": "Empasy Inc.",
+    "url": "https://empasy.io/"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "@id": "https://empasy.io/#organization",
     "name": "Empasy Inc.",
     "url": "https://empasy.io/"
   },
@@ -74,6 +106,7 @@
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
+  "@id": "https://empasy.io/en/solutions/sync-eta.html#breadcrumb",
   "itemListElement": [
     {
       "@type": "ListItem",
@@ -100,13 +133,14 @@
 {
   "@context": "https://schema.org",
   "@type": "FAQPage",
+  "@id": "https://empasy.io/en/solutions/sync-eta.html#faq",
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "How is SyncETA different from script-based test frameworks or AI coding tools?",
+      "name": "How is SyncETA different from script-based test automation tools like Selenium or Playwright, or AI coding tools?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Script-based automation frameworks require developers to write code and fix selectors by hand after every UI change, and AI coding tools write code quickly but still leave real-browser verification to someone else. With SyncETA, planners and QA staff build E2E scenarios from sentences, documents, or clicks without code, and saved scenarios replay deterministically in a real browser. When a changed screen hides an element, candidates are scored and a step is repaired only when several signals agree, and coding agents can hand browser verification to SyncETA over MCP."
+        "text": "Script-based test automation frameworks such as Selenium and Playwright require developers to write code and fix selectors by hand after every UI change, and AI coding tools write code quickly but still leave real-browser verification to someone else. With SyncETA, a no-code AI test automation solution, planners and QA staff build E2E regression test scenarios from sentences, documents, or clicks without code, and saved scenarios replay deterministically in a Playwright-based real browser. When a changed screen hides an element, candidates are scored using DOM context and Vision-LLM for evidence-based self-healing only when several signals agree, and coding agents can hand browser verification to SyncETA over MCP."
       }
     },
     {
@@ -176,9 +210,9 @@
                 </nav>
 
                 <div class="sol-hero-copy">
-                    <p class="sol-eyebrow">SyncVerse Suite Core · AI Test Automation &amp; No-Code Web E2E QA</p>
-                    <h1 class="sol-title">AI Test Automation · No-Code E2E Web QA &amp; Defect Tracking Platform</h1>
-                    <p class="sol-subtitle">SyncETA is an AI test automation platform that builds E2E scenarios from a one-line prompt, a test case document, or recorded clicks, and handles broken link and design defect checks through Bug Kanban [Check now] re-verification without code. Coding agents such as Claude Code and Codex can also hand browser QA to SyncETA on your PC over MCP.</p>
+                    <p class="sol-eyebrow">SyncVerse Suite Core · AI Test Automation Solution &amp; No-Code Web E2E QA</p>
+                    <h1 class="sol-title">AI Test Automation Solution · No-Code E2E Web QA &amp; Self-Healing Platform</h1>
+                    <p class="sol-subtitle">SyncETA is an AI test automation solution that builds no-code E2E regression test scenarios from a one-line prompt, Excel test case documents, or recorded clicks, with deterministic Playwright replay, Vision-LLM self-healing, broken link and design defect inspection, and Bug Kanban [Check now] re-verification without code. Coding agents such as Claude Code and Codex can also hand browser QA to SyncETA on your PC over MCP.</p>
 
                     <div class="sol-actions">
                         <a href="/en/download_eta.html" class="btn btn-primary">Download SyncETA</a>
@@ -450,8 +484,8 @@
                     </article>
                     <article class="sol-feature-card">
                         <span class="sol-feature-no">06</span>
-                        <h3>Stable Replay, Scheduling &amp; Version History</h3>
-                        <p>Saved scenarios replay as-is in a real browser. When a changed screen hides an element, SyncETA scores candidates and repairs the step only when several signals agree. Scheduled runs with Slack and email alerts, scenario version history, completion image comparison, and failure diagnosis by the project chatbot are included.</p>
+                        <h3>Deterministic Playwright Replay, Self-Healing &amp; Scheduling</h3>
+                        <p>Saved regression test scenarios replay deterministically in a Playwright-based real browser. When a UI change hides an element, SyncETA scores candidates with DOM context and Vision-LLM and performs self-healing only when several signals agree. Scheduled runs with Slack and email alerts, scenario version history, completion image comparison, and failure diagnosis by the project chatbot are included.</p>
                     </article>
                     <article class="sol-feature-card">
                         <span class="sol-feature-no">07</span>
@@ -687,8 +721,8 @@
                     <div class="sol-faq-list">
                     <div class="faq-item">
                         <details open>
-                            <summary>How is SyncETA different from script-based test frameworks or AI coding tools?</summary>
-                            <div class="faq-answer">Script-based automation frameworks require developers to write code and fix selectors by hand after every UI change, and AI coding tools write code quickly but still leave real-browser verification to someone else. With SyncETA, planners and QA staff build E2E scenarios from sentences, documents, or clicks without code, and saved scenarios replay deterministically in a real browser. When a changed screen hides an element, candidates are scored and a step is repaired only when several signals agree, and coding agents can hand browser verification to SyncETA over MCP.</div>
+                            <summary>How is SyncETA different from script-based test automation tools like Selenium or Playwright, or AI coding tools?</summary>
+                            <div class="faq-answer">Script-based test automation frameworks such as Selenium and Playwright require developers to write code and fix selectors by hand after every UI change, and AI coding tools write code quickly but still leave real-browser verification to someone else. With SyncETA, a no-code AI test automation solution, planners and QA staff build E2E regression test scenarios from sentences, documents, or clicks without code, and saved scenarios replay deterministically in a Playwright-based real browser. When a changed screen hides an element, candidates are scored using DOM context and Vision-LLM for evidence-based self-healing only when several signals agree, and coding agents can hand browser verification to SyncETA over MCP.</div>
                         </details>
                     </div>
                     <div class="faq-item">

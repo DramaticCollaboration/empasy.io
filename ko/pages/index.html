@@ -61,24 +61,24 @@
     {
       "@context": "https://schema.org",
       "@type": "Organization",
+      "@id": "https://empasy.io/#organization",
       "name": "주식회사 엠파시 (Empasy)",
       "url": "https://empasy.io/",
       "logo": "https://empasy.io/empasy-logo.png",
-      "description": "협업·승인(SyncVerse), AI 테스트 자동화(SyncETA), AI 비용·보안(SyncLLM), API 보안 관제(SyncAPIM), 사내 관리 기반(SyncBoot), 다국어 웹(SyncCMS) 등 11개 기업 업무 모듈을 하나의 기반으로 연결하는 SyncVerse 제품군을 개발하는 기업 소프트웨어 전문 기업입니다.",
+      "description": "협업·승인(SyncVerse), AI 테스트 자동화 솔루션(SyncETA), AI 비용·보안(SyncLLM), API 보안 관제(SyncAPIM), 사내 관리 기반(SyncBoot), 다국어 웹(SyncCMS) 등 11개 기업 업무 모듈을 하나의 기반으로 연결하는 SyncVerse 제품군을 개발하는 기업 소프트웨어 전문 기업입니다.",
       "founder": { "@type": "Person", "name": "오병문" },
       "taxID": "547-81-03408",
       "award": "혁신성장유형 벤처기업 확인 (제 20261111030084 호)",
       "sameAs": [
-        "https://eta.empasy.io/",
-        "https://doc.empasy.com/",
-        "https://demo.empasy.io/",
         "https://github.com/DramaticCollaboration/"
       ],
       "knowsAbout": [
+        "테스트 자동화 솔루션",
         "AI 테스트 자동화",
         "노코드 웹 E2E 테스트 자동화",
-        "셀렉터 자가 치유(Self-Healing)",
-        "시각적 회귀 검증(Visual Regression)",
+        "Playwright 셀렉터 자가 치유(Self-Healing)",
+        "Vision-LLM 시각적 회귀 검증(Visual Regression)",
+        "코딩 에이전트 MCP 브라우저 QA",
         "엔터프라이즈 AI 오케스트레이션",
         "사내 폐쇄망 AI 소프트웨어"
       ],
@@ -100,11 +100,13 @@
             "@type": "Offer",
             "itemOffered": {
               "@type": "SoftwareApplication",
+              "@id": "https://empasy.io/#synceta",
               "name": "SyncETA",
-              "alternateName": "씽크이티에이",
-              "applicationCategory": "DeveloperApplication, BusinessApplication",
+              "alternateName": ["씽크이티에이", "SyncETA Desktop"],
+              "applicationCategory": ["DeveloperApplication", "BusinessApplication"],
+              "applicationSubCategory": "Test Automation Software",
               "url": "https://empasy.io/ko/solutions/sync-eta.html",
-              "description": "국산 AI 테스트 자동화 · 셀렉터 자가 치유(Self-Healing) · 노코드 E2E 웹 화면 점검 및 결함 관리 플랫폼"
+              "description": "국산 AI 테스트 자동화 솔루션 · Playwright 재생 · Vision-LLM 셀렉터 자가 치유(Self-Healing) · 노코드 E2E 회귀 테스트 및 코딩 에이전트 MCP QA 플랫폼"
             }
           },
           {
@@ -112,7 +114,7 @@
             "itemOffered": {
               "@type": "SoftwareApplication",
               "name": "SyncLLM",
-              "applicationCategory": "DeveloperApplication, BusinessApplication",
+              "applicationCategory": ["DeveloperApplication", "BusinessApplication"],
               "url": "https://empasy.io/ko/solutions/sync-llm.html",
               "description": "사내 멀티 AI 모델 통합 게이트웨이 · 부서별 예산 및 개인정보 마스킹 통제 플랫폼"
             }
@@ -122,7 +124,7 @@
             "itemOffered": {
               "@type": "SoftwareApplication",
               "name": "SyncAPIM",
-              "applicationCategory": "DeveloperApplication, BusinessApplication",
+              "applicationCategory": ["DeveloperApplication", "BusinessApplication"],
               "url": "https://empasy.io/ko/solutions/sync-apim.html",
               "description": "미등록 API 탐지 · 실시간 공격 차단 및 민감정보 마스킹 API 보안 관제 플랫폼"
             }
