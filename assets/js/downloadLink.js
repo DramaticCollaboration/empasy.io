@@ -1,9 +1,9 @@
 const downloadLink = {
-  "version": "0.0.85",
+  "version": "0.0.86",
   "releaseNote": "",
   "files": {
-    "winX64": "https://synceta-release.s3.ap-northeast-2.amazonaws.com/releases/eta/0.0.85/win/x64/SyncETA%20Setup%200.0.85.exe",
-    "winArm64": "https://synceta-release.s3.ap-northeast-2.amazonaws.com/releases/eta/0.0.85/win/x64/SyncETA%20Setup%200.0.85.exe",
+    "winX64": "https://synceta-release.s3.ap-northeast-2.amazonaws.com/releases/eta/0.0.86/win/x64/SyncETA%20Setup%200.0.86.exe",
+    "winArm64": "https://synceta-release.s3.ap-northeast-2.amazonaws.com/releases/eta/0.0.86/win/x64/SyncETA%20Setup%200.0.86.exe",
     "macIntel": "",
     "macSilicon": ""
   }
