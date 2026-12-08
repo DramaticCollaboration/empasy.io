@@ -50,7 +50,8 @@
     "url": "https://doc.empasy.com/synceta/"
   },
   "sameAs": [
-    "https://github.com/DramaticCollaboration/"
+    "https://github.com/DramaticCollaboration/",
+    "https://www.youtube.com/@empasy"
   ],
   "keywords": [
     "테스트 자동화 솔루션",
@@ -691,6 +692,50 @@
                             <p>결함 티켓의 담당자·우선순위를 정하고 [지금 확인] 버튼 하나로 해당 결함만 다시 확인하는 흐름을 체험해 보세요.</p>
                         </div>
                     </div>
+                </div>
+                <div style="margin-top: 28px; padding-top: 24px; border-top: 1px solid #e2e8f0;">
+                    <div style="display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px; margin-bottom: 14px;">
+                        <h3 class="sol-panel-title" style="margin: 0;">3. 공식 라이브 시연 영상 (YouTube)</h3>
+                        <a href="https://www.youtube.com/playlist?list=PLf4KkvgeQVsw" target="_blank" rel="noopener noreferrer" style="font-size: 13.5px; font-weight: 700; color: #0e7490; text-decoration: none;">SyncETA 전체 재생목록 (6편) &#8599;</a>
+                    </div>
+                    <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 18px;">
+                        <div style="background: #ffffff; border: 1px solid #e2e8f0; border-radius: 12px; overflow: hidden;">
+                            <button type="button" class="eta-yt-facade" data-yt-id="hO6iKXdfZQ4" aria-label="SyncETA v2.3 공식 2분 소개 재생" style="position: relative; width: 100%; aspect-ratio: 16 / 9; border: 0; padding: 0; background: #040b0d; cursor: pointer; display: block; overflow: hidden;">
+                                <img src="https://i.ytimg.com/vi/hO6iKXdfZQ4/hqdefault.jpg" alt="SyncETA 공식 소개 영상" loading="lazy" style="width: 100%; height: 100%; object-fit: cover; display: block;">
+                                <span aria-hidden="true" style="position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%); width: 52px; height: 38px; border-radius: 9px; background: rgba(15,23,42,0.88); border: 1.5px solid #34d399; color: #34d399; font-size: 17px; display: inline-flex; align-items: center; justify-content: center;">&#9654;</span>
+                            </button>
+                            <div style="padding: 12px 14px;">
+                                <strong style="display: block; font-size: 14.5px; color: #0f172a; margin-bottom: 4px;">코드 없이 한글 한 줄로 웹·앱 QA 자동화 끝! (2분 공식 소개)</strong>
+                                <a href="https://youtu.be/hO6iKXdfZQ4" target="_blank" rel="noopener noreferrer" style="font-size: 13px; color: #0e7490;">YouTube에서 보기 &#8599;</a>
+                            </div>
+                        </div>
+                        <div style="background: #ffffff; border: 1px solid #e2e8f0; border-radius: 12px; overflow: hidden;">
+                            <button type="button" class="eta-yt-facade" data-yt-id="OUdAWIhN960" aria-label="Android 실기기 금융 앱 100% 통과 라이브 시연 재생" style="position: relative; width: 100%; aspect-ratio: 16 / 9; border: 0; padding: 0; background: #040b0d; cursor: pointer; display: block; overflow: hidden;">
+                                <img src="https://i.ytimg.com/vi/OUdAWIhN960/hqdefault.jpg" alt="Android 실기기 금융 앱 AI 자동 테스트 시연" loading="lazy" style="width: 100%; height: 100%; object-fit: cover; display: block;">
+                                <span aria-hidden="true" style="position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%); width: 52px; height: 38px; border-radius: 9px; background: rgba(15,23,42,0.88); border: 1.5px solid #34d399; color: #34d399; font-size: 17px; display: inline-flex; align-items: center; justify-content: center;">&#9654;</span>
+                            </button>
+                            <div style="padding: 12px 14px;">
+                                <strong style="display: block; font-size: 14.5px; color: #0f172a; margin-bottom: 4px;">대형 금융 앱 Android 실기기 AI 자동 테스트 100% 통과 시연</strong>
+                                <a href="https://youtu.be/OUdAWIhN960" target="_blank" rel="noopener noreferrer" style="font-size: 13px; color: #0e7490;">YouTube에서 보기 &#8599;</a>
+                            </div>
+                        </div>
+                    </div>
+                    <script>
+                        document.querySelectorAll('.eta-yt-facade').forEach(function (btn) {
+                            btn.addEventListener('click', function () {
+                                var id = btn.getAttribute('data-yt-id');
+                                if (!id || btn.querySelector('iframe')) return;
+                                var iframe = document.createElement('iframe');
+                                iframe.src = 'https://www.youtube-nocookie.com/embed/' + encodeURIComponent(id) + '?autoplay=1&rel=0';
+                                iframe.title = btn.getAttribute('aria-label') || 'SyncETA Demo Video';
+                                iframe.allow = 'accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share';
+                                iframe.allowFullscreen = true;
+                                iframe.style.cssText = 'position:absolute;inset:0;width:100%;height:100%;border:0;';
+                                btn.innerHTML = '';
+                                btn.appendChild(iframe);
+                            });
+                        });
+                    </script>
                 </div>
             </div>
         </section>
