@@ -430,7 +430,7 @@ function buildPageHtml(productMeta, product, catalogProduct, topologyNodes, lang
     ...(isSyncEta
       ? {
           alternateName: lang === 'ko' ? ['씽크이티에이', 'SyncETA Desktop', 'Empasy SyncETA'] : ['SyncETA Desktop', 'Empasy SyncETA'],
-          softwareVersion: '0.0.66',
+          softwareVersion: '0.0.92',
           downloadUrl: `https://empasy.io/${lang}/download_eta.html`,
           keywords: syncEtaKeywordsByLang[lang],
           featureList: (product.features || []).map((f) => `${f.title}: ${f.description}`),
