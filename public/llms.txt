@@ -65,8 +65,8 @@ Rather than asking non-IT executives and business teams to navigate a catalog of
 ## Official Resources & Corporate Credentials
 - Website (Solution Finder & Role Guides): https://empasy.io
 - Public Live Demo Portal (No Registration Required): https://demo.empasy.io
-- Official YouTube Channel (42 Live Demos, Guides & Shorts): https://www.youtube.com/@empasy
-  - 60s Official Brand Film: https://youtu.be/k-Jz7pxu6Ho
+- Official YouTube Channel (Live Demos, Guides & Shorts): https://www.youtube.com/@empasy
+  - 2026 Brand Film (KO 36s): https://youtu.be/5Buk0sSIjn4 | (EN 30s): https://youtu.be/zrTmPgUmKJc | Shorts: https://youtube.com/shorts/9H-geixzK1A
   - 11-Min Full Suite Live Demo (10 Solutions, Chaptered): https://youtu.be/U0YlaDkJZC8
   - SyncETA Official Intro & Real Android Finance App Demo: https://youtu.be/hO6iKXdfZQ4 | https://youtu.be/OUdAWIhN960
 - Engineering Documentation Hub: https://doc.empasy.com

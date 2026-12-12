@@ -14,13 +14,71 @@
       }
     }
 
-    // 1. Hero Screen Preview Tabs & Visual Callout Pills
+    // 1. Hero Screen Preview Tabs & Visual Callout Pills (+ live product flow video loop)
     var previewTitle = document.getElementById('preview-title');
     var previewLink = document.getElementById('preview-link');
     var previewImg = document.getElementById('preview-img');
+    var previewVideo = document.getElementById('preview-video');
+    var previewZoom = document.getElementById('preview-zoom-btn');
     var previewCaption = document.getElementById('preview-caption');
     var previewCallout = document.getElementById('preview-callout');
     var previewMap = config && config.previews ? config.previews : null;
+
+    var reduceMotion = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    var saveData = !!(navigator.connection && navigator.connection.saveData);
+    var heroAutoplay = !!previewVideo && !reduceMotion && !saveData;
+    var heroInView = false;
+
+    function playHeroVideo() {
+      if (!previewVideo || previewVideo.hidden || !heroAutoplay || !heroInView) return;
+      if (previewVideo.preload !== 'auto') previewVideo.preload = 'auto';
+      var playing = previewVideo.play();
+      if (playing && typeof playing.catch === 'function') {
+        playing.catch(function (err) {
+          // Autoplay blocked by browser policy: expose native controls so the visitor can start it manually.
+          // AbortError (pause() interrupting play() on quick tab switch / scroll-out) is expected and ignored.
+          if (err && err.name === 'NotAllowedError') previewVideo.controls = true;
+        });
+      }
+    }
+
+    if (previewVideo) {
+      if (!heroAutoplay) {
+        previewVideo.controls = true;
+      } else {
+        // Markup ships with native controls as a no-JS fallback; remove them when we drive autoplay.
+        previewVideo.controls = false;
+        if ('IntersectionObserver' in window) {
+          new IntersectionObserver(function (entries) {
+            entries.forEach(function (entry) {
+              heroInView = entry.isIntersecting;
+              if (heroInView) playHeroVideo();
+              else previewVideo.pause();
+            });
+          }, { threshold: 0.25 }).observe(previewVideo);
+        } else {
+          heroInView = true;
+          playHeroVideo();
+        }
+      }
+    }
+
+    function showPreviewMedia(item) {
+      var isVideo = !!(item.video && previewVideo);
+      if (previewVideo) {
+        previewVideo.hidden = !isVideo;
+        if (isVideo) playHeroVideo();
+        else previewVideo.pause();
+      }
+      if (previewImg) {
+        previewImg.hidden = isVideo;
+        if (!isVideo) {
+          previewImg.setAttribute('src', item.img);
+          previewImg.setAttribute('alt', item.title);
+        }
+      }
+      if (previewZoom) previewZoom.hidden = isVideo;
+    }
 
     function renderCallouts(list) {
       if (!previewCallout || !Array.isArray(list)) return;
@@ -52,12 +110,52 @@
         btn.setAttribute('aria-selected', 'true');
         if (previewTitle) previewTitle.textContent = item.title;
         if (previewLink) previewLink.setAttribute('href', item.link);
-        if (previewImg) {
-          previewImg.setAttribute('src', item.img);
-          previewImg.setAttribute('alt', item.title);
-        }
+        showPreviewMedia(item);
         if (previewCaption) previewCaption.textContent = item.caption;
         if (item.callouts) renderCallouts(item.callouts);
+      });
+    });
+
+    // 1-b. Official video cards: click-to-load facades (YouTube no-cookie embed or self-hosted MP4).
+    //      The <button> facade is replaced by a non-interactive wrapper so the player is not nested in a button.
+    document.querySelectorAll('#official-videos .emp-yt-facade').forEach(function (btn) {
+      btn.addEventListener('click', function () {
+        var ytId = btn.getAttribute('data-yt-id');
+        var videoSrc = btn.getAttribute('data-video-src');
+        var label = btn.getAttribute('aria-label') || 'Empasy Official Video';
+        var media;
+        if (ytId) {
+          media = document.createElement('iframe');
+          media.src = 'https://www.youtube-nocookie.com/embed/' + encodeURIComponent(ytId) + '?autoplay=1&rel=0';
+          media.allow = 'accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share';
+          media.allowFullscreen = true;
+        } else if (videoSrc) {
+          media = document.createElement('video');
+          media.src = videoSrc;
+          media.poster = btn.getAttribute('data-video-poster') || '';
+          media.controls = true;
+          media.playsInline = true;
+          media.preload = 'auto';
+        } else {
+          return;
+        }
+        media.title = label;
+        media.setAttribute('aria-label', label);
+        var wrap = document.createElement('div');
+        wrap.className = 'emp-yt-facade is-playing';
+        wrap.appendChild(media);
+        btn.replaceWith(wrap);
+        media.setAttribute('tabindex', '-1');
+        media.focus();
+        if (media.tagName === 'VIDEO') {
+          var started = media.play();
+          if (started && typeof started.catch === 'function') {
+            started.catch(function (err) {
+              // Native controls stay visible, so the visitor can start playback manually if the browser refuses.
+              if (err && err.name !== 'NotAllowedError' && err.name !== 'AbortError') console.error('Brand film playback failed:', err);
+            });
+          }
+        }
       });
     });
 

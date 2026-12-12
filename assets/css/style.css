@@ -7905,3 +7905,50 @@ article pre {
     grid-template-columns: 1fr;
   }
 }
+
+/* =========================================================================
+   2026 Brand Film: hero live product flow video + official video section
+   ========================================================================= */
+.ed-hero-frame-media .ed-hero-video {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  background: #02060b;
+  display: block;
+}
+
+.ed-hero-frame-media img[hidden],
+.ed-hero-frame-media video[hidden],
+.ed-frame-actions .ed-zoom-btn[hidden] {
+  display: none !important;
+}
+
+.emp-video-section { margin-top: 48px; margin-bottom: 32px; }
+.emp-video-head { display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 16px; margin-bottom: 20px; }
+.emp-video-head .ed-kicker { margin-bottom: 6px; }
+.emp-video-head h3 { font-size: 24px; font-weight: 800; color: #0f172a; margin: 0; }
+.emp-video-channel { font-size: 14px; font-weight: 700; color: #0e7490; text-decoration: none; }
+.emp-video-channel:hover { text-decoration: underline; }
+
+.emp-yt-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px; }
+.emp-yt-card { background: #ffffff; border: 1px solid #e2e8f0; border-radius: 14px; overflow: hidden; display: flex; flex-direction: column; }
+.emp-yt-facade { position: relative; width: 100%; aspect-ratio: 16 / 9; border: 0; padding: 0; background: #040b0d; cursor: pointer; overflow: hidden; display: block; }
+.emp-yt-facade img { width: 100%; height: 100%; object-fit: cover; display: block; transition: transform 0.25s ease; }
+.emp-yt-facade:hover img { transform: scale(1.03); }
+.emp-yt-play { position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%); width: 56px; height: 40px; border-radius: 10px; background: rgba(15, 23, 42, 0.88); border: 1.5px solid rgba(52, 211, 153, 0.8); color: #34d399; font-size: 18px; display: inline-flex; align-items: center; justify-content: center; box-shadow: 0 8px 24px rgba(0, 0, 0, 0.45); }
+.emp-yt-facade iframe,
+.emp-yt-facade video { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; background: #000000; }
+.emp-yt-meta { padding: 14px 16px 16px; display: flex; flex-direction: column; gap: 6px; }
+.emp-yt-tag { font-size: 12px; font-weight: 700; color: #0e7490; }
+.emp-yt-meta h4 { font-size: 15.5px; font-weight: 700; color: #0f172a; margin: 0; line-height: 1.4; }
+.emp-yt-meta a { font-size: 13px; font-weight: 600; color: #475569; text-decoration: none; margin-top: 2px; }
+.emp-yt-meta a:hover { color: #0e7490; text-decoration: underline; }
+
+@media (max-width: 900px) {
+  .emp-yt-grid { grid-template-columns: 1fr; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .emp-yt-facade img { transition: none; }
+  .emp-yt-facade:hover img { transform: none; }
+}
