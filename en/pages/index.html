@@ -638,6 +638,45 @@
         <!-- 6-2. Interactive All-11 Product Map (Dedicated Section) -->
         {{> arch_map_en }}
 
+        <!-- 6-3. 동작 방식: 하나의 요청이 SyncVerse → SyncLLM → SyncETA를 거치는 흐름 (인포그래픽 애니메이션) -->
+        <section id="how-it-works" class="ed-section">
+            <div class="container">
+                <div class="ed-head">
+                    <p class="ed-kicker">How it works</p>
+                    <h2 class="ed-title">From one request to a live change, three agents work in sequence</h2>
+                    <p class="ed-desc">SyncVerse splits the work, SyncLLM governs AI usage, and SyncETA verifies the result. Nothing goes live until a person approves it.</p>
+                </div>
+                <div class="emp-flow-grid">
+                    <figure class="emp-flow-media">
+                        <div class="emp-flow-frame">
+                            <video autoplay muted loop playsinline controls preload="metadata" width="1080" height="1350" poster="/images/infographic/en/A.webp" aria-label="Animated infographic showing one request flowing through SyncVerse, SyncLLM and SyncETA"><source src="/videos/infographic/en/A.mp4" type="video/mp4"></video>
+                        </div>
+                        <figcaption class="ed-frame-caption">A request flows from SyncVerse to SyncLLM to SyncETA. The final change is applied only after approval.</figcaption>
+                    </figure>
+                    <div>
+                        <ol class="emp-flow-steps">
+                        <li class="emp-flow-step emp-flow-step--verse">
+                            <h3>SyncVerse — splits and delegates</h3>
+                            <p>Turns a plain-language request into tasks, hands them to the commerce, content and coding agents, and routes the result to an approval line.</p>
+                        </li>
+                        <li class="emp-flow-step emp-flow-step--llm">
+                            <h3>SyncLLM — governs AI in one place</h3>
+                            <p>Every agent’s AI call passes through a single gateway where cost and security policies and model selection are applied automatically.</p>
+                        </li>
+                        <li class="emp-flow-step emp-flow-step--eta">
+                            <h3>SyncETA — verifies before release</h3>
+                            <p>Generates and runs tests, repairs itself when screens change, and approves a release only when it passes the quality gate.</p>
+                        </li>
+                        </ol>
+                        <div class="emp-flow-links">
+                            <a href="/en/blog/empasy-core-solution-architecture-syncverse.html">See the core six at a glance →</a>
+                            <a href="/en/blog/empasy-2026-vision-autonomous-operations-ecosystem.html">See the three ways it works →</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
         <!-- 7. 6 Core Business Areas (Capability First, Product Code Badge Second) -->
         <section id="solutions" class="ed-section ed-section-tinted">
             <div class="container">
