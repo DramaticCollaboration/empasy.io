@@ -18,8 +18,8 @@
     <!-- End Google Tag Manager -->
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>SyncAPIM — 管理漏れの連携経路まで検出し、異常アクセスを一画面で点検 | Empasy</title>
-    <meta name="description" content="実際の通信記録から仕様書に載っていない未管理連携を特定し、異常な攻撃試行や機密情報の露出有無を一元管理します。">
+    <title>SyncAPIM — コード修正0行でサーバ通信マップを可視化し、誤検知検証後に無停止防御 | Empasy</title>
+    <meta name="description" content="既存コード・証明書を修正せず（eBPF/プロキシ選択）未管理APIとセキュリティ区域別サーバ間通信マップを可視化。正常トラフィック誤検知検証を通過した無停止仮想パッチとCPU軽量AI異常検知を提供します。">
     <meta name="author" content="株式会社エムパシー (Empasy Inc.)">
     <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
     <link rel="canonical" href="https://empasy.io/ja/solutions/sync-apim.html">
@@ -30,13 +30,13 @@
     <meta property="og:type" content="website">
     <meta property="og:site_name" content="Empasy">
     <meta property="og:locale" content="ja_JP">
-    <meta property="og:title" content="SyncAPIM — 管理漏れの連携経路まで検出し、異常アクセスを一画面で点検 | Empasy">
-    <meta property="og:description" content="実際の通信記録から仕様書に載っていない未管理連携を特定し、異常な攻撃試行や機密情報の露出有無を一元管理します。">
+    <meta property="og:title" content="SyncAPIM — コード修正0行でサーバ通信マップを可視化し、誤検知検証後に無停止防御 | Empasy">
+    <meta property="og:description" content="既存コード・証明書を修正せず（eBPF/プロキシ選択）未管理APIとセキュリティ区域別サーバ間通信マップを可視化。正常トラフィック誤検知検証を通過した無停止仮想パッチとCPU軽量AI異常検知を提供します。">
     <meta property="og:url" content="https://empasy.io/ja/solutions/sync-apim.html">
     <meta property="og:image" content="https://empasy.io/images/screenshots/sync-apim/screen_01.png">
     <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="SyncAPIM — 管理漏れの連携経路まで検出し、異常アクセスを一画面で点検 | Empasy">
-    <meta name="twitter:description" content="実際の通信記録から仕様書に載っていない未管理連携を特定し、異常な攻撃試行や機密情報の露出有無を一元管理します。">
+    <meta name="twitter:title" content="SyncAPIM — コード修正0行でサーバ通信マップを可視化し、誤検知検証後に無停止防御 | Empasy">
+    <meta name="twitter:description" content="既存コード・証明書を修正せず（eBPF/プロキシ選択）未管理APIとセキュリティ区域別サーバ間通信マップを可視化。正常トラフィック誤検知検証を通過した無停止仮想パッチとCPU軽量AI異常検知を提供します。">
     <meta name="twitter:image" content="https://empasy.io/images/screenshots/sync-apim/screen_01.png">
     <link rel="icon" href="/favicon.ico" type="image/x-icon">
     <link rel="stylesheet" as="style" crossorigin href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable.min.css">
@@ -44,14 +44,35 @@
 {
   "@context": "https://schema.org",
   "@type": "SoftwareApplication",
+  "@id": "https://empasy.io/ja/solutions/sync-apim.html#software",
   "name": "SyncAPIM",
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://empasy.io/ja/solutions/sync-apim.html"
+  },
+  "softwareHelp": {
+    "@type": "CreativeWork",
+    "name": "SyncAPIM Documentation",
+    "url": "https://doc.empasy.com/ja/syncapim/"
+  },
+  "sameAs": [
+    "https://github.com/DramaticCollaboration/",
+    "https://www.youtube.com/@empasy"
+  ],
   "applicationCategory": "BusinessApplication",
   "operatingSystem": "Web",
   "url": "https://empasy.io/ja/solutions/sync-apim.html",
   "image": "https://empasy.io/images/screenshots/sync-apim/screen_01.png",
-  "description": "実際の通信記録から仕様書に載っていない未管理連携を特定し、異常な攻撃試行や機密情報の露出有無を一元管理します。",
+  "description": "既存コード・証明書を修正せず（eBPF/プロキシ選択）未管理APIとセキュリティ区域別サーバ間通信マップを可視化。正常トラフィック誤検知検証を通過した無停止仮想パッチとCPU軽量AI異常検知を提供します。",
   "provider": {
     "@type": "Organization",
+    "@id": "https://empasy.io/#organization",
+    "name": "株式会社エムパシー (Empasy Inc.)",
+    "url": "https://empasy.io/"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "@id": "https://empasy.io/#organization",
     "name": "株式会社エムパシー (Empasy Inc.)",
     "url": "https://empasy.io/"
   },
@@ -62,6 +83,7 @@
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
+  "@id": "https://empasy.io/ja/solutions/sync-apim.html#breadcrumb",
   "itemListElement": [
     {
       "@type": "ListItem",
@@ -88,6 +110,7 @@
 {
   "@context": "https://schema.org",
   "@type": "FAQPage",
+  "@id": "https://empasy.io/ja/solutions/sync-apim.html#faq",
   "mainEntity": [
     {
       "@type": "Question",
@@ -151,12 +174,12 @@
                         <div class="emp-mega-grid">
                             <div class="emp-mega-col">
                                 <span class="dropdown-group-heading">中核6領域</span>
-                                <a href="/ja/solutions/sync-verse.html"><strong>SyncVerse</strong> · 協業・承認管理</a>
-                                <a href="/ja/solutions/sync-eta.html"><strong>SyncETA</strong> · Web画面自動点検</a>
-                                <a href="/ja/solutions/sync-llm.html"><strong>SyncLLM</strong> · AI費用・情報保護</a>
-                                <a href="/ja/solutions/sync-apim.html"><strong>SyncAPIM</strong> · 外部連携点検・防御</a>
-                                <a href="/ja/solutions/sync-boot.html"><strong>SyncBoot</strong> · 社内管理システム基盤</a>
-                                <a href="/ja/solutions/sync-cms.html"><strong>SyncCMS</strong> · Web・多言語管理</a>
+                                <a href="/ja/solutions/sync-verse.html"><strong>SyncVerse</strong> · 5段階設計・15種+AI・承認</a>
+                                <a href="/ja/solutions/sync-eta.html"><strong>SyncETA</strong> · 特許登録 Web・実機QA</a>
+                                <a href="/ja/solutions/sync-llm.html"><strong>SyncLLM</strong> · 仲介手数料0%・AI基本法</a>
+                                <a href="/ja/solutions/sync-apim.html"><strong>SyncAPIM</strong> · 通信マップ・無停止防御</a>
+                                <a href="/ja/solutions/sync-boot.html"><strong>SyncBoot</strong> · 50種+ SI基盤・権限</a>
+                                <a href="/ja/solutions/sync-cms.html"><strong>SyncCMS</strong> · ノーコード・検証・GEO</a>
                             </div>
                             <div class="emp-mega-col">
                                 <span class="dropdown-group-heading">データ・分析（2種）</span>
@@ -173,6 +196,8 @@
                                 <a href="/ja/pages/index.html#architecture">SyncVerse 製品群 全11製品の構成図</a>
                                 <a href="/ja/pages/index.html#finder">導入構成診断</a>
                                 <a href="/ja/download_eta.html">SyncETA PCアプリ入手</a>
+                                <a href="https://doc.empasy.com/ja/sdk/" target="_blank" rel="noopener noreferrer">開発キット SyncSDK &#8599;</a>
+                                <a href="/downloads/proposals/SyncVerse_Catalog.pdf" target="_blank" rel="noopener noreferrer">全製品カタログ PDF &#8599;</a>
                                 <a href="https://doc.empasy.com/ja/" target="_blank" rel="noopener noreferrer">開発者技術文書 &#8599;</a>
                             </div>
                         </div>
@@ -307,8 +332,8 @@
 
                 <div class="sol-hero-copy">
                     <p class="sol-eyebrow">SyncVerse 製品群 中核ソリューション · 外部連携把握・セキュリティ管理</p>
-                    <h1 class="sol-title">管理漏れの連携経路まで検出し、異常アクセスを一画面で点検</h1>
-                    <p class="sol-subtitle">実際の通信記録から仕様書に載っていない未管理連携を特定し、異常な攻撃試行や機密情報の露出有無を一元管理します。</p>
+                    <h1 class="sol-title">コード修正0行でサーバ通信マップを可視化し、誤検知検証後に無停止防御</h1>
+                    <p class="sol-subtitle">既存コード・証明書を修正せず（eBPF/プロキシ選択）未管理APIとセキュリティ区域別サーバ間通信マップを可視化。正常トラフィック誤検知検証を通過した無停止仮想パッチとCPU軽量AI異常検知を提供します。</p>
 
                     <div class="sol-actions">
                         <a href="#demo" class="btn btn-primary">無料デモ体験</a>
@@ -329,7 +354,7 @@
                         <div class="sol-context-current">
                             <span class="sol-context-kicker">全体構成での位置</span>
                             <strong class="sol-context-name">SyncAPIM</strong>
-                            <span class="sol-context-role">外部連携点検・防御</span>
+                            <span class="sol-context-role">サーバ通信マップ · 誤検知検証遮断</span>
                         </div>
                         <div class="sol-context-links">
                             <span class="sol-context-rel-label">主な連携先</span>
@@ -348,19 +373,19 @@
                         <div class="sol-mini-grid cols-6">
                             <a href="/ja/solutions/sync-verse.html" class="sol-mini-node is-related">
                                 <span class="sol-mini-name">SyncVerse</span>
-                                <span class="sol-mini-role">連携ハブ</span>
+                                <span class="sol-mini-role">AI開発ハブ</span>
                             </a>
                             <a href="/ja/solutions/sync-eta.html" class="sol-mini-node">
                                 <span class="sol-mini-name">SyncETA</span>
-                                <span class="sol-mini-role">画面テスト</span>
+                                <span class="sol-mini-role">特許自動QA</span>
                             </a>
                             <a href="/ja/solutions/sync-llm.html" class="sol-mini-node">
                                 <span class="sol-mini-name">SyncLLM</span>
-                                <span class="sol-mini-role">AI管理</span>
+                                <span class="sol-mini-role">AIゲートウェイ</span>
                             </a>
                             <a href="/ja/solutions/sync-apim.html" class="sol-mini-node is-current" aria-current="page">
                                 <span class="sol-mini-name">SyncAPIM</span>
-                                <span class="sol-mini-role">API保護</span>
+                                <span class="sol-mini-role">APIセキュリティ</span>
                             </a>
                             <a href="/ja/solutions/sync-boot.html" class="sol-mini-node is-related">
                                 <span class="sol-mini-name">SyncBoot</span>
@@ -368,7 +393,7 @@
                             </a>
                             <a href="/ja/solutions/sync-cms.html" class="sol-mini-node">
                                 <span class="sol-mini-name">SyncCMS</span>
-                                <span class="sol-mini-role">CMS</span>
+                                <span class="sol-mini-role">CMS運用</span>
                             </a>
                         </div>
                         <div class="sol-mini-bus">共通ログイン · 権限 · 承認履歴 · 標準 REST/MCP 連携</div>
@@ -376,7 +401,7 @@
                         <div class="sol-mini-grid cols-5">
                             <a href="/ja/solutions/sync-insight.html" class="sol-mini-node">
                                 <span class="sol-mini-name">SyncInsight</span>
-                                <span class="sol-mini-role">データ質問</span>
+                                <span class="sol-mini-role">データ分析</span>
                             </a>
                             <a href="/ja/solutions/sync-crawl.html" class="sol-mini-node">
                                 <span class="sol-mini-name">SyncCrawl</span>
@@ -384,18 +409,18 @@
                             </a>
                             <a href="/ja/solutions/sync-watch.html" class="sol-mini-node is-related">
                                 <span class="sol-mini-name">SyncWatch</span>
-                                <span class="sol-mini-role">脆弱性管理</span>
+                                <span class="sol-mini-role">脆弱性防御</span>
                             </a>
                             <a href="/ja/solutions/sync-shop.html" class="sol-mini-node">
                                 <span class="sol-mini-name">SyncShop</span>
-                                <span class="sol-mini-role">EC運営</span>
+                                <span class="sol-mini-role">MSA自社EC</span>
                             </a>
                             <a href="/ja/solutions/sync-ops.html" class="sol-mini-node">
                                 <span class="sol-mini-name">SyncOps</span>
-                                <span class="sol-mini-role">案件損益</span>
+                                <span class="sol-mini-role">SI経営ERP</span>
                             </a>
                         </div>
-                        <div class="sol-mini-foundation">SyncBoot 共通業務基盤</div>
+                        <div class="sol-mini-foundation">SyncBoot 共通業務基盤 · 開発キット SyncSDK (doc.empasy.com/sdk/)</div>
                     </div>
                 </div>
 
@@ -480,7 +505,7 @@
                 <div class="ed-head">
                     <p class="ed-kicker">業務の変化</p>
                     <h2 class="ed-title">従来の業務方式と何が違いますか？</h2>
-                    <p class="ed-desc">サービス増加に伴って把握しづらくなった外部連携一覧を自動整理し、仕様不一致やセキュリティ脅威への迅速な対応を支援します。</p>
+                    <p class="ed-desc">既存コードやTLS証明書を1行も修正せず（eBPF・プロキシ選択）セキュリティ区域別のサーバ間通信マップを自動可視化し、正常トラフィックでの誤検知事前検証を通過した無停止仮想パッチ、CPU軽量AI異常検知（GPU 0円）、開発者ポータルを統合提供します。</p>
                 </div>
 
                 <div class="sol-compare-grid">
@@ -507,15 +532,15 @@
                         <ul>
                             <li>
                                 <span class="sol-compare-mark is-plus" aria-hidden="true">&#10003;</span>
-                                <span>実際の通信トラフィックを解析し、未登録のシャドー連携を自動検出して一覧化します。</span>
+                                <span>アプリコードや証明書を修正せず（eBPF・プロキシ選択）実トラフィックから未管理APIとセキュリティ区域別のサーバ間通信マップを自動可視化します。</span>
                             </li>
                             <li>
                                 <span class="sol-compare-mark is-plus" aria-hidden="true">&#10003;</span>
-                                <span>標準仕様書と本番レスポンスを突き合わせ、未定義の機密項目露出を即座に通知します。</span>
+                                <span>遮断ルールや仮想パッチの適用前に実トラフィックで誤検知を事前検証し、正常業務を止めずに無停止で防御します。</span>
                             </li>
                             <li>
                                 <span class="sol-compare-mark is-plus" aria-hidden="true">&#10003;</span>
-                                <span>異常な攻撃試行の詳細内容を一画面で確認し、遮断・マスキングルールを迅速に適用できます。</span>
+                                <span>高価なGPUなしで動作するCPU軽量AI異常検知（GPU 0円）とAPIカタログ・キー発行用の開発者ポータルを標準提供します。</span>
                             </li>
                         </ul>
                     </div>
@@ -533,18 +558,18 @@
                 <div class="sol-features-grid">
                     <article class="sol-feature-card">
                         <span class="sol-feature-no">01</span>
-                        <h3>管理漏れ連携経路の自動カタログ化</h3>
-                        <p>実通信記録から連携経路とデータ項目を抽出し、ドキュメントから漏れた未管理連携を漏れなく把握します。</p>
+                        <h3>コード修正0行（eBPF/プロキシ）＆ サーバ間通信マップ</h3>
+                        <p>既存システムのコード・証明書を変えずに未管理APIを抽出し、セキュリティ区域ごとのサーバ間通信関係をネットワーク図で可視化します。</p>
                     </article>
                     <article class="sol-feature-card">
                         <span class="sol-feature-no">02</span>
-                        <h3>仕様不一致および機密情報露出の点検</h3>
-                        <p>登録済み標準仕様と実レスポンスを照合し、想定外の個人情報や口座番号などが含まれていないか確認します。</p>
+                        <h3>誤検知事前検証付き無停止仮想パッチ ＆ 機密応答点検</h3>
+                        <p>正常トラフィックに対する誤検知を事前検証した上で無停止仮想パッチを適用し、仕様外の個人情報露出も検出します。</p>
                     </article>
                     <article class="sol-feature-card">
                         <span class="sol-feature-no">03</span>
-                        <h3>異常アクセス詳細確認と遮断ポリシー</h3>
-                        <p>異常な大量呼び出しや攻撃試行の詳細を調査し、状況に応じた遮断・マスキングルールを適用します。</p>
+                        <h3>CPU軽量AI異常検知（GPU 0円）＆ 開発者ポータル</h3>
+                        <p>追加GPU不要のCPU軽量AIで異常アクセスを検知し、社内・パートナー開発者向けのAPIポータルも一元運営します。</p>
                     </article>
                 </div>
 
@@ -720,6 +745,41 @@
                         </div>
                     </div>
                 </div>
+                <div style="margin-top: 28px; padding-top: 24px; border-top: 1px solid #e2e8f0;">
+                    <div style="display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px; margin-bottom: 14px;">
+                        <h3 class="sol-panel-title" style="margin: 0;">3. 公式紹介動画（YouTube）</h3>
+                        <a href="https://www.youtube.com/@empasy/playlists" target="_blank" rel="noopener noreferrer" style="font-size: 13.5px; font-weight: 700; color: #0e7490; text-decoration: none;">公式YouTubeチャンネルを見る &#8599;</a>
+                    </div>
+                    <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 18px;">
+                        
+                        <div style="background: #ffffff; border: 1px solid #e2e8f0; border-radius: 12px; overflow: hidden;">
+                            <button type="button" class="eta-yt-facade" data-yt-id="bLu5-VGXpc4" aria-label="SyncAPIM 公式紹介動画を再生" style="position: relative; width: 100%; aspect-ratio: 16 / 9; border: 0; padding: 0; background: #040b0d; cursor: pointer; display: block; overflow: hidden;">
+                                <img src="https://i.ytimg.com/vi/bLu5-VGXpc4/hqdefault.jpg" alt="SyncAPIM 公式紹介動画" loading="lazy" style="width: 100%; height: 100%; object-fit: cover; display: block;">
+                                <span aria-hidden="true" style="position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%); width: 52px; height: 38px; border-radius: 9px; background: rgba(15,23,42,0.88); border: 1.5px solid #34d399; color: #34d399; font-size: 17px; display: inline-flex; align-items: center; justify-content: center;">&#9654;</span>
+                            </button>
+                            <div style="padding: 12px 14px;">
+                                <strong style="display: block; font-size: 14.5px; color: #0f172a; margin-bottom: 4px;">SyncAPIM 公式紹介 — コード修正0行・サーバ通信マップ・無停止仮想パッチ</strong>
+                                <a href="https://youtu.be/bLu5-VGXpc4" target="_blank" rel="noopener noreferrer" style="font-size: 13px; color: #0e7490;">YouTubeで視聴 &#8599;</a>
+                            </div>
+                        </div>
+                    </div>
+                    <script>
+                        document.querySelectorAll('.eta-yt-facade').forEach(function (btn) {
+                            btn.addEventListener('click', function () {
+                                var id = btn.getAttribute('data-yt-id');
+                                if (!id || btn.querySelector('iframe')) return;
+                                var iframe = document.createElement('iframe');
+                                iframe.src = 'https://www.youtube-nocookie.com/embed/' + encodeURIComponent(id) + '?autoplay=1&rel=0';
+                                iframe.title = btn.getAttribute('aria-label') || 'Empasy Demo Video';
+                                iframe.allow = 'accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share';
+                                iframe.allowFullscreen = true;
+                                iframe.style.cssText = 'position:absolute;inset:0;width:100%;height:100%;border:0;';
+                                btn.innerHTML = '';
+                                btn.appendChild(iframe);
+                            });
+                        });
+                    </script>
+                </div>
             </div>
         </section>
 
@@ -849,7 +909,8 @@
                         <li><a href="https://www.youtube.com/@empasy" target="_blank" rel="noopener noreferrer">公式 YouTube デモ動画 &#8599;</a></li>
                         <li><a href="/ja/download_eta.html">SyncETA ダウンロード</a></li>
                         <li><a href="https://doc.empasy.com/ja/" target="_blank" rel="noopener noreferrer">技術ドキュメント &#8599;</a></li>
-                        <li><a href="/ja/pages/contact.html">導入のお問い合わせ</a></li>
+                        <li><a href="https://doc.empasy.com/ja/sdk/" target="_blank" rel="noopener noreferrer">開発キット SyncSDK &#8599;</a></li>
+                        <li><a href="/ja/pages/contact.html">導入・パートナー相談</a></li>
                     </ul>
                 </div>
             </div>
@@ -859,6 +920,7 @@
                     <span class="emp-legal-seg">代表取締役 オ・ビョンムン</span>
                     <span class="emp-legal-seg">事業者登録番号 547-81-03408</span>
                     <span class="emp-legal-seg is-wrap">革新成長型ベンチャー企業認証 (第20261111030084号)</span>
+                    <span class="emp-legal-seg is-wrap">正式登録特許 第10-2979038号（2026年6月登録）・企業附設研究所</span>
                     <span class="emp-legal-seg is-wrap">大韓民国ソウル特別市衿川区加山デジタル1路205-27 2階208号</span>
                     <span class="emp-legal-seg">お問い合わせ <a href="mailto:poh@empasy.com" style="color: #0e7490; text-decoration: underline;">poh@empasy.com</a></span>
                     <span class="emp-legal-seg">代表電話 <a href="tel:+82-507-1360-8169" style="color: #0f172a;">+82-507-1360-8169</a></span>
