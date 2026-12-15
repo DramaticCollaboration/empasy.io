@@ -20,7 +20,7 @@ const PRODUCTS = [
   { id: 'sync-apim', pdfFile: 'SyncAPIM_Proposal.pdf' },
   { id: 'sync-watch', pdfFile: 'SyncWatch_Proposal.pdf' },
   { id: 'sync-shop', pdfFile: 'SyncShop_Proposal.pdf' },
-  { id: 'sync-ops', pdfFile: 'SyncSeries_Master_Proposal.pdf' },
+  { id: 'sync-ops', pdfFile: 'SyncOps_Proposal.pdf' },
 ];
 
 const CATALOG_FILES = {
@@ -373,6 +373,203 @@ const PRODUCT_INSIGHT_GUIDES = {
   },
 };
 
+const PRODUCT_DEMO_VIDEOS = {
+  'sync-eta': {
+    ko: {
+      heading: '3. 공식 라이브 시연 영상 (YouTube)',
+      playlistLabel: '공식 YouTube 재생목록 전체 보기',
+      playlistUrl: 'https://www.youtube.com/@empasy/playlists',
+      watchLabel: 'YouTube에서 보기',
+      videos: [
+        {
+          id: 'hO6iKXdfZQ4',
+          aria: 'SyncETA 공식 2분 소개 재생',
+          alt: 'SyncETA 공식 소개 영상',
+          title: '코드 없이 한글 한 줄로 웹·앱 QA 자동화! (2분 공식 소개)',
+        },
+        {
+          id: 'OUdAWIhN960',
+          aria: 'Android 실기기 금융 앱 15단계 자율 통과 라이브 시연 재생',
+          alt: 'Android 실기기 금융 앱 AI 자동 테스트 시연',
+          title: '대형 금융 앱 Android 실기기 15단계 자율 통과 시연',
+        },
+      ],
+    },
+    en: {
+      heading: '3. Official Live Demo Videos (YouTube)',
+      playlistLabel: 'View Official YouTube Playlists',
+      playlistUrl: 'https://www.youtube.com/@empasy/playlists',
+      watchLabel: 'Watch on YouTube',
+      videos: [
+        {
+          id: 'ce03VsADwQM',
+          aria: 'Play SyncETA Official English Overview (1440p)',
+          alt: 'SyncETA Official English Demo Video',
+          title: 'SyncETA Official Overview — No-Code Web & Mobile QA Automation',
+        },
+        {
+          id: 'OUdAWIhN960',
+          aria: 'Play Android Real-Device Finance App 15-Step Autonomous Demo',
+          alt: 'Android Real-Device Finance App Vision AI Test Demo',
+          title: 'Real Android Device Vision AI — 15-Step Autonomous Finance App Demo',
+        },
+      ],
+    },
+    ja: {
+      heading: '3. 公式ライブ実演動画（YouTube）',
+      playlistLabel: '公式YouTube再生リストを見る',
+      playlistUrl: 'https://www.youtube.com/@empasy/playlists',
+      watchLabel: 'YouTubeで視聴',
+      videos: [
+        {
+          id: 'ce03VsADwQM',
+          aria: 'SyncETA 公式紹介動画を再生',
+          alt: 'SyncETA 公式紹介動画',
+          title: 'SyncETA 公式紹介 — ノーコードWeb・モバイルQA自動化（英語字幕対応）',
+        },
+        {
+          id: 'OUdAWIhN960',
+          aria: 'Android実機 金融アプリ15段階自律通過デモを再生',
+          alt: 'Android実機 金融アプリAI自動テスト実演',
+          title: 'Android実機ビジョンAI 金融アプリ15段階自律通過デモ',
+        },
+      ],
+    },
+  },
+  'sync-verse': {
+    ko: {
+      heading: '3. 공식 소개 영상 (YouTube)',
+      playlistLabel: '공식 YouTube 채널 보기',
+      playlistUrl: 'https://www.youtube.com/@empasy/playlists',
+      watchLabel: 'YouTube에서 보기',
+      videos: [
+        {
+          id: 'U0YlaDkJZC8',
+          aria: 'SyncVerse 제품군 통합 소개 영상 재생',
+          alt: 'SyncVerse 제품군 공식 소개 영상',
+          title: 'SyncVerse 제품군 공식 소개 — 5단계 설계·15종+ 코딩 AI·직무분리 승인',
+        },
+      ],
+    },
+    en: {
+      heading: '3. Official Overview Video (YouTube)',
+      playlistLabel: 'View Official YouTube Channel',
+      playlistUrl: 'https://www.youtube.com/@empasy/playlists',
+      watchLabel: 'Watch on YouTube',
+      videos: [
+        {
+          id: 'sqdVneD7XAk',
+          aria: 'Play SyncVerse Official English Overview',
+          alt: 'SyncVerse Official Overview Video',
+          title: 'SyncVerse Overview — 5-Stage Spec Studio, 15+ Coding AIs & Governance',
+        },
+      ],
+    },
+    ja: {
+      heading: '3. 公式紹介動画（YouTube）',
+      playlistLabel: '公式YouTubeチャンネルを見る',
+      playlistUrl: 'https://www.youtube.com/@empasy/playlists',
+      watchLabel: 'YouTubeで視聴',
+      videos: [
+        {
+          id: 'sqdVneD7XAk',
+          aria: 'SyncVerse 公式紹介動画を再生',
+          alt: 'SyncVerse 公式紹介動画',
+          title: 'SyncVerse 公式紹介 — 5段階設計スタジオ・15種+ AI隔離・職務分離承認',
+        },
+      ],
+    },
+  },
+  'sync-llm': {
+    ko: {
+      heading: '3. 공식 소개 영상 (YouTube)',
+      playlistLabel: '공식 YouTube 채널 보기',
+      playlistUrl: 'https://www.youtube.com/@empasy/playlists',
+      watchLabel: 'YouTube에서 보기',
+      videos: [
+        {
+          id: 'k5frw2xTyxY',
+          aria: 'SyncLLM 공식 소개 영상 재생',
+          alt: 'SyncLLM 공식 소개 영상',
+          title: 'SyncLLM 공식 소개 — AI 중개수수료 0% · 가역 개인정보 복원 · 2026 AI 기본법',
+        },
+      ],
+    },
+    en: {
+      heading: '3. Official Overview Video (YouTube)',
+      playlistLabel: 'View Official YouTube Channel',
+      playlistUrl: 'https://www.youtube.com/@empasy/playlists',
+      watchLabel: 'Watch on YouTube',
+      videos: [
+        {
+          id: 'k5frw2xTyxY',
+          aria: 'Play SyncLLM Official Overview Video',
+          alt: 'SyncLLM Official Overview Video',
+          title: 'SyncLLM Overview — 0% AI Broker Fee, Reversible PII & AI Basic Act Audit',
+        },
+      ],
+    },
+    ja: {
+      heading: '3. 公式紹介動画（YouTube）',
+      playlistLabel: '公式YouTubeチャンネルを見る',
+      playlistUrl: 'https://www.youtube.com/@empasy/playlists',
+      watchLabel: 'YouTubeで視聴',
+      videos: [
+        {
+          id: 'k5frw2xTyxY',
+          aria: 'SyncLLM 公式紹介動画を再生',
+          alt: 'SyncLLM 公式紹介動画',
+          title: 'SyncLLM 公式紹介 — AI仲介手数料0%・可逆個人情報復元・AI基本法監査',
+        },
+      ],
+    },
+  },
+  'sync-apim': {
+    ko: {
+      heading: '3. 공식 소개 영상 (YouTube)',
+      playlistLabel: '공식 YouTube 채널 보기',
+      playlistUrl: 'https://www.youtube.com/@empasy/playlists',
+      watchLabel: 'YouTube에서 보기',
+      videos: [
+        {
+          id: 'bLu5-VGXpc4',
+          aria: 'SyncAPIM 공식 소개 영상 재생',
+          alt: 'SyncAPIM 공식 소개 영상',
+          title: 'SyncAPIM 공식 소개 — 코드 수정 0줄 · 서버 통신 지도 · 무중단 가상 패치',
+        },
+      ],
+    },
+    en: {
+      heading: '3. Official Overview Video (YouTube)',
+      playlistLabel: 'View Official YouTube Channel',
+      playlistUrl: 'https://www.youtube.com/@empasy/playlists',
+      watchLabel: 'Watch on YouTube',
+      videos: [
+        {
+          id: 'bLu5-VGXpc4',
+          aria: 'Play SyncAPIM Official Overview Video',
+          alt: 'SyncAPIM Official Overview Video',
+          title: 'SyncAPIM Overview — Zero Code Changes, Server Traffic Map & Virtual Patching',
+        },
+      ],
+    },
+    ja: {
+      heading: '3. 公式紹介動画（YouTube）',
+      playlistLabel: '公式YouTubeチャンネルを見る',
+      playlistUrl: 'https://www.youtube.com/@empasy/playlists',
+      watchLabel: 'YouTubeで視聴',
+      videos: [
+        {
+          id: 'bLu5-VGXpc4',
+          aria: 'SyncAPIM 公式紹介動画を再生',
+          alt: 'SyncAPIM 公式紹介動画',
+          title: 'SyncAPIM 公式紹介 — コード修正0行・サーバ通信マップ・無停止仮想パッチ',
+        },
+      ],
+    },
+  },
+};
+
 function buildPageHtml(productMeta, product, catalogProduct, topologyNodes, lang) {
   const ui = uiLabels[lang];
   const canonicalUrl = `https://empasy.io/${lang}/solutions/${product.id}.html`;
@@ -449,7 +646,7 @@ function buildPageHtml(productMeta, product, catalogProduct, topologyNodes, lang
           },
         }
       : {}),
-    sameAs: ['https://github.com/DramaticCollaboration/'],
+    sameAs: ['https://github.com/DramaticCollaboration/', 'https://www.youtube.com/@empasy'],
     applicationCategory: isSyncEta ? ['DeveloperApplication', 'BusinessApplication'] : 'BusinessApplication',
     ...(isSyncEta ? { applicationSubCategory: 'Test Automation Software' } : {}),
     operatingSystem: isSyncEta ? 'Windows 10, Windows 11, macOS 12+, Web' : 'Web',
@@ -656,6 +853,50 @@ function buildPageHtml(productMeta, product, catalogProduct, topologyNodes, lang
   const primaryCtaTarget = primaryCtaIsExternal ? ' target="_blank" rel="noopener noreferrer"' : '';
   const contextStripHtml = renderContextStripHtml(product, topologyNodes, lang, ui);
 
+  const videoPack = PRODUCT_DEMO_VIDEOS[product.id]?.[lang];
+  const demoVideosHtml = videoPack
+    ? `
+                <div style="margin-top: 28px; padding-top: 24px; border-top: 1px solid #e2e8f0;">
+                    <div style="display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px; margin-bottom: 14px;">
+                        <h3 class="sol-panel-title" style="margin: 0;">${escapeHtml(videoPack.heading)}</h3>
+                        <a href="${escapeHtml(videoPack.playlistUrl)}" target="_blank" rel="noopener noreferrer" style="font-size: 13.5px; font-weight: 700; color: #0e7490; text-decoration: none;">${escapeHtml(videoPack.playlistLabel)} &#8599;</a>
+                    </div>
+                    <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 18px;">
+                        ${videoPack.videos
+                          .map(
+                            (v) => `
+                        <div style="background: #ffffff; border: 1px solid #e2e8f0; border-radius: 12px; overflow: hidden;">
+                            <button type="button" class="eta-yt-facade" data-yt-id="${escapeHtml(v.id)}" aria-label="${escapeHtml(v.aria)}" style="position: relative; width: 100%; aspect-ratio: 16 / 9; border: 0; padding: 0; background: #040b0d; cursor: pointer; display: block; overflow: hidden;">
+                                <img src="https://i.ytimg.com/vi/${escapeHtml(v.id)}/hqdefault.jpg" alt="${escapeHtml(v.alt)}" loading="lazy" style="width: 100%; height: 100%; object-fit: cover; display: block;">
+                                <span aria-hidden="true" style="position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%); width: 52px; height: 38px; border-radius: 9px; background: rgba(15,23,42,0.88); border: 1.5px solid #34d399; color: #34d399; font-size: 17px; display: inline-flex; align-items: center; justify-content: center;">&#9654;</span>
+                            </button>
+                            <div style="padding: 12px 14px;">
+                                <strong style="display: block; font-size: 14.5px; color: #0f172a; margin-bottom: 4px;">${escapeHtml(v.title)}</strong>
+                                <a href="https://youtu.be/${escapeHtml(v.id)}" target="_blank" rel="noopener noreferrer" style="font-size: 13px; color: #0e7490;">${escapeHtml(videoPack.watchLabel)} &#8599;</a>
+                            </div>
+                        </div>`,
+                          )
+                          .join('')}
+                    </div>
+                    <script>
+                        document.querySelectorAll('.eta-yt-facade').forEach(function (btn) {
+                            btn.addEventListener('click', function () {
+                                var id = btn.getAttribute('data-yt-id');
+                                if (!id || btn.querySelector('iframe')) return;
+                                var iframe = document.createElement('iframe');
+                                iframe.src = 'https://www.youtube-nocookie.com/embed/' + encodeURIComponent(id) + '?autoplay=1&rel=0';
+                                iframe.title = btn.getAttribute('aria-label') || 'Empasy Demo Video';
+                                iframe.allow = 'accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share';
+                                iframe.allowFullscreen = true;
+                                iframe.style.cssText = 'position:absolute;inset:0;width:100%;height:100%;border:0;';
+                                btn.innerHTML = '';
+                                btn.appendChild(iframe);
+                            });
+                        });
+                    </script>
+                </div>`
+    : '';
+
   const guidePack = PRODUCT_INSIGHT_GUIDES[product.id]?.[lang];
   const insightGuidesHtml = guidePack
     ? `
@@ -848,7 +1089,7 @@ ${escapeJsonLd(faqJsonLd)}
                     <div class="sol-demo-panel">
                         <h3 class="sol-panel-title">${escapeHtml(ui.step2Title)}</h3>${primaryAccHtml}${secondaryAccHtml}
                     </div>
-                </div>${quickTryHtml}
+                </div>${quickTryHtml}${demoVideosHtml}
             </div>
         </section>
 

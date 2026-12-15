@@ -3,8 +3,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>SyncVerse — Manage planning, development, review, and approval in one workspace | Empasy</title>
-    <meta name="description" content="Bring requirement tracking, task dispatch, quality checks, and staged human approvals together so your team keeps operations transparent from start to finish.">
+    <title>SyncVerse — Govern 5-Stage Design, 15+ Coding AIs, and Segregated Approvals in One Hub | Empasy</title>
+    <meta name="description" content="Unify 5-stage Specification Studio with auto-synced Word/Excel deliverables, vendor-free switching across 15+ sandboxed coding AIs, AI DBA zero-downtime DB checks, author self-approval blocking, and snapshot rollback.">
     <meta name="author" content="Empasy Inc.">
     <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
     <link rel="canonical" href="https://empasy.io/en/solutions/sync-verse.html">
@@ -15,13 +15,13 @@
     <meta property="og:type" content="website">
     <meta property="og:site_name" content="Empasy">
     <meta property="og:locale" content="en_US">
-    <meta property="og:title" content="SyncVerse — Manage planning, development, review, and approval in one workspace | Empasy">
-    <meta property="og:description" content="Bring requirement tracking, task dispatch, quality checks, and staged human approvals together so your team keeps operations transparent from start to finish.">
+    <meta property="og:title" content="SyncVerse — Govern 5-Stage Design, 15+ Coding AIs, and Segregated Approvals in One Hub | Empasy">
+    <meta property="og:description" content="Unify 5-stage Specification Studio with auto-synced Word/Excel deliverables, vendor-free switching across 15+ sandboxed coding AIs, AI DBA zero-downtime DB checks, author self-approval blocking, and snapshot rollback.">
     <meta property="og:url" content="https://empasy.io/en/solutions/sync-verse.html">
     <meta property="og:image" content="https://empasy.io/images/screenshots/sync-verse/screen_01.png">
     <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="SyncVerse — Manage planning, development, review, and approval in one workspace | Empasy">
-    <meta name="twitter:description" content="Bring requirement tracking, task dispatch, quality checks, and staged human approvals together so your team keeps operations transparent from start to finish.">
+    <meta name="twitter:title" content="SyncVerse — Govern 5-Stage Design, 15+ Coding AIs, and Segregated Approvals in One Hub | Empasy">
+    <meta name="twitter:description" content="Unify 5-stage Specification Studio with auto-synced Word/Excel deliverables, vendor-free switching across 15+ sandboxed coding AIs, AI DBA zero-downtime DB checks, author self-approval blocking, and snapshot rollback.">
     <meta name="twitter:image" content="https://empasy.io/images/screenshots/sync-verse/screen_01.png">
     <link rel="icon" href="/favicon.ico" type="image/x-icon">
     <link rel="stylesheet" as="style" crossorigin href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable.min.css">
@@ -30,14 +30,35 @@
 {
   "@context": "https://schema.org",
   "@type": "SoftwareApplication",
+  "@id": "https://empasy.io/en/solutions/sync-verse.html#software",
   "name": "SyncVerse",
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://empasy.io/en/solutions/sync-verse.html"
+  },
+  "softwareHelp": {
+    "@type": "CreativeWork",
+    "name": "SyncVerse Documentation",
+    "url": "https://doc.empasy.com/en/syncverse/"
+  },
+  "sameAs": [
+    "https://github.com/DramaticCollaboration/",
+    "https://www.youtube.com/@empasy"
+  ],
   "applicationCategory": "BusinessApplication",
   "operatingSystem": "Web",
   "url": "https://empasy.io/en/solutions/sync-verse.html",
   "image": "https://empasy.io/images/screenshots/sync-verse/screen_01.png",
-  "description": "Bring requirement tracking, task dispatch, quality checks, and staged human approvals together so your team keeps operations transparent from start to finish.",
+  "description": "Unify 5-stage Specification Studio with auto-synced Word/Excel deliverables, vendor-free switching across 15+ sandboxed coding AIs, AI DBA zero-downtime DB checks, author self-approval blocking, and snapshot rollback.",
   "provider": {
     "@type": "Organization",
+    "@id": "https://empasy.io/#organization",
+    "name": "Empasy Inc.",
+    "url": "https://empasy.io/"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "@id": "https://empasy.io/#organization",
     "name": "Empasy Inc.",
     "url": "https://empasy.io/"
   },
@@ -48,6 +69,7 @@
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
+  "@id": "https://empasy.io/en/solutions/sync-verse.html#breadcrumb",
   "itemListElement": [
     {
       "@type": "ListItem",
@@ -74,29 +96,30 @@
 {
   "@context": "https://schema.org",
   "@type": "FAQPage",
+  "@id": "https://empasy.io/en/solutions/sync-verse.html#faq",
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Can we adopt SyncVerse standalone without other Empasy products?",
+      "name": "Does SyncVerse complement teams already using Claude Code or Cursor?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes. You can adopt SyncVerse alone for work intake and staged approval governance, then connect modules like SyncETA or SyncBoot whenever needed."
+        "text": "Yes. SyncVerse is designed as a complement, not a lock-in replacement. Teams new to AI connect commercial or local LLMs directly (Path A), while teams already using coding agents integrate via MCP/A2A for independent QA, AI DBA checks, and segregated approval gates (Path B)."
       }
     },
     {
       "@type": "Question",
-      "name": "Are critical system changes applied automatically without human review?",
+      "name": "Can the person who wrote a change approve and push it to production alone?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "No. Production releases and sensitive structural changes require explicit review and approval from authorized reviewers, and can be halted immediately if any anomaly is found."
+        "text": "No. System-enforced Segregation of Duties blocks author self-approval, requires role-based diff review, and captures snapshots for immediate rollback."
       }
     },
     {
       "@type": "Question",
-      "name": "Can SyncVerse run in air-gapped or private enterprise networks?",
+      "name": "Are on-premise deployment and Source Code Escrow supported?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes. Alongside cloud deployment, SyncVerse supports on-premises installation directly on your internal servers."
+        "text": "Yes. SyncVerse Suite offers Standard (subscription), Professional (perpetual + annual MA), and Enterprise (air-gapped + A2A + Source Code Escrow) editions, with paid PoC fees 100% credited upon contract."
       }
     }
   ]
@@ -119,8 +142,8 @@
 
                 <div class="sol-hero-copy">
                     <p class="sol-eyebrow">SyncVerse Suite Core · Unified Collaboration &amp; Approval</p>
-                    <h1 class="sol-title">Manage planning, development, review, and approval in one workspace</h1>
-                    <p class="sol-subtitle">Bring requirement tracking, task dispatch, quality checks, and staged human approvals together so your team keeps operations transparent from start to finish.</p>
+                    <h1 class="sol-title">Govern 5-Stage Design, 15+ Coding AIs, and Segregated Approvals in One Hub</h1>
+                    <p class="sol-subtitle">Unify 5-stage Specification Studio with auto-synced Word/Excel deliverables, vendor-free switching across 15+ sandboxed coding AIs, AI DBA zero-downtime DB checks, author self-approval blocking, and snapshot rollback.</p>
 
                     <div class="sol-actions">
                         <a href="#demo" class="btn btn-primary">Try Live Demo</a>
@@ -141,7 +164,7 @@
                         <div class="sol-context-current">
                             <span class="sol-context-kicker">Suite Position</span>
                             <strong class="sol-context-name">SyncVerse</strong>
-                            <span class="sol-context-role">Collaboration &amp; Approvals</span>
+                            <span class="sol-context-role">5-Stage Spec · 15+ Coding AIs · Approval</span>
                         </div>
                         <div class="sol-context-links">
                             <span class="sol-context-rel-label">Connects with</span>
@@ -160,11 +183,11 @@
                         <div class="sol-mini-grid cols-6">
                             <a href="/en/solutions/sync-verse.html" class="sol-mini-node is-current" aria-current="page">
                                 <span class="sol-mini-name">SyncVerse</span>
-                                <span class="sol-mini-role">Central Hub</span>
+                                <span class="sol-mini-role">AI Dev Hub</span>
                             </a>
                             <a href="/en/solutions/sync-eta.html" class="sol-mini-node is-related">
                                 <span class="sol-mini-name">SyncETA</span>
-                                <span class="sol-mini-role">UI Testing</span>
+                                <span class="sol-mini-role">Patented QA</span>
                             </a>
                             <a href="/en/solutions/sync-llm.html" class="sol-mini-node is-related">
                                 <span class="sol-mini-name">SyncLLM</span>
@@ -176,11 +199,11 @@
                             </a>
                             <a href="/en/solutions/sync-boot.html" class="sol-mini-node is-related">
                                 <span class="sol-mini-name">SyncBoot</span>
-                                <span class="sol-mini-role">Shared Core</span>
+                                <span class="sol-mini-role">Core Foundation</span>
                             </a>
                             <a href="/en/solutions/sync-cms.html" class="sol-mini-node is-related">
                                 <span class="sol-mini-name">SyncCMS</span>
-                                <span class="sol-mini-role">Content CMS</span>
+                                <span class="sol-mini-role">Content Hub</span>
                             </a>
                         </div>
                         <div class="sol-mini-bus">Shared Sign-In · RBAC · Approvals · REST / MCP</div>
@@ -188,26 +211,26 @@
                         <div class="sol-mini-grid cols-5">
                             <a href="/en/solutions/sync-insight.html" class="sol-mini-node is-related">
                                 <span class="sol-mini-name">SyncInsight</span>
-                                <span class="sol-mini-role">Data Query</span>
+                                <span class="sol-mini-role">NL Analytics</span>
                             </a>
                             <a href="/en/solutions/sync-crawl.html" class="sol-mini-node is-related">
                                 <span class="sol-mini-name">SyncCrawl</span>
-                                <span class="sol-mini-role">Web Crawl</span>
+                                <span class="sol-mini-role">Web Capture</span>
                             </a>
                             <a href="/en/solutions/sync-watch.html" class="sol-mini-node is-related">
                                 <span class="sol-mini-name">SyncWatch</span>
-                                <span class="sol-mini-role">Vuln Alerts</span>
+                                <span class="sol-mini-role">Threat Watch</span>
                             </a>
                             <a href="/en/solutions/sync-shop.html" class="sol-mini-node is-related">
                                 <span class="sol-mini-name">SyncShop</span>
-                                <span class="sol-mini-role">Store Ops</span>
+                                <span class="sol-mini-role">MSA Commerce</span>
                             </a>
                             <a href="/en/solutions/sync-ops.html" class="sol-mini-node is-related">
                                 <span class="sol-mini-name">SyncOps</span>
-                                <span class="sol-mini-role">Project P&amp;L</span>
+                                <span class="sol-mini-role">SI ERP</span>
                             </a>
                         </div>
-                        <div class="sol-mini-foundation">SyncBoot Shared Foundation</div>
+                        <div class="sol-mini-foundation">SyncBoot Shared Foundation · Developer Kit SyncSDK (doc.empasy.com/sdk/)</div>
                     </div>
                 </div>
 
@@ -292,7 +315,7 @@
                 <div class="ed-head">
                     <p class="ed-kicker">Workflow Impact</p>
                     <h2 class="ed-title">How does it improve on traditional workflows?</h2>
-                    <p class="ed-desc">Consolidate tasks scattered across messengers, documents, and separate deployment tools in SyncVerse, ensuring critical changes go live only after accountable human review.</p>
+                    <p class="ed-desc">Govern the entire software lifecycle in one workspace: 5-stage Specification Studio with auto-synced Word/Excel deliverables, sandboxed vendor-free switching across 15+ coding AIs, AI DBA zero-downtime schema checks, author self-approval blocking (SoD), and snapshot rollback.</p>
                 </div>
 
                 <div class="sol-compare-grid">
@@ -319,15 +342,15 @@
                         <ul>
                             <li>
                                 <span class="sol-compare-mark is-plus" aria-hidden="true">&#10003;</span>
-                                <span>Track requirements, task execution, quality verification, and approval history sequentially in one workspace.</span>
+                                <span>Structure requirements, UI, schema, API, and QA criteria in a 5-stage Spec Studio while keeping official Word/Excel project deliverables automatically up to date.</span>
                             </li>
                             <li>
                                 <span class="sol-compare-mark is-plus" aria-hidden="true">&#10003;</span>
-                                <span>Reviewers compare before/after diffs before approving critical changes and can restore previous versions whenever needed.</span>
+                                <span>Swap freely across 15+ commercial or local coding AIs inside isolated sandboxes, while AI DBA verifies zero-downtime safety before any DB schema change.</span>
                             </li>
                             <li>
                                 <span class="sol-compare-mark is-plus" aria-hidden="true">&#10003;</span>
-                                <span>Connect other Empasy modules as needed to unify cross-department workflows in a single console.</span>
+                                <span>Enforce Segregation of Duties (blocking author self-approval), visual diff review, and instant snapshot rollback—acting as a governance gate even for teams already using coding agents.</span>
                             </li>
                         </ul>
                     </div>
@@ -345,18 +368,18 @@
                 <div class="sol-features-grid">
                     <article class="sol-feature-card">
                         <span class="sol-feature-no">01</span>
-                        <h3>Unified Enterprise Operations Dashboard</h3>
-                        <p>Monitor active tasks, pending approvals, and connected module health on one screen to identify bottlenecks quickly.</p>
+                        <h3>5-Stage Spec Studio &amp; Auto-Synced Deliverables</h3>
+                        <p>Break requests down across 5 structured design stages and automatically keep Word and Excel engineering deliverables aligned with every approved change.</p>
                     </article>
                     <article class="sol-feature-card">
                         <span class="sol-feature-no">02</span>
-                        <h3>Staged Role-Based Approval &amp; Audit Trail</h3>
-                        <p>Planners, engineers, security leads, and operators inspect before/after diffs by role to approve or reject changes with full traceability.</p>
+                        <h3>15+ Isolated Coding AIs &amp; AI DBA Checks</h3>
+                        <p>Run Claude, Codex, Gemini, or local LLMs in isolated sandboxes with zero vendor lock-in, and let AI DBA verify table locks and migration impact before release.</p>
                     </article>
                     <article class="sol-feature-card">
                         <span class="sol-feature-no">03</span>
-                        <h3>Integrated Planning &amp; Quality Checks</h3>
-                        <p>Review requirement specs alongside test results and site quality diagnostics together to eliminate pre-release omissions.</p>
+                        <h3>Segregated Approval, Snapshot Rollback &amp; QA Gate</h3>
+                        <p>Block author self-approval at the system level, inspect diffs before production release, roll back via snapshots, and connect via MCP/A2A as an independent QA and approval gate.</p>
                     </article>
                 </div>
 
@@ -575,6 +598,41 @@
                         </div>
                     </div>
                 </div>
+                <div style="margin-top: 28px; padding-top: 24px; border-top: 1px solid #e2e8f0;">
+                    <div style="display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px; margin-bottom: 14px;">
+                        <h3 class="sol-panel-title" style="margin: 0;">3. Official Overview Video (YouTube)</h3>
+                        <a href="https://www.youtube.com/@empasy/playlists" target="_blank" rel="noopener noreferrer" style="font-size: 13.5px; font-weight: 700; color: #0e7490; text-decoration: none;">View Official YouTube Channel &#8599;</a>
+                    </div>
+                    <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 18px;">
+                        
+                        <div style="background: #ffffff; border: 1px solid #e2e8f0; border-radius: 12px; overflow: hidden;">
+                            <button type="button" class="eta-yt-facade" data-yt-id="sqdVneD7XAk" aria-label="Play SyncVerse Official English Overview" style="position: relative; width: 100%; aspect-ratio: 16 / 9; border: 0; padding: 0; background: #040b0d; cursor: pointer; display: block; overflow: hidden;">
+                                <img src="https://i.ytimg.com/vi/sqdVneD7XAk/hqdefault.jpg" alt="SyncVerse Official Overview Video" loading="lazy" style="width: 100%; height: 100%; object-fit: cover; display: block;">
+                                <span aria-hidden="true" style="position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%); width: 52px; height: 38px; border-radius: 9px; background: rgba(15,23,42,0.88); border: 1.5px solid #34d399; color: #34d399; font-size: 17px; display: inline-flex; align-items: center; justify-content: center;">&#9654;</span>
+                            </button>
+                            <div style="padding: 12px 14px;">
+                                <strong style="display: block; font-size: 14.5px; color: #0f172a; margin-bottom: 4px;">SyncVerse Overview — 5-Stage Spec Studio, 15+ Coding AIs &amp; Governance</strong>
+                                <a href="https://youtu.be/sqdVneD7XAk" target="_blank" rel="noopener noreferrer" style="font-size: 13px; color: #0e7490;">Watch on YouTube &#8599;</a>
+                            </div>
+                        </div>
+                    </div>
+                    <script>
+                        document.querySelectorAll('.eta-yt-facade').forEach(function (btn) {
+                            btn.addEventListener('click', function () {
+                                var id = btn.getAttribute('data-yt-id');
+                                if (!id || btn.querySelector('iframe')) return;
+                                var iframe = document.createElement('iframe');
+                                iframe.src = 'https://www.youtube-nocookie.com/embed/' + encodeURIComponent(id) + '?autoplay=1&rel=0';
+                                iframe.title = btn.getAttribute('aria-label') || 'Empasy Demo Video';
+                                iframe.allow = 'accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share';
+                                iframe.allowFullscreen = true;
+                                iframe.style.cssText = 'position:absolute;inset:0;width:100%;height:100%;border:0;';
+                                btn.innerHTML = '';
+                                btn.appendChild(iframe);
+                            });
+                        });
+                    </script>
+                </div>
             </div>
         </section>
 
@@ -606,20 +664,20 @@
                     <div class="sol-faq-list">
                     <div class="faq-item">
                         <details open>
-                            <summary>Can we adopt SyncVerse standalone without other Empasy products?</summary>
-                            <div class="faq-answer">Yes. You can adopt SyncVerse alone for work intake and staged approval governance, then connect modules like SyncETA or SyncBoot whenever needed.</div>
+                            <summary>Does SyncVerse complement teams already using Claude Code or Cursor?</summary>
+                            <div class="faq-answer">Yes. SyncVerse is designed as a complement, not a lock-in replacement. Teams new to AI connect commercial or local LLMs directly (Path A), while teams already using coding agents integrate via MCP/A2A for independent QA, AI DBA checks, and segregated approval gates (Path B).</div>
                         </details>
                     </div>
                     <div class="faq-item">
                         <details>
-                            <summary>Are critical system changes applied automatically without human review?</summary>
-                            <div class="faq-answer">No. Production releases and sensitive structural changes require explicit review and approval from authorized reviewers, and can be halted immediately if any anomaly is found.</div>
+                            <summary>Can the person who wrote a change approve and push it to production alone?</summary>
+                            <div class="faq-answer">No. System-enforced Segregation of Duties blocks author self-approval, requires role-based diff review, and captures snapshots for immediate rollback.</div>
                         </details>
                     </div>
                     <div class="faq-item">
                         <details>
-                            <summary>Can SyncVerse run in air-gapped or private enterprise networks?</summary>
-                            <div class="faq-answer">Yes. Alongside cloud deployment, SyncVerse supports on-premises installation directly on your internal servers.</div>
+                            <summary>Are on-premise deployment and Source Code Escrow supported?</summary>
+                            <div class="faq-answer">Yes. SyncVerse Suite offers Standard (subscription), Professional (perpetual + annual MA), and Enterprise (air-gapped + A2A + Source Code Escrow) editions, with paid PoC fees 100% credited upon contract.</div>
                         </details>
                     </div>
                     </div>

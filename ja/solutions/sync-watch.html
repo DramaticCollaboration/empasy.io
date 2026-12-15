@@ -3,8 +3,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>SyncWatch — 新たに公開されるセキュリティ脆弱性情報を収集し点検ルールへ整理 | Empasy</title>
-    <meta name="description" content="国内外の公式セキュリティ警報や脆弱性情報を一元収集・分類し、事前点検と外部連携防御に必要なルールへ整理して対応速度を高めます。">
+    <title>SyncWatch — 国内外・オフライン脅威フィード → SBOM精密照合 → AI・API・コード3方向防御 | Empasy</title>
+    <meta name="description" content="KISA・NVD・CISAと閉域網オフライン配布を社内SBOMと精密照合し、SyncLLM・SyncAPIM・SyncVerseの3方向防御ルールへ自動変換。サンプル検証・2名電子署名配布・4段階局所隔離で安全運用します。">
     <meta name="author" content="株式会社エムパシー (Empasy Inc.)">
     <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
     <link rel="canonical" href="https://empasy.io/ja/solutions/sync-watch.html">
@@ -15,13 +15,13 @@
     <meta property="og:type" content="website">
     <meta property="og:site_name" content="Empasy">
     <meta property="og:locale" content="ja_JP">
-    <meta property="og:title" content="SyncWatch — 新たに公開されるセキュリティ脆弱性情報を収集し点検ルールへ整理 | Empasy">
-    <meta property="og:description" content="国内外の公式セキュリティ警報や脆弱性情報を一元収集・分類し、事前点検と外部連携防御に必要なルールへ整理して対応速度を高めます。">
+    <meta property="og:title" content="SyncWatch — 国内外・オフライン脅威フィード → SBOM精密照合 → AI・API・コード3方向防御 | Empasy">
+    <meta property="og:description" content="KISA・NVD・CISAと閉域網オフライン配布を社内SBOMと精密照合し、SyncLLM・SyncAPIM・SyncVerseの3方向防御ルールへ自動変換。サンプル検証・2名電子署名配布・4段階局所隔離で安全運用します。">
     <meta property="og:url" content="https://empasy.io/ja/solutions/sync-watch.html">
     <meta property="og:image" content="https://empasy.io/images/screenshots/sync-watch/screen_01.png">
     <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="SyncWatch — 新たに公開されるセキュリティ脆弱性情報を収集し点検ルールへ整理 | Empasy">
-    <meta name="twitter:description" content="国内外の公式セキュリティ警報や脆弱性情報を一元収集・分類し、事前点検と外部連携防御に必要なルールへ整理して対応速度を高めます。">
+    <meta name="twitter:title" content="SyncWatch — 国内外・オフライン脅威フィード → SBOM精密照合 → AI・API・コード3方向防御 | Empasy">
+    <meta name="twitter:description" content="KISA・NVD・CISAと閉域網オフライン配布を社内SBOMと精密照合し、SyncLLM・SyncAPIM・SyncVerseの3方向防御ルールへ自動変換。サンプル検証・2名電子署名配布・4段階局所隔離で安全運用します。">
     <meta name="twitter:image" content="https://empasy.io/images/screenshots/sync-watch/screen_01.png">
     <link rel="icon" href="/favicon.ico" type="image/x-icon">
     <link rel="stylesheet" as="style" crossorigin href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable.min.css">
@@ -30,14 +30,35 @@
 {
   "@context": "https://schema.org",
   "@type": "SoftwareApplication",
+  "@id": "https://empasy.io/ja/solutions/sync-watch.html#software",
   "name": "SyncWatch",
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://empasy.io/ja/solutions/sync-watch.html"
+  },
+  "softwareHelp": {
+    "@type": "CreativeWork",
+    "name": "SyncWatch Documentation",
+    "url": "https://doc.empasy.com/ja/syncwatch/"
+  },
+  "sameAs": [
+    "https://github.com/DramaticCollaboration/",
+    "https://www.youtube.com/@empasy"
+  ],
   "applicationCategory": "BusinessApplication",
   "operatingSystem": "Web",
   "url": "https://empasy.io/ja/solutions/sync-watch.html",
   "image": "https://empasy.io/images/screenshots/sync-watch/screen_01.png",
-  "description": "国内外の公式セキュリティ警報や脆弱性情報を一元収集・分類し、事前点検と外部連携防御に必要なルールへ整理して対応速度を高めます。",
+  "description": "KISA・NVD・CISAと閉域網オフライン配布を社内SBOMと精密照合し、SyncLLM・SyncAPIM・SyncVerseの3方向防御ルールへ自動変換。サンプル検証・2名電子署名配布・4段階局所隔離で安全運用します。",
   "provider": {
     "@type": "Organization",
+    "@id": "https://empasy.io/#organization",
+    "name": "株式会社エムパシー (Empasy Inc.)",
+    "url": "https://empasy.io/"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "@id": "https://empasy.io/#organization",
     "name": "株式会社エムパシー (Empasy Inc.)",
     "url": "https://empasy.io/"
   },
@@ -48,6 +69,7 @@
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
+  "@id": "https://empasy.io/ja/solutions/sync-watch.html#breadcrumb",
   "itemListElement": [
     {
       "@type": "ListItem",
@@ -74,6 +96,7 @@
 {
   "@context": "https://schema.org",
   "@type": "FAQPage",
+  "@id": "https://empasy.io/ja/solutions/sync-watch.html#faq",
   "mainEntity": [
     {
       "@type": "Question",
@@ -119,8 +142,8 @@
 
                 <div class="sol-hero-copy">
                     <p class="sol-eyebrow">SyncVerse 製品群 セキュリティモジュール · 脆弱性収集・点検ルール管理</p>
-                    <h1 class="sol-title">新たに公開されるセキュリティ脆弱性情報を収集し点検ルールへ整理</h1>
-                    <p class="sol-subtitle">国内外の公式セキュリティ警報や脆弱性情報を一元収集・分類し、事前点検と外部連携防御に必要なルールへ整理して対応速度を高めます。</p>
+                    <h1 class="sol-title">国内外・オフライン脅威フィード → SBOM精密照合 → AI・API・コード3方向防御</h1>
+                    <p class="sol-subtitle">KISA・NVD・CISAと閉域網オフライン配布を社内SBOMと精密照合し、SyncLLM・SyncAPIM・SyncVerseの3方向防御ルールへ自動変換。サンプル検証・2名電子署名配布・4段階局所隔離で安全運用します。</p>
 
                     <div class="sol-actions">
                         <a href="#demo" class="btn btn-primary">無料デモ体験</a>
@@ -141,7 +164,7 @@
                         <div class="sol-context-current">
                             <span class="sol-context-kicker">全体構成での位置</span>
                             <strong class="sol-context-name">SyncWatch</strong>
-                            <span class="sol-context-role">脆弱性情報・ルール</span>
+                            <span class="sol-context-role">SBOM照合 · AI/API/コード3方向防御</span>
                         </div>
                         <div class="sol-context-links">
                             <span class="sol-context-rel-label">主な連携先</span>
@@ -160,19 +183,19 @@
                         <div class="sol-mini-grid cols-6">
                             <a href="/ja/solutions/sync-verse.html" class="sol-mini-node is-related">
                                 <span class="sol-mini-name">SyncVerse</span>
-                                <span class="sol-mini-role">連携ハブ</span>
+                                <span class="sol-mini-role">AI開発ハブ</span>
                             </a>
                             <a href="/ja/solutions/sync-eta.html" class="sol-mini-node">
                                 <span class="sol-mini-name">SyncETA</span>
-                                <span class="sol-mini-role">画面テスト</span>
+                                <span class="sol-mini-role">特許自動QA</span>
                             </a>
                             <a href="/ja/solutions/sync-llm.html" class="sol-mini-node">
                                 <span class="sol-mini-name">SyncLLM</span>
-                                <span class="sol-mini-role">AI管理</span>
+                                <span class="sol-mini-role">AIゲートウェイ</span>
                             </a>
                             <a href="/ja/solutions/sync-apim.html" class="sol-mini-node is-related">
                                 <span class="sol-mini-name">SyncAPIM</span>
-                                <span class="sol-mini-role">API保護</span>
+                                <span class="sol-mini-role">APIセキュリティ</span>
                             </a>
                             <a href="/ja/solutions/sync-boot.html" class="sol-mini-node">
                                 <span class="sol-mini-name">SyncBoot</span>
@@ -180,7 +203,7 @@
                             </a>
                             <a href="/ja/solutions/sync-cms.html" class="sol-mini-node">
                                 <span class="sol-mini-name">SyncCMS</span>
-                                <span class="sol-mini-role">CMS</span>
+                                <span class="sol-mini-role">CMS運用</span>
                             </a>
                         </div>
                         <div class="sol-mini-bus">共通ログイン · 権限 · 承認履歴 · 標準 REST/MCP 連携</div>
@@ -188,7 +211,7 @@
                         <div class="sol-mini-grid cols-5">
                             <a href="/ja/solutions/sync-insight.html" class="sol-mini-node">
                                 <span class="sol-mini-name">SyncInsight</span>
-                                <span class="sol-mini-role">データ質問</span>
+                                <span class="sol-mini-role">データ分析</span>
                             </a>
                             <a href="/ja/solutions/sync-crawl.html" class="sol-mini-node">
                                 <span class="sol-mini-name">SyncCrawl</span>
@@ -196,18 +219,18 @@
                             </a>
                             <a href="/ja/solutions/sync-watch.html" class="sol-mini-node is-current" aria-current="page">
                                 <span class="sol-mini-name">SyncWatch</span>
-                                <span class="sol-mini-role">脆弱性管理</span>
+                                <span class="sol-mini-role">脆弱性防御</span>
                             </a>
                             <a href="/ja/solutions/sync-shop.html" class="sol-mini-node">
                                 <span class="sol-mini-name">SyncShop</span>
-                                <span class="sol-mini-role">EC運営</span>
+                                <span class="sol-mini-role">MSA自社EC</span>
                             </a>
                             <a href="/ja/solutions/sync-ops.html" class="sol-mini-node">
                                 <span class="sol-mini-name">SyncOps</span>
-                                <span class="sol-mini-role">案件損益</span>
+                                <span class="sol-mini-role">SI経営ERP</span>
                             </a>
                         </div>
-                        <div class="sol-mini-foundation">SyncBoot 共通業務基盤</div>
+                        <div class="sol-mini-foundation">SyncBoot 共通業務基盤 · 開発キット SyncSDK (doc.empasy.com/sdk/)</div>
                     </div>
                 </div>
 
@@ -292,7 +315,7 @@
                 <div class="ed-head">
                     <p class="ed-kicker">業務の変化</p>
                     <h2 class="ed-title">従来の業務方式と何が違いますか？</h2>
-                    <p class="ed-desc">複数サイトに日々公開されるセキュリティ勧告を担当者が手作業で収集・整理していた手間を減らし、点検・反映の監査履歴を体系的に残します。</p>
+                    <p class="ed-desc">KISA・NVD・CISAなどの公式フィードと閉域網オフライン配布を収集して社内SBOMと精密照合し、AI（SyncLLM）・API（SyncAPIM）・コード（SyncVerse）の3方向防御ルールへ自動変換。サンプル検証→2名承認・電子署名配布→4段階局所隔離まで一貫統制します。</p>
                 </div>
 
                 <div class="sol-compare-grid">
@@ -319,15 +342,15 @@
                         <ul>
                             <li>
                                 <span class="sol-compare-mark is-plus" aria-hidden="true">&#10003;</span>
-                                <span>主要な国内外公式セキュリティ警報を一画面に集約し、重要度と影響範囲をわかりやすく提示します。</span>
+                                <span>国内外の公式脆弱性フィードと閉域網オフラインバンドルを統合収集し、社内SBOMと精密照合して本当に影響がある資産のみ抽出します。</span>
                             </li>
                             <li>
                                 <span class="sol-compare-mark is-plus" aria-hidden="true">&#10003;</span>
-                                <span>確認済みの脆弱性は事前点検ルールと外部連携防御ルールに分けて安全に管理・適用できます。</span>
+                                <span>検知した脅威をAIゲートウェイ（SyncLLM）、API防御（SyncAPIM）、コード点検（SyncVerse）の3方向ルールへ自動変換します。</span>
                             </li>
                             <li>
                                 <span class="sol-compare-mark is-plus" aria-hidden="true">&#10003;</span>
-                                <span>収集からルール確認、反映、措置完了まで全過程を履歴化しセキュリティ監査に活用できます。</span>
+                                <span>攻撃・正常サンプルの事前検証と2名承認・電子署名を経て配布し、異常時は4段階の局所隔離で正常サービスへの波及を防ぎます。</span>
                             </li>
                         </ul>
                     </div>
@@ -345,18 +368,18 @@
                 <div class="sol-features-grid">
                     <article class="sol-feature-card">
                         <span class="sol-feature-no">01</span>
-                        <h3>国内外公式セキュリティ警報の統合収集</h3>
-                        <p>公式セキュリティ警報チャネルから脆弱性情報を定期収集し、重複を整理して危険度別に分類します。</p>
+                        <h3>国内外・オフラインフィード ＆ 社内SBOM精密照合</h3>
+                        <p>KISA・NVD・CISAや閉域網向けオフライン脆弱性情報を収集し、社内SBOMと突き合わせて実質的な影響度順に分類します。</p>
                     </article>
                     <article class="sol-feature-card">
                         <span class="sol-feature-no">02</span>
-                        <h3>事前点検およびリアルタイム防御ルール管理</h3>
-                        <p>収集した脆弱性をもとに、開発段階の事前点検ルールと運用段階の外部連携防御ルールを分けて管理します。</p>
+                        <h3>AI · API · コード 3方向防御ルールの自動変換</h3>
+                        <p>1件の脆弱性情報からSyncLLMフィルタ、SyncAPIM仮想パッチ、SyncVerseコード検査ルールを3方向同時に生成します。</p>
                     </article>
                     <article class="sol-feature-card">
                         <span class="sol-feature-no">03</span>
-                        <h3>事前検証後の反映と対応履歴追跡</h3>
-                        <p>誤検知の有無を事前確認した上で連携システムへ反映し、対応結果を監査証跡として保管します。</p>
+                        <h3>サンプル検証 → 2名電子署名配布 → 4段階局所隔離</h3>
+                        <p>攻撃・正常サンプル検証済みのルールのみ2名承認と電子署名で適用し、誤動作兆候があれば4段階局所隔離で安全に制御します。</p>
                     </article>
                 </div>
 

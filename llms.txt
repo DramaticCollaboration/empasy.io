@@ -1,77 +1,67 @@
 # Empasy Inc. (주식회사 엠파시) — Integrated Enterprise Software SyncVerse Suite (SyncVerse 제품군)
 
-> Empasy builds SyncVerse Suite—11 modular enterprise software capabilities connecting collaboration & approvals, automated QA, AI governance, API security, internal systems, multilingual web, and data analytics on one shared foundation. Organizations validate one urgent workflow via a 1-2 week pilot and expand under human approval controls.
+> Empasy builds SyncVerse Suite—11 modular enterprise software capabilities (6 Core Solutions + 5 Domain Extensions) plus the SyncSDK Developer Kit, connecting AI SDLC orchestration, patented web & real-device QA, 0%-fee AI governance, zero-code-change API security, enterprise backoffice, multilingual CMS, and data analytics on one shared foundation.
 
-## Enterprise & Institutional Track Record (By Industry, Client & Project Names Withheld Under NDA)
-- **Global & EdTech Test Automation**: Large-scale global enterprise multi-locale web test automation and major Korean edutech regression test automation.
-- **Enterprise Manufacturing & Corporate IT**: Enterprise web, backoffice, and IT platform engineering across leading Korean electronics, chemicals, automotive, and IT conglomerate divisions.
-- **Mobility & Information Security**: Mobility cybersecurity telemetry monitoring and enterprise information security integration monitoring collaborations.
-- **Public & Education Data Platforms**: Large-scale public education data platform engineering and operational collaborations.
+## Verified Credentials & Field Proof (Client & Project Names Withheld Under NDA)
+- **Registered Patent**: Korean Registered Patent No. `10-2979038` (registered June 12, 2026; inventor CEO Byungmoon Oh) powering `SyncETA`'s web action recording, replay, and self-healing QA engine.
+- **Leadership & Organization**: 27-year Chief Architect CEO Byungmoon Oh (since 1999) leading 3 dedicated in-house R&D engineering teams and an official Corporate R&D Center (기업부설연구소).
+- **Venture Certification**: Certified Innovative Growth Venture Enterprise (`제20261111030084호`, valid 2026-11-11 ~ 2029-11-10, Business Reg. `547-81-03408`).
+- **Direct Corporate Field Proof**:
+  - Global Electronics & Commerce: Automated multilingual quality audits across **7,000+ URLs** (`SyncETA`).
+  - Leading Korean EdTech: Recurring pre-release no-code E2E QA automation (`SyncETA`).
+  - Global K-Beauty Enterprise: Production enterprise AI agent workflow deployment (`SyncVerse`).
+  - Major Manufacturing & Materials Group: Automated market/technical web collection & cleansing pipeline (`SyncCrawl`).
+- **27-Year Chief Architect Heritage**: Enterprise system modernization for major manufacturing, mobility, and IT groups; real-time high-volume security & vehicle telemetry monitoring; large-scale public education knowledge platforms.
 
-## Who Uses Empasy & What Problems We Solve
-Rather than asking non-IT executives and business teams to navigate a catalog of technical tools, Empasy organizes capabilities around 4 practical business goals:
+## Commercial Editions, Paid PoC Credit & Partner Co-Sell
+- **Coding Agent Complement (Path A / Path B)**: Organizations new to AI connect local or commercial LLMs directly (Path A), while teams already using coding agents (Claude Code, Codex, Cursor, etc.) integrate via MCP/A2A as an independent QA, AI DBA, and segregated approval gate (Path B).
+- **Paid PoC 100% Credited**: 2–4 week real-environment Paid PoC with 100% of PoC fees credited toward the production contract.
+- **3 Editions & SLAs**:
+  - **Standard**: Monthly/annual cloud subscription · Standard support (24h SLA).
+  - **Professional**: On-premise perpetual license (unlimited executions) · Annual MA 15–22% · Dedicated 4h SLA.
+  - **Enterprise**: Full air-gapped deployment · Multi-agent A2A · Third-party Source Code Escrow · 2h Emergency SLA.
+- **Partner Co-Sell Program**: 24–48h architect presales support, joint proposals/demos, and channel protection for SI, security, and cloud partners (`SyncVerse_Partner_Guide.pdf`).
+- **4-Layer Safeguards**: Author self-approval blocking (SoD), read-only pre-validation, instant snapshot rollback, and global emergency write-stop switch.
 
-1. **Executives & Planning (Data Visibility, AI Cost & Approval Control)**
-   - Query internal operational data in natural language to view tables and charts under read-only safety (`SyncInsight`).
-   - Connect corporate AI tools in one place to enforce departmental budgets, reuse repeated answers, and automatically mask sensitive personal information (`SyncLLM`).
-   - Track requests, reviews, quality summaries, and staged human sign-offs in one transparent screen (`SyncVerse`).
+## Product Directory (6 Core Solutions + 5 Domain Extensions + Developer Kit)
 
-2. **Operations, Quality & IT (AI Test Automation Solution, Self-Healing Web E2E QA & Standard Internal Apps)**
-   - Run domestic enterprise AI test automation solution (`SyncETA` / 씽크이티에이, Desktop v0.0.92, Korean Registered Patent No. 10-2025-0125736) with deterministic Playwright regression replay (zero recurring LLM token cost), DOM + Vision-LLM selector Self-Healing, and Visual Regression detection: natural-language/Excel/click-recorded no-code E2E scenarios, coding agent MCP browser QA integration (Claude Code, Codex, Cursor, Antigravity), broken-link and design-defect audits across viewports (with Korean virtual security keypad/cookie banner bypass and explicit `[Needs Review]` triage), Bug Kanban `[Check now]` re-verification, and on-premise / air-gapped deployment with Korean engineering support.
-   - Launch or modernize internal management systems faster using ready-made sign-in, organization-linked menu/button permissions, electronic approvals, and audit trails (`SyncBoot`).
-
-3. **Marketing & Commerce (Multilingual Websites & Pricing Safeguards)**
-   - Draft, review, inspect for search/accessibility/ad-compliance, and publish across multiple brand and regional websites from a single console (`SyncCMS`).
-   - Protect minimum product margins during bulk promotions and keep instant price rollback snapshots (`SyncShop`).
-
-4. **Project Operations (PMO) & Security Governance**
-   - Compare contracted project value against real staffing costs while tracking surety bond expiries, statutory payment deadlines, and R&D records (`SyncOps`).
-   - Discover undocumented system connections, block abnormal requests, mask response PII (`SyncAPIM`), aggregate global security advisories (`SyncWatch`), and collect clean public web data reliably (`SyncCrawl`).
-
-## How Organizations Adopt Empasy (Start Small)
-- **Step 1 (1-2 Days)**: Workflow review and selection of 1 priority starting area aligned with company security rules.
-- **Step 2 (1-2 Weeks)**: Tailored pilot evaluation in a staging or isolated corporate server environment to verify real time savings.
-- **Step 3 (Staged Expansion)**: Safe rollout, team onboarding, and optional connection of additional modules sharing the same sign-in and permission foundation.
-- **Safety Guarantees**: Human review before critical changes, automatic pre-change snapshots for instant rollback, and full support for private/air-gapped internal networks.
-
-## Product Directory (6 Core Areas + 5 Modular Extensions)
-
-### 6 Core Areas
-- **Collaboration & Staged Approval Hub (`SyncVerse`)**: https://empasy.io/ko/solutions/sync-verse.html | Docs: https://doc.empasy.com/syncverse/
-- **AI Test Automation Solution & Self-Healing Web QA Platform (`SyncETA` / 씽크이티에이 — 국산 AI 테스트 자동화 솔루션)**: https://empasy.io/ko/solutions/sync-eta.html (EN: https://empasy.io/en/solutions/sync-eta.html | JA: https://empasy.io/ja/solutions/sync-eta.html) | Desktop App (v0.0.92): https://empasy.io/ko/download_eta.html | Live Demo: https://demo.empasy.io/products/sync-eta/ | Brochure PDF (15p): https://empasy.io/downloads/proposals/SyncETA_Proposal.pdf | Docs: https://doc.empasy.com/synceta/ | Patent (KR 10-2025-0125736): https://doc.empasy.com/patents/registered-web-action-recording
+### 6 Core Solutions
+- **`SyncVerse`** (5-Stage Spec Studio, Word/Excel auto-sync, 15+ sandboxed coding AIs, AI DBA zero-downtime checks, SoD approval, snapshot rollback): https://empasy.io/ko/solutions/sync-verse.html | PDF (v2.4): https://empasy.io/downloads/proposals/SyncVerse_Proposal.pdf | Docs: https://doc.empasy.com/syncverse/
+- **`SyncETA`** (씽크이티에이 — Korean Registered Patent No. `10-2979038`, 7,000+ URL proof, Desktop v0.0.92, zero repeat LLM token fee on confirmed regressions, 3-AI majority cross-verification, real Android/iOS Vision AI, URL-tailored quality audits, security keypad adapters, Bug Kanban `[Verify Now]`): https://empasy.io/ko/solutions/sync-eta.html (EN: https://empasy.io/en/solutions/sync-eta.html | JA: https://empasy.io/ja/solutions/sync-eta.html) | Desktop App (v0.0.92): https://empasy.io/ko/download_eta.html | Live Demo: https://demo.empasy.io/products/sync-eta/ | PDF (v2.4, 18p): https://empasy.io/downloads/proposals/SyncETA_Proposal.pdf | Docs: https://doc.empasy.com/synceta/ | Patent: https://doc.empasy.com/patents/registered-web-action-recording
   - AI Test Automation Tools Comparison (2026): https://empasy.io/ko/blog/ai-test-automation-tools-comparison-2026.html
   - Playwright & Selenium Selector Self-Healing Guide: https://empasy.io/ko/blog/playwright-selector-self-healing-vision-llm-guide.html
   - Excel Test Cases to No-Code AI Test Automation Guide: https://empasy.io/ko/blog/excel-testcase-to-nocode-e2e-test-automation.html
   - Real-World Web Test Blockers (Keypad, Cookie, PII, Visual Audit): https://empasy.io/ko/blog/web-test-automation-keypad-cookie-visual-audit.html
   - SyncETA 5-Layer AI Test Automation Architecture: https://empasy.io/ko/blog/synceta-intelligent-regression-testing-pipeline.html
-- **Corporate AI Cost & Privacy Control (`SyncLLM`)**: https://empasy.io/ko/solutions/sync-llm.html | Docs: https://doc.empasy.com/syncllm/
-- **System Integration Visibility & Defense (`SyncAPIM`)**: https://empasy.io/ko/solutions/sync-apim.html | Docs: https://doc.empasy.com/syncapim/
-- **Standard Internal Management System Core (`SyncBoot`)**: https://empasy.io/ko/solutions/sync-boot.html | Docs: https://doc.empasy.com/syncboot/
-- **Unified Multilingual Website Management (`SyncCMS`)**: https://empasy.io/ko/solutions/sync-cms.html | Docs: https://doc.empasy.com/synccms/
+- **`SyncLLM`** (0% AI broker fee direct cost, reversible PII tokenization & response restoration, department budget hard-caps, CPU lightweight security filters / zero extra GPU, AI red-teaming, 2026 AI Basic Act integrity audit ledger): https://empasy.io/ko/solutions/sync-llm.html | PDF (v2.4): https://empasy.io/downloads/proposals/SyncLLM_Proposal.pdf | Docs: https://doc.empasy.com/syncllm/
+- **`SyncAPIM`** (Zero code/TLS cert changes via eBPF/proxy, inter-server traffic topology map by security zone, pre-verified zero-downtime virtual patching, CPU AI anomaly detection / zero GPU, developer portal): https://empasy.io/ko/solutions/sync-apim.html | PDF (v2.4): https://empasy.io/downloads/proposals/SyncAPIM_Proposal.pdf | Docs: https://doc.empasy.com/syncapim/
+- **`SyncBoot`** (50+ enterprise SI kits, zero-redeploy menu/button RBAC & PII encryption, department row-level data isolation, 18+ KPI natural-language executive data portal, AI system ops assistant): https://empasy.io/ko/solutions/sync-boot.html | PDF (v2.4): https://empasy.io/downloads/proposals/SyncBoot_Proposal.pdf | Docs: https://doc.empasy.com/syncboot/
+- **`SyncCMS`** (No-code visual builder & AI widgets, sentence-level AI fact-checking, auto A/B copy testing, SEO & GEO pre-audit, paragraph diff approval & instant rollback, KO/EN/JA glossary translation): https://empasy.io/ko/solutions/sync-cms.html | PDF (v2.4): https://empasy.io/downloads/proposals/SyncCMS_Proposal.pdf | Docs: https://doc.empasy.com/synccms/
 
-### 5 Modular Extensions
-- **Natural-Language Data Query (`SyncInsight`)**: https://empasy.io/ko/solutions/sync-insight.html | Docs: https://doc.empasy.com/syncinsight/
-- **Automated Public Web Data Collection (`SyncCrawl`)**: https://empasy.io/ko/solutions/sync-crawl.html | Docs: https://doc.empasy.com/synccrawl/
-- **Security Advisory & Policy Tracking (`SyncWatch`)**: https://empasy.io/ko/solutions/sync-watch.html | Docs: https://doc.empasy.com/syncwatch/
-- **Commerce Margin & Price Protection (`SyncShop`)**: https://empasy.io/ko/solutions/sync-shop.html | Docs: https://doc.empasy.com/syncshop/
-- **Project Profitability & Deadline Tracking (`SyncOps`)**: https://empasy.io/ko/solutions/sync-ops.html | Docs: https://doc.empasy.com/syncops/
+### 5 Domain Extensions
+- **`SyncInsight`** (Zero-copy HWPX/PDF, large CSV/Parquet & DB cross-analysis, transparent SQL/source proof, read-only & dept ACL isolation, 1-sentence custom analysts, anomaly monitoring): https://empasy.io/ko/solutions/sync-insight.html | PDF (v2.4): https://empasy.io/downloads/proposals/SyncInsight_Proposal.pdf | Docs: https://doc.empasy.com/syncinsight/
+- **`SyncCrawl`** (Learn once with AI -> fixed-cost API crawl with zero repeat AI fee, sample-verified self-healing, failure browser recordings, clean Markdown Web-to-RAG, remote auth handoff): https://empasy.io/ko/solutions/sync-crawl.html | PDF (v2.4): https://empasy.io/downloads/proposals/SyncCrawl_Proposal.pdf | Docs: https://doc.empasy.com/synccrawl/
+- **`SyncWatch`** (KISA/NVD/CISA + offline air-gap feeds, precision SBOM matching, 3-way AI/API/code defense generation, sample validation -> 2-person signed deploy -> 4-stage isolation): https://empasy.io/ko/solutions/sync-watch.html | PDF (v2.4): https://empasy.io/downloads/proposals/SyncWatch_Proposal.pdf | Docs: https://doc.empasy.com/syncwatch/
+- **`SyncShop`** (9-module independent MSA direct commerce, full customer data ownership, minimum-margin guard & price snapshot rollback, Admin MD AI & Customer Shopping AI): https://empasy.io/ko/solutions/sync-shop.html | PDF (v2.4): https://empasy.io/downloads/proposals/SyncShop_Proposal.pdf | Docs: https://doc.empasy.com/syncshop/
+- **`SyncOps`** (Dual-rate real-time project P&L, 90-day cashflow forecasting, AI tax for corp cards/bank-Hometax/VAT, KOSA staffing & bid profiles, 15-day subcontract / 4 surety bonds / e-research-note alerts): https://empasy.io/ko/solutions/sync-ops.html | PDF (v2.4): https://empasy.io/downloads/proposals/SyncOps_Proposal.pdf | Docs: https://doc.empasy.com/syncops/
 
-## Technical Architecture Summary (For IT & Engineering Teams)
-- **Shared Core Stack**: Java 25, Spring Boot 4.0, PostgreSQL 18.6 (`pgvector`), Vue 3, Nuxt 3 SSR, Playwright execution engine.
-- **Deployment Options**: On-premise servers, air-gapped internal networks, and dedicated VPCs (AWS, Azure, GCP).
-- **Local & Multi-Model AI Compatibility**: Compatible with local runtimes (vLLM, Ollama, TGI) and OpenAI-compatible endpoints with standard MCP/A2A integration protocols.
-- **Governance Controls**: Human-in-the-Loop (HITL) approval gates, Org/Role/Menu/Button RBAC, PII masking, emergency stop controls, and full audit trails.
+### Developer Kit (CLI & Integration SDK)
+- **`SyncSDK`** (Official Developer Kit for connecting existing systems, CI/CD, and external coding agents via standard MCP/A2A protocols): Docs: https://doc.empasy.com/sdk/ | PDF (v2.4): https://empasy.io/downloads/proposals/SyncSDK_Proposal.pdf
 
-## Official Resources & Corporate Credentials
-- Website (Solution Finder & Role Guides): https://empasy.io
-- Public Live Demo Portal (No Registration Required): https://demo.empasy.io
-- Official YouTube Channel (Live Demos, Guides & Shorts): https://www.youtube.com/@empasy
-  - 2026 Brand Film (KO 36s): https://youtu.be/5Buk0sSIjn4 | (EN 30s): https://youtu.be/zrTmPgUmKJc | Shorts: https://youtube.com/shorts/9H-geixzK1A
-  - 11-Min Full Suite Live Demo (10 Solutions, Chaptered): https://youtu.be/U0YlaDkJZC8
-  - SyncETA Official Intro & Real Android Finance App Demo: https://youtu.be/hO6iKXdfZQ4 | https://youtu.be/OUdAWIhN960
+## Official Resources, Downloads & Contact
+- Corporate Website: https://empasy.io (KO / EN / JA)
+- Public Live Demo Portal (No Registration): https://demo.empasy.io
 - Engineering Documentation Hub: https://doc.empasy.com
-- Executive Summary Brochure PDF: https://empasy.io/downloads/proposals/SyncSeries_Brochure_v1.0.pdf
-- Master Business Proposal PDF: https://empasy.io/downloads/proposals/SyncSeries_Master_Proposal.pdf
+- Official YouTube Channel: https://www.youtube.com/@empasy
+  - 2026 Brand Film (KO 36s): https://youtu.be/5Buk0sSIjn4 | (EN 30s): https://youtu.be/zrTmPgUmKJc
+  - Full Suite Live Demo (11m, 11 Chapters): https://youtu.be/U0YlaDkJZC8
+  - SyncETA Official Intro & Real Android Finance App 15-Step Demo: https://youtu.be/hO6iKXdfZQ4 | https://youtu.be/OUdAWIhN960
+  - SyncETA Global Explainer (1440p): https://youtu.be/ce03VsADwQM | SyncVerse: https://youtu.be/sqdVneD7XAk | SyncLLM: https://youtu.be/k5frw2xTyxY | SyncAPIM: https://youtu.be/bLu5-VGXpc4
+- Suite At-a-Glance Catalog PDF (2p): https://empasy.io/downloads/proposals/SyncVerse_Catalog.pdf
+- Integrated Adoption Brochure PDF (6p): https://empasy.io/downloads/proposals/SyncSeries_Brochure_v1.0.pdf
+- Corporate Brochure PDF (6p): https://empasy.io/downloads/proposals/SyncVerse_Corporate_Brochure.pdf
+- Partner Co-Sell Guide PDF (4p): https://empasy.io/downloads/proposals/SyncVerse_Partner_Guide.pdf
+- Company Profile PDF (v3.4, 12p): https://empasy.io/downloads/proposals/Empasy_Company_Profile.pdf
+- Master Enterprise Proposal PDF (v2.4, 21p): https://empasy.io/downloads/proposals/SyncSeries_Master_Proposal.pdf
 - Contact: poh@empasy.com | +82-507-1360-8169
-- Venture Enterprise Certification: Innovative Growth Type (혁신성장유형 벤처기업 확인, Cert. No. 20261111030084, Valid 2026-11-11 ~ 2029-11-10, Business Reg. 547-81-03408)
 - Headquarters: 2F #208, 205-27 Gasan digital 1-ro, Geumcheon-gu, Seoul, Republic of Korea

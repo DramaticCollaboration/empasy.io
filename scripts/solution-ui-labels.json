@@ -65,7 +65,7 @@
     "ctxFlagshipHeading": "핵심 업무 6종",
     "ctxExtHeading": "확장 모듈 5종",
     "ctxBusLabel": "공통 로그인 · 권한 · 승인 이력 · 표준 REST/MCP 연동",
-    "ctxFoundationLabel": "SyncBoot 공통 업무 기반"
+    "ctxFoundationLabel": "SyncBoot 공통 업무 기반 · 개발 키트 SyncSDK (doc.empasy.com/sdk/)"
   },
   "en": {
     "htmlLang": "en",
@@ -133,7 +133,7 @@
     "ctxFlagshipHeading": "6 Core Solutions",
     "ctxExtHeading": "5 Domain Modules",
     "ctxBusLabel": "Shared Sign-In · RBAC · Approvals · REST / MCP",
-    "ctxFoundationLabel": "SyncBoot Shared Foundation"
+    "ctxFoundationLabel": "SyncBoot Shared Foundation · Developer Kit SyncSDK (doc.empasy.com/sdk/)"
   },
   "ja": {
     "htmlLang": "ja",
@@ -201,6 +201,6 @@
     "ctxFlagshipHeading": "中核ソリューション 6種",
     "ctxExtHeading": "拡張モジュール 5種",
     "ctxBusLabel": "共通ログイン · 権限 · 承認履歴 · 標準 REST/MCP 連携",
-    "ctxFoundationLabel": "SyncBoot 共通業務基盤"
+    "ctxFoundationLabel": "SyncBoot 共通業務基盤 · 開発キット SyncSDK (doc.empasy.com/sdk/)"
   }
 }
