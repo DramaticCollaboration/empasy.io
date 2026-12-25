@@ -37,11 +37,10 @@ jobs:
 
       - name: Assemble Final Build
         run: |
-          # Copy required static files to dist
+          # Copy required static files to dist (public/llms.txt is copied by Vite)
           cp CNAME dist/ || true
           cp robots.txt dist/ || true
           cp sitemap.xml dist/ || true
-          cp llms.txt dist/ || true
 
       - name: Deploy
         if: github.event_name == 'push' && github.ref == 'refs/heads/main'

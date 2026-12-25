@@ -391,15 +391,149 @@
       }
     }
 
-    // 3. Interactive Solution Finder
+    // 3. Interactive Solution Finder (Dynamic 3-Factor Capability Scoring + Optional SyncVerse Advisor API)
     var finderRoot = document.getElementById('ed-finder-app');
     if (finderRoot && config && config.finder) {
       var finderCfg = config.finder;
       var state = { step: 1, goal: '', audience: '', deploy: '' };
+      var htmlLang = (document.documentElement.lang || 'ko').toLowerCase();
+      var activeLocale = htmlLang.indexOf('en') === 0 ? 'en' : (htmlLang.indexOf('ja') === 0 ? 'ja' : 'ko');
+      var catalogPromise = null;
+      var renderSeq = 0;
 
       var stepPills = finderRoot.querySelectorAll('[data-finder-step-btn]');
       var panes = finderRoot.querySelectorAll('[data-finder-pane]');
       var resetBtn = finderRoot.querySelector('[data-finder-reset]');
+
+      function getAdvisorEndpoint() {
+        var winUrl = (typeof window !== 'undefined' && typeof window.__EMPASY_ADVISOR_API__ === 'string')
+          ? window.__EMPASY_ADVISOR_API__.trim()
+          : '';
+        var envUrl = (import.meta.env && typeof import.meta.env.VITE_ADVISOR_API_URL === 'string')
+          ? import.meta.env.VITE_ADVISOR_API_URL.trim()
+          : '';
+        return winUrl || envUrl || '';
+      }
+
+      function loadCapabilityCatalog() {
+        if (!catalogPromise) {
+          var catalogUrl = finderCfg.catalogUrl || '/data/solution-finder-catalog.json';
+          catalogPromise = fetch(catalogUrl)
+            .then(function (resp) {
+              if (!resp.ok) throw new Error('Catalog HTTP ' + resp.status);
+              return resp.json();
+            })
+            .catch(function (err) {
+              console.warn('Solution Finder catalog load failed:', err);
+              catalogPromise = null;
+              return null;
+            });
+        }
+        return catalogPromise;
+      }
+
+      function formatTemplate(tpl, vars) {
+        return String(tpl || '').replace(/\{(\w+)\}/g, function (_, key) {
+          return Object.prototype.hasOwnProperty.call(vars, key) ? String(vars[key]) : '';
+        });
+      }
+
+      function computeCapabilityScore(product, current) {
+        var w = product.weights || {};
+        var gScore = (w.goal && typeof w.goal[current.goal] === 'number') ? w.goal[current.goal] : 0;
+        var aScore = (w.audience && typeof w.audience[current.audience] === 'number') ? w.audience[current.audience] : 0;
+        var dScore = (w.deploy && typeof w.deploy[current.deploy] === 'number') ? w.deploy[current.deploy] : 0;
+        return gScore * 3 + aScore * 2 + dScore * 2;
+      }
+
+      function scoreCatalogRecommendation(catalog, current, locale) {
+        if (!catalog || !Array.isArray(catalog.products) || catalog.products.length < 2) {
+          return null;
+        }
+        var ranked = catalog.products
+          .map(function (prod) {
+            return { product: prod, score: computeCapabilityScore(prod, current) };
+          })
+          .sort(function (a, b) { return b.score - a.score; });
+
+        var primaryEntry = ranked[0];
+        var primary = primaryEntry.product;
+        var pSynergies = primary.synergies || {};
+
+        var secondaryRanked = ranked
+          .slice(1)
+          .map(function (entry) {
+            var cand = entry.product;
+            var cSynergies = cand.synergies || {};
+            var synBonus = (pSynergies[cand.id] || 0) * 2 + (cSynergies[primary.id] || 0);
+            return { product: cand, pairScore: entry.score + synBonus };
+          })
+          .sort(function (a, b) { return b.pairScore - a.pairScore; });
+
+        var secondary = secondaryRanked[0].product;
+        var pCopy = (primary.i18n && (primary.i18n[locale] || primary.i18n.ko)) || {};
+        var sCopy = (secondary.i18n && (secondary.i18n[locale] || secondary.i18n.ko)) || {};
+        var tpl = (catalog.templates && (catalog.templates[locale] || catalog.templates.ko)) || {};
+        var demoBase = (catalog.demoBaseUrls && (catalog.demoBaseUrls[locale] || catalog.demoBaseUrls.ko)) || 'https://demo.empasy.io';
+
+        var vars = {
+          primaryCode: primary.code,
+          primaryTitle: pCopy.title || primary.code,
+          secondaryCode: secondary.code,
+          secondaryTitle: sCopy.title || secondary.code
+        };
+
+        var topics = [];
+        [primary.topicKey, secondary.topicKey].forEach(function (tk) {
+          if (tk && topics.indexOf(tk) === -1) topics.push(tk);
+        });
+
+        return {
+          title: formatTemplate(tpl.title, vars),
+          summary: formatTemplate(tpl.summary, vars),
+          primaryTitle: vars.primaryTitle,
+          primaryCode: primary.code,
+          primaryDesc: pCopy.desc || '',
+          secondaryTitle: vars.secondaryTitle,
+          secondaryCode: secondary.code,
+          secondaryDesc: sCopy.desc || '',
+          topicKey: topics.join(','),
+          demoUrl: demoBase.replace(/\/$/, '') + '/products/' + encodeURIComponent(primary.demoSlug || primary.id) + '/'
+        };
+      }
+
+      function queryLiveAdvisor(endpoint, current, locale) {
+        var controller = typeof AbortController === 'function' ? new AbortController() : null;
+        var timer = controller ? window.setTimeout(function () { controller.abort(); }, 4000) : null;
+        return fetch(endpoint, {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({
+            goal: current.goal,
+            audience: current.audience,
+            deploy: current.deploy,
+            locale: locale
+          }),
+          signal: controller ? controller.signal : undefined
+        })
+          .then(function (resp) {
+            if (!resp.ok) throw new Error('Advisor HTTP ' + resp.status);
+            return resp.json();
+          })
+          .then(function (data) {
+            if (!data || !data.primaryCode || !data.secondaryCode || !data.title) {
+              throw new Error('Advisor returned incomplete recommendation schema');
+            }
+            return data;
+          })
+          .catch(function (err) {
+            console.warn('Optional SyncVerse Advisor API unavailable; falling back to capability scoring:', err);
+            return null;
+          })
+          .finally(function () {
+            if (timer) window.clearTimeout(timer);
+          });
+      }
 
       function showFinderStep(stepNum) {
         state.step = stepNum;
@@ -420,8 +554,7 @@
         });
       }
 
-      function renderFinderResult() {
-        var rec = finderCfg.results && finderCfg.results[state.goal];
+      function applyFinderRecommendation(rec) {
         if (!rec) return;
 
         var titleEl = finderRoot.querySelector('[data-result-title]');
@@ -448,7 +581,7 @@
         var audienceNote = (finderCfg.audienceNotes && finderCfg.audienceNotes[state.audience]) || '';
         var deployNote = (finderCfg.deployNotes && finderCfg.deployNotes[state.deploy]) || '';
         if (noteEl) {
-          noteEl.textContent = [audienceNote, deployNote].filter(Boolean).join(' ');
+          noteEl.textContent = rec.note || [audienceNote, deployNote].filter(Boolean).join(' ');
         }
 
         if (contactBtn) {
@@ -459,11 +592,31 @@
           contactBtn.setAttribute('href', finderCfg.contactUrl + '?' + params.toString());
         }
 
-        if (demoBtn) {
+        if (demoBtn && rec.demoUrl) {
           demoBtn.setAttribute('href', rec.demoUrl);
         }
 
         showFinderStep(4);
+      }
+
+      async function renderFinderResult() {
+        var seq = ++renderSeq;
+        var snapshot = { goal: state.goal, audience: state.audience, deploy: state.deploy };
+        var rec = null;
+
+        var advisorEndpoint = getAdvisorEndpoint();
+        if (advisorEndpoint) {
+          rec = await queryLiveAdvisor(advisorEndpoint, snapshot, activeLocale);
+        }
+        if (!rec) {
+          var catalog = await loadCapabilityCatalog();
+          rec = scoreCatalogRecommendation(catalog, snapshot, activeLocale);
+        }
+        if (!rec && finderCfg.results) {
+          rec = finderCfg.results[snapshot.goal] || null;
+        }
+        if (seq !== renderSeq) return;
+        applyFinderRecommendation(rec);
       }
 
       finderRoot.querySelectorAll('[data-finder-choice]').forEach(function (btn) {
@@ -478,6 +631,7 @@
           });
 
           if (field === 'goal') {
+            loadCapabilityCatalog();
             showFinderStep(2);
           } else if (field === 'audience') {
             showFinderStep(3);
@@ -498,6 +652,7 @@
 
       if (resetBtn) {
         resetBtn.addEventListener('click', function () {
+          renderSeq += 1;
           state = { step: 1, goal: '', audience: '', deploy: '' };
           finderRoot.querySelectorAll('[data-finder-choice]').forEach(function (b) {
             b.classList.remove('is-selected');
@@ -565,17 +720,39 @@
     var btnAccept = document.getElementById('emp-cookie-accept');
     var btnEssential = document.getElementById('emp-cookie-essential');
     if (banner) {
-      var saved = null;
-      try {
-        saved = localStorage.getItem(consentKey);
-      } catch (err) {}
+      var memoryConsent = null;
+      var readStoredConsent = function () {
+        try {
+          return window.localStorage.getItem(consentKey);
+        } catch (err) {
+          console.warn('localStorage unavailable when reading cookie consent:', err);
+          try {
+            return window.sessionStorage.getItem(consentKey);
+          } catch (sessionErr) {
+            console.warn('sessionStorage unavailable when reading cookie consent:', sessionErr);
+            return memoryConsent;
+          }
+        }
+      };
+      var writeStoredConsent = function (status) {
+        memoryConsent = status;
+        try {
+          window.localStorage.setItem(consentKey, status);
+        } catch (err) {
+          console.warn('localStorage unavailable when saving cookie consent:', err);
+          try {
+            window.sessionStorage.setItem(consentKey, status);
+          } catch (sessionErr) {
+            console.warn('sessionStorage unavailable when saving cookie consent:', sessionErr);
+          }
+        }
+      };
+      var saved = readStoredConsent();
       if (!saved) {
         banner.style.display = 'block';
       }
       function applyConsent(status) {
-        try {
-          localStorage.setItem(consentKey, status);
-        } catch (err) {}
+        writeStoredConsent(status);
         if (typeof window.gtag === 'function') {
           var granted = status === 'granted' ? 'granted' : 'denied';
           window.gtag('consent', 'update', {

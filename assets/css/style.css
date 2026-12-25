@@ -666,154 +666,6 @@ body.has-announcement-bar .top-announcement-bar {
 .step-content h4 { margin-bottom: 0.3rem; color: var(--text-primary); font-size: 1.1rem; }
 .step-content p { color: var(--text-secondary); margin: 0; font-size: 0.95rem; }
 
-/* Dynamic Background Orbs */
-.dynamic-bg-container {
-    position: absolute;
-    top: 0; left: 0; right: 0; bottom: 0;
-    z-index: 0;
-    overflow: hidden;
-    pointer-events: none;
-}
-.dynamic-orb {
-    display: none !important;
-    animation: none !important;
-}
-.orb-1 { width: 300px; height: 300px; background: rgba(13, 148, 136, 0.2); top: -100px; left: -100px; }
-.orb-2 { width: 400px; height: 400px; background: rgba(8, 145, 178, 0.15); bottom: -150px; right: 10%; animation-delay: -3s; animation-duration: 12s; }
-.orb-3 { width: 250px; height: 250px; background: rgba(52, 211, 153, 0.2); top: 30%; left: 40%; animation-delay: -5s; animation-duration: 15s; }
-
-@keyframes floatOrb {
-    0% { transform: translate(0, 0) scale(1); }
-    100% { transform: translate(50px, 50px) scale(1.1); }
-}
-
-/* =========================================
-   Product Signature Animations
-========================================= */
-/* 1. SyncCMS: 3D Code Building Effect */
-.anim-cms-typing {
-    display: inline-block;
-    font-family: 'Courier New', Courier, monospace;
-    color: #fff;
-    background: #0f172a;
-    padding: 1.5rem 2rem;
-    border-radius: 12px;
-    box-shadow: 0 20px 40px rgba(0,0,0,0.2), inset 0 0 0 1px rgba(255,255,255,0.1);
-    transform: perspective(1000px) rotateX(10deg) rotateY(-10deg);
-    transition: transform 0.5s;
-    animation: float3D 4s ease-in-out infinite;
-}
-.anim-cms-typing::after {
-    content: "const page = new Agent().build();";
-    display: block;
-    overflow: hidden;
-    white-space: nowrap;
-    border-right: 3px solid var(--primary-color);
-    animation: typing 3s steps(30, end) infinite, blink-caret .75s step-end infinite;
-}
-@keyframes float3D {
-    0%, 100% { transform: perspective(1000px) rotateX(10deg) rotateY(-10deg) translateY(0); }
-    50% { transform: perspective(1000px) rotateX(15deg) rotateY(-5deg) translateY(-15px); }
-}
-@keyframes typing { 0% { width: 0 } 50% { width: 100% } 100% { width: 0 } }
-@keyframes blink-caret { from, to { border-color: transparent } 50% { border-color: var(--primary-color) } }
-
-/* 2. SyncEta: Sci-Fi Hologram Scanner */
-.anim-eta-scanner {
-    position: relative;
-    overflow: hidden;
-    border: 1px solid rgba(13, 148, 136, 0.3);
-    border-radius: 12px;
-    height: 120px;
-    background: #0f172a;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    box-shadow: 0 10px 30px rgba(13, 148, 136, 0.2);
-}
-.anim-eta-scanner span {
-    color: var(--eta-primary, #0D9488);
-    font-family: monospace;
-    font-size: 1.2rem;
-    z-index: 2;
-    text-shadow: 0 0 10px rgba(13, 148, 136, 0.8);
-    animation: glitch 2s infinite;
-}
-.anim-eta-scanner::before {
-    content: "";
-    position: absolute;
-    left: 0; top: 0; width: 100%; height: 5px;
-    background: var(--eta-primary, #0D9488);
-    box-shadow: 0 0 20px 5px rgba(13, 148, 136, 0.5);
-    animation: sciFiScan 2s ease-in-out infinite alternate;
-    z-index: 1;
-}
-@keyframes sciFiScan {
-    0% { top: 0; opacity: 0.8; }
-    100% { top: 100%; opacity: 0.2; }
-}
-@keyframes glitch {
-    0% { transform: translate(0) }
-    20% { transform: translate(-2px, 2px) }
-    40% { transform: translate(-2px, -2px) }
-    60% { transform: translate(2px, 2px) }
-    80% { transform: translate(2px, -2px) }
-    100% { transform: translate(0) }
-}
-
-/* 3. SyncCrawl: Pulse Wave Effect */
-.anim-crawl-pulse {
-    position: relative;
-    width: 40px;
-    height: 40px;
-    background: var(--primary-color);
-    border-radius: 50%;
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
-    color: white;
-    font-weight: bold;
-    margin: 1rem auto;
-}
-.anim-crawl-pulse::before, .anim-crawl-pulse::after {
-    content: "";
-    position: absolute;
-    width: 100%;
-    height: 100%;
-    background: var(--primary-color);
-    border-radius: 50%;
-    z-index: -1;
-    animation: pulseWave 2s infinite ease-out;
-}
-.anim-crawl-pulse::after { animation-delay: 1s; }
-@keyframes pulseWave {
-    0% { transform: scale(1); opacity: 0.8; }
-    100% { transform: scale(3); opacity: 0; }
-}
-
-/* 4. SyncBoot: Nodes are generated in main.js, we add styling */
-.node-grid {
-    position: absolute;
-    top: 0; left: 0; width: 100%; height: 100%;
-    overflow: hidden;
-    pointer-events: none;
-    z-index: 1;
-}
-.node {
-    position: absolute;
-    width: 6px; height: 6px;
-    background: var(--primary-color);
-    border-radius: 50%;
-    opacity: 0;
-    animation: popNode 4s infinite ease-in-out;
-    box-shadow: 0 0 10px var(--primary-color);
-}
-@keyframes popNode {
-    0% { opacity: 0; transform: scale(0); }
-    50% { opacity: 0.8; transform: scale(1.5); }
-    100% { opacity: 0; transform: scale(0); }
-}
-
 /* Numbers */
 .counter-val {
     font-size: 3.5rem; font-weight: 900; color: var(--primary-color);
@@ -1178,22 +1030,6 @@ body.has-announcement-bar .top-announcement-bar {
 }
 
 /* ── Hydra page animations ── */
-@keyframes float-1 {
-  0%, 100% { transform: translateY(0px); }
-  50%       { transform: translateY(-16px); }
-}
-@keyframes float-2 {
-  0%, 100% { transform: translateY(0px); }
-  50%       { transform: translateY(-12px); }
-}
-@keyframes float-3 {
-  0%, 100% { transform: translateY(0px); }
-  50%       { transform: translateY(-20px); }
-}
-.anim-float-1 { animation: float-1 6s ease-in-out infinite; }
-.anim-float-2 { animation: float-2 7s ease-in-out infinite 1s; }
-.anim-float-3 { animation: float-3 8s ease-in-out infinite 2s; }
-
 @keyframes hydra-typing {
   0%   { width: 0; }
   100% { width: 100%; }
@@ -1927,27 +1763,6 @@ body.has-announcement-bar .top-announcement-bar {
     margin: 0 auto; 
 }
 
-.hero-grid-bg {
-    position: absolute !important;
-    top: 0; left: 0; width: 100%; height: 100%;
-    background-image: 
-        linear-gradient(rgba(13, 148, 136, 0.05) 1px, transparent 1px),
-        linear-gradient(90deg, rgba(13, 148, 136, 0.05) 1px, transparent 1px);
-    background-size: 40px 40px;
-    z-index: 1;
-    opacity: 0.8;
-    pointer-events: none;
-}
-.hero-blur-circle {
-    position: absolute !important;
-    width: 600px; height: 600px;
-    background: radial-gradient(circle, rgba(13, 148, 136, 0.1) 0%, transparent 70%);
-    border-radius: 50%;
-    top: -100px; right: -200px;
-    z-index: 0;
-    pointer-events: none;
-}
-
 /* Light Editorial FAQ Accordion */
 .faq-item {
     border: none !important;
@@ -2373,19 +2188,6 @@ body.has-announcement-bar .top-announcement-bar {
     justify-content: center;
 }
 
-.philosophy-pulse-ring {
-    position: absolute;
-    top: 50%;
-    left: 50%;
-    transform: translate(-50%, -50%);
-    width: 340px;
-    height: 340px;
-    border-radius: 50%;
-    border: 1px dashed rgba(255, 255, 255, 0.14);
-    animation: none;
-    pointer-events: none;
-}
-
 .philosophy-orbit-node {
     position: absolute;
     width: 8px;
@@ -2424,10 +2226,6 @@ body.has-announcement-bar .top-announcement-bar {
     .philosophy-core-wrap {
         width: 300px;
         height: 300px;
-    }
-    .philosophy-pulse-ring {
-        width: 290px;
-        height: 290px;
     }
     .philosophy-symbol-circle {
         width: 240px;
@@ -2523,10 +2321,6 @@ body.has-announcement-bar .top-announcement-bar {
         width: 250px !important;
         height: 250px !important;
         margin: 2rem auto 0 !important;
-    }
-    .philosophy-pulse-ring {
-        width: 240px !important;
-        height: 240px !important;
     }
     .philosophy-symbol-circle {
         width: 190px !important;
@@ -2709,7 +2503,7 @@ body.has-announcement-bar .top-announcement-bar {
 
 
 /* =========================================
-   Sync Series Solution Cards & Control Tower
+   SyncVerse Suite Solution Cards & Control Tower
 ========================================= */
 .solutions-grid {
     display: grid;
@@ -3084,13 +2878,6 @@ body {
   background-color: #ffffff !important;
   color: #0f172a !important;
   font-family: var(--font-sans) !important;
-}
-
-.dynamic-bg-container,
-.dynamic-orb,
-.verse-hero-glow,
-.philosophy-pulse-ring {
-  display: none !important;
 }
 
 .glass-header {

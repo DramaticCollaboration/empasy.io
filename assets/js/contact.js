@@ -296,9 +296,16 @@ document.addEventListener('DOMContentLoaded', () => {
                 content: 'Company: ' + company + '\nPhone: ' + phone + '\n\nInquiry: ' + inquiry + (optionsText ? '\n\nOptions:' + optionsText : '') + '\n\nMessage:\n' + message
             };
             
+            const defaultContactApiUrl = 'https://api.empasy.io/v1/contact';
+            const contactApiUrl = (
+                (typeof window !== 'undefined' && typeof window.__EMPASY_CONTACT_API__ === 'string' && window.__EMPASY_CONTACT_API__.trim())
+                || (import.meta.env && typeof import.meta.env.VITE_CONTACT_API_URL === 'string' && import.meta.env.VITE_CONTACT_API_URL.trim())
+                || defaultContactApiUrl
+            );
+
             try {
                 const response = await fetch(
-                    'https://7f4wwc40if.execute-api.ap-northeast-2.amazonaws.com/dev/email-contact-us-template-dev-sendEmail',
+                    contactApiUrl,
                     {
                         method: 'POST',
                         headers: { 'Content-Type': 'application/json' },

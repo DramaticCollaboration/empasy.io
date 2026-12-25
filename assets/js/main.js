@@ -164,36 +164,6 @@ function initMain() {
             }
         }, { passive: true });
     }
-
-    // 4. Global Dynamic Background
-    const addDynamicBackground = () => {
-        const targetSection = document.querySelector('.hero') || document.querySelector('.page-header');
-        if (targetSection && !document.querySelector('.dynamic-bg-container')) {
-            const bgContainer = document.createElement('div');
-            bgContainer.className = 'dynamic-bg-container';
-            targetSection.style.position = 'relative';
-
-            for (let i = 0; i < 3; i++) {
-                const orb = document.createElement('div');
-                orb.className = `dynamic-orb orb-${i + 1}`;
-                bgContainer.appendChild(orb);
-            }
-            targetSection.prepend(bgContainer);
-
-            const bgClasses = ['dynamic-bg-container', 'hero-grid-bg', 'hero-blur-circle', 'verse-hero-glow'];
-            Array.from(targetSection.children).forEach((child) => {
-                const isBg = bgClasses.some((cls) => child.classList.contains(cls));
-                if (!isBg && child !== bgContainer) {
-                    const compPos = window.getComputedStyle(child).position;
-                    if (compPos === 'static') {
-                        child.style.position = 'relative';
-                    }
-                    child.style.zIndex = '10';
-                }
-            });
-        }
-    };
-    addDynamicBackground();
 }
 
 if (document.readyState === 'loading') {

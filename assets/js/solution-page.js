@@ -177,8 +177,35 @@
           showToast(message);
         };
 
+        var fallbackCopy = function () {
+          try {
+            var ta = document.createElement('textarea');
+            ta.value = val;
+            ta.setAttribute('readonly', '');
+            ta.style.position = 'fixed';
+            ta.style.opacity = '0';
+            document.body.appendChild(ta);
+            ta.select();
+            var copied = document.execCommand('copy');
+            document.body.removeChild(ta);
+            if (copied) {
+              done();
+              return;
+            }
+          } catch (fallbackErr) {
+            console.error('Fallback clipboard copy failed:', fallbackErr);
+          }
+          var failMsg = btn.getAttribute('data-copy-error') || (label ? label + ': ' + val : val);
+          showToast(failMsg);
+        };
+
         if (navigator.clipboard && typeof navigator.clipboard.writeText === 'function') {
-          navigator.clipboard.writeText(val).then(done).catch(function () {});
+          navigator.clipboard.writeText(val).then(done).catch(function (err) {
+            console.warn('Clipboard API copy failed; using fallback:', err);
+            fallbackCopy();
+          });
+        } else {
+          fallbackCopy();
         }
       });
     });

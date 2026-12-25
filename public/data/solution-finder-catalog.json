@@ -1,0 +1,310 @@
+{
+  "version": "1.0",
+  "demoBaseUrls": {
+    "ko": "https://demo.empasy.io",
+    "en": "https://demo.empasy.io/en",
+    "ja": "https://demo.empasy.io/ja"
+  },
+  "templates": {
+    "ko": {
+      "title": "{primaryCode} + {secondaryCode} 맞춤 시작 조합을 추천합니다",
+      "summary": "선택하신 목표·사용자·도입 환경 조건을 종합 평가해 {primaryTitle}({primaryCode})을 우선 도입하고 {secondaryTitle}({secondaryCode})을 연계하는 구성을 산출했습니다."
+    },
+    "en": {
+      "title": "Recommended Starting Stack: {primaryCode} + {secondaryCode}",
+      "summary": "Scored across your goal, primary users, and deployment model: start with {primaryTitle} ({primaryCode}) and pair with {secondaryTitle} ({secondaryCode})."
+    },
+    "ja": {
+      "title": "推奨スターター構成：{primaryCode} + {secondaryCode}",
+      "summary": "選択された課題・利用者・導入環境を総合評価し、{primaryTitle}（{primaryCode}）から開始して{secondaryTitle}（{secondaryCode}）を連携する構成を算出しました。"
+    }
+  },
+  "products": [
+    {
+      "id": "sync-eta",
+      "code": "SyncETA",
+      "topicKey": "qa",
+      "demoSlug": "sync-eta",
+      "weights": {
+        "goal": { "qa": 100, "system": 20, "data": 10, "ops": 20 },
+        "audience": { "biz": 85, "it": 90, "both": 95 },
+        "deploy": { "pilot": 100, "onprem": 80, "gradual": 90 }
+      },
+      "synergies": { "sync-verse": 45, "sync-apim": 35, "sync-watch": 30, "sync-cms": 25 },
+      "i18n": {
+        "ko": {
+          "title": "웹·실기기 AI 테스트 자동화",
+          "desc": "특허 기반 브라우저 녹화·엑셀·한 줄 문장으로 E2E 점검을 만들고, 링크·UI 전수 검사 후 버그 칸반에서 즉시 재검증합니다."
+        },
+        "en": {
+          "title": "Patented Web & Real-Device AI QA",
+          "desc": "Create self-healing E2E regressions via browser recording, Excel, or natural language and re-verify fixes directly from the Bug Kanban."
+        },
+        "ja": {
+          "title": "特許ベースWeb・実機AIテスト自動化",
+          "desc": "ブラウザ録画・Excel・自然文から自己修復E2E回帰テストを構築し、リンク・画面崩れ検査と即時再検証を自動化します。"
+        }
+      }
+    },
+    {
+      "id": "sync-verse",
+      "code": "SyncVerse",
+      "topicKey": "ops-security",
+      "demoSlug": "sync-verse",
+      "weights": {
+        "goal": { "qa": 45, "system": 45, "data": 30, "ops": 88 },
+        "audience": { "biz": 60, "it": 85, "both": 100 },
+        "deploy": { "pilot": 75, "onprem": 95, "gradual": 92 }
+      },
+      "synergies": { "sync-eta": 45, "sync-llm": 40, "sync-ops": 42, "sync-boot": 35, "sync-watch": 35 },
+      "i18n": {
+        "ko": {
+          "title": "협업 및 단계별 승인 통합 관리",
+          "desc": "5단계 설계·15종+ 코딩 AI 샌드박스 실행 결과를 작성자 본인 승인 차단(직무분리)과 스냅샷 복구로 안전하게 통제합니다."
+        },
+        "en": {
+          "title": "AI SDLC & Segregated Approval Hub",
+          "desc": "Govern 5-stage specs and 15+ sandboxed coding AIs with author self-approval blocking (SoD), diff review, and instant snapshot rollback."
+        },
+        "ja": {
+          "title": "AI開発・職務分離承認コントロールタワー",
+          "desc": "5段階設計と15種以上の隔離コーディングAIの変更を、作成者本人承認ブロック（職務分離）とスナップショット復旧で統制します。"
+        }
+      }
+    },
+    {
+      "id": "sync-boot",
+      "code": "SyncBoot",
+      "topicKey": "system",
+      "demoSlug": "sync-boot",
+      "weights": {
+        "goal": { "qa": 15, "system": 96, "data": 25, "ops": 40 },
+        "audience": { "biz": 65, "it": 95, "both": 92 },
+        "deploy": { "pilot": 75, "onprem": 98, "gradual": 92 }
+      },
+      "synergies": { "sync-cms": 45, "sync-apim": 40, "sync-verse": 35, "sync-ops": 30 },
+      "i18n": {
+        "ko": {
+          "title": "사내 관리 시스템 표준 기반",
+          "desc": "50여 종 표준 SI 모듈, 무재배포 메뉴·버튼 RBAC, 부서별 행 단위 데이터 격리와 전자결재·감사 이력을 즉시 구축합니다."
+        },
+        "en": {
+          "title": "Enterprise Backoffice Standard Core",
+          "desc": "Launch immediately with 50+ SI kits, zero-redeploy menu/button RBAC, department row-level isolation, approvals, and audit trails."
+        },
+        "ja": {
+          "title": "エンタープライズ標準バックオフィス基盤",
+          "desc": "50種以上のSIキット、無再デプロイRBAC、部門別行レベル分離、電子決裁・監査証跡を標準基盤として即時導入できます。"
+        }
+      }
+    },
+    {
+      "id": "sync-cms",
+      "code": "SyncCMS",
+      "topicKey": "web",
+      "demoSlug": "sync-cms",
+      "weights": {
+        "goal": { "qa": 25, "system": 92, "data": 15, "ops": 20 },
+        "audience": { "biz": 100, "it": 55, "both": 85 },
+        "deploy": { "pilot": 95, "onprem": 72, "gradual": 88 }
+      },
+      "synergies": { "sync-boot": 45, "sync-eta": 35, "sync-shop": 30, "sync-verse": 25 },
+      "i18n": {
+        "ko": {
+          "title": "다국어 웹사이트 통합 관리",
+          "desc": "노코드 비주얼 빌더, 문장 단위 AI 팩트체크, SEO·GEO 사전 검수와 KO/EN/JA 용어집 번역을 현업이 직접 운영합니다."
+        },
+        "en": {
+          "title": "Multilingual No-Code Web & CMS",
+          "desc": "Empower business teams with visual page editing, sentence-level AI fact-checking, SEO/GEO pre-audits, and KO/EN/JA publishing."
+        },
+        "ja": {
+          "title": "多言語ノーコードWeb・CMS基盤",
+          "desc": "ノーコード編集、文単位AIファクトチェック、SEO/GEO事前診断、日英韓用語集翻訳を事業部門が直接運用できます。"
+        }
+      }
+    },
+    {
+      "id": "sync-insight",
+      "code": "SyncInsight",
+      "topicKey": "data-ai",
+      "demoSlug": "sync-insight",
+      "weights": {
+        "goal": { "qa": 10, "system": 25, "data": 98, "ops": 35 },
+        "audience": { "biz": 98, "it": 72, "both": 90 },
+        "deploy": { "pilot": 96, "onprem": 85, "gradual": 92 }
+      },
+      "synergies": { "sync-llm": 48, "sync-crawl": 42, "sync-boot": 28 },
+      "i18n": {
+        "ko": {
+          "title": "자연어 기반 사내 데이터 조회",
+          "desc": "한글(HWPX)·PDF·대용량 CSV·사내 DB를 데이터 복제 없이 읽기 전용 자연어 질의와 투명한 SQL 출처로 즉시 분석합니다."
+        },
+        "en": {
+          "title": "Natural-Language Decision Analytics",
+          "desc": "Query HWPX/PDF documents, large CSV/Parquet files, and live DBs read-only in plain language with transparent SQL provenance."
+        },
+        "ja": {
+          "title": "自然言語ベース社内データ分析",
+          "desc": "PDF・大容量CSV・社内DBをデータ複製なしの読み取り専用で自然言語検索し、根拠SQL付きで即座に可視化します。"
+        }
+      }
+    },
+    {
+      "id": "sync-llm",
+      "code": "SyncLLM",
+      "topicKey": "data-ai",
+      "demoSlug": "sync-llm",
+      "weights": {
+        "goal": { "qa": 20, "system": 30, "data": 95, "ops": 45 },
+        "audience": { "biz": 68, "it": 98, "both": 92 },
+        "deploy": { "pilot": 82, "onprem": 100, "gradual": 94 }
+      },
+      "synergies": { "sync-insight": 48, "sync-verse": 42, "sync-apim": 38, "sync-watch": 35 },
+      "i18n": {
+        "ko": {
+          "title": "사내 AI 비용 및 보안 통제 게이트웨이",
+          "desc": "AI 중개수수료 0%, 가역 개인정보 치환·복원, 부서별 원화 예산 상한, CPU 경량 가드레일과 2026 AI 기본법 감사를 제공합니다."
+        },
+        "en": {
+          "title": "0%-Fee Enterprise AI Governance Gateway",
+          "desc": "Connect multi-cloud & local LLMs with 0% broker fee, reversible PII tokenization, department budget hard-caps, and AI audit ledgers."
+        },
+        "ja": {
+          "title": "手数料0%エンタープライズAIガバナンス",
+          "desc": "AI仲介手数料0%、可逆個人情報トークン化、部門別予算上限、CPU軽量ガードレールとAI監査台帳を一元統制します。"
+        }
+      }
+    },
+    {
+      "id": "sync-apim",
+      "code": "SyncAPIM",
+      "topicKey": "ops-security",
+      "demoSlug": "sync-apim",
+      "weights": {
+        "goal": { "qa": 42, "system": 55, "data": 35, "ops": 72 },
+        "audience": { "biz": 30, "it": 100, "both": 78 },
+        "deploy": { "pilot": 75, "onprem": 98, "gradual": 98 }
+      },
+      "synergies": { "sync-watch": 48, "sync-boot": 40, "sync-eta": 38, "sync-llm": 38 },
+      "i18n": {
+        "ko": {
+          "title": "코드 수정 0줄 API 보안 · 통신 지도",
+          "desc": "코드·인증서 수정 없이 eBPF/프록시로 서버 통신 지도를 시각화하고, 오탐 사전검증 무중단 가상 패치로 API를 방어합니다."
+        },
+        "en": {
+          "title": "Zero-Code-Change API Security & Map",
+          "desc": "Discover shadow APIs and inter-server traffic maps via eBPF/proxy with zero code changes and deploy pre-verified virtual patches."
+        },
+        "ja": {
+          "title": "コード修正0行APIセキュリティ・通信マップ",
+          "desc": "eBPF/プロキシでコード変更なしにサーバ間通信マップを可視化し、誤検知事前検証済みの無停止仮想パッチを適用します。"
+        }
+      }
+    },
+    {
+      "id": "sync-crawl",
+      "code": "SyncCrawl",
+      "topicKey": "data-ai",
+      "demoSlug": "sync-crawl",
+      "weights": {
+        "goal": { "qa": 20, "system": 15, "data": 84, "ops": 25 },
+        "audience": { "biz": 60, "it": 88, "both": 78 },
+        "deploy": { "pilot": 88, "onprem": 76, "gradual": 95 }
+      },
+      "synergies": { "sync-insight": 46, "sync-llm": 38, "sync-shop": 32 },
+      "i18n": {
+        "ko": {
+          "title": "웹 데이터 수집 및 Web-to-RAG 파이프라인",
+          "desc": "AI 1회 학습 후 반복 과금 없는 API 수집, 샘플 검증 자가 치유, 정제 마크다운 RAG 적재로 시장·기술 데이터를 자동 수집합니다."
+        },
+        "en": {
+          "title": "Self-Healing Web-to-RAG Collection",
+          "desc": "Learn a site once with AI, run fixed-cost API pipelines with sample-verified self-healing, and feed clean Markdown into RAG."
+        },
+        "ja": {
+          "title": "自己修復Web収集・RAG連携パイプライン",
+          "desc": "AI初回学習後は追加課金なしのAPI収集へ移行し、サンプル検証済み自己修復とMarkdown整形でRAG基盤へ連携します。"
+        }
+      }
+    },
+    {
+      "id": "sync-watch",
+      "code": "SyncWatch",
+      "topicKey": "ops-security",
+      "demoSlug": "sync-watch",
+      "weights": {
+        "goal": { "qa": 38, "system": 35, "data": 25, "ops": 84 },
+        "audience": { "biz": 25, "it": 100, "both": 72 },
+        "deploy": { "pilot": 70, "onprem": 100, "gradual": 88 }
+      },
+      "synergies": { "sync-apim": 48, "sync-llm": 40, "sync-verse": 38 },
+      "i18n": {
+        "ko": {
+          "title": "SBOM 취약점 정밀 매칭 · 3방향 방어",
+          "desc": "KISA/NVD/CISA 및 폐쇄망 피드에서 사내 영향 자산만 식별해 AI·API·코드 3방향 방어 규칙을 2인 서명으로 배포합니다."
+        },
+        "en": {
+          "title": "SBOM Vulnerability & 3-Way Defense",
+          "desc": "Match KISA/NVD/CISA and air-gap feeds against SBOM assets and deploy dual-signed AI, API, and code defenses."
+        },
+        "ja": {
+          "title": "SBOM脆弱性精密照合・3方向防御",
+          "desc": "KISA/NVD/CISAおよび閉域フィードをSBOM資産と照合し、AI・API・コードの3方向防御ルールを2名承認で展開します。"
+        }
+      }
+    },
+    {
+      "id": "sync-shop",
+      "code": "SyncShop",
+      "topicKey": "commerce",
+      "demoSlug": "sync-shop",
+      "weights": {
+        "goal": { "qa": 20, "system": 40, "data": 25, "ops": 88 },
+        "audience": { "biz": 95, "it": 62, "both": 84 },
+        "deploy": { "pilot": 90, "onprem": 72, "gradual": 85 }
+      },
+      "synergies": { "sync-ops": 45, "sync-cms": 35, "sync-verse": 35, "sync-crawl": 30 },
+      "i18n": {
+        "ko": {
+          "title": "9모듈 MSA 자사몰 · 최소 마진 보호",
+          "desc": "고객 데이터 완전 자사 소유, 할인 실수 역마진 자동 차단, 가격 스냅샷 즉시 복원과 MD·쇼핑 AI를 통합 제공합니다."
+        },
+        "en": {
+          "title": "9-Service MSA Commerce & Margin Guard",
+          "desc": "Own 100% of customer data on 9 independent microservices with minimum-margin guards, price rollback, and MD/shopping AI."
+        },
+        "ja": {
+          "title": "9モジュールMSA自社EC・利益保護",
+          "desc": "顧客データの完全自社保有、割引ミスによる逆ザヤ自動遮断、価格スナップショット復元、MD・買物AIを提供します。"
+        }
+      }
+    },
+    {
+      "id": "sync-ops",
+      "code": "SyncOps",
+      "topicKey": "ops-security",
+      "demoSlug": "sync-ops",
+      "weights": {
+        "goal": { "qa": 10, "system": 35, "data": 30, "ops": 98 },
+        "audience": { "biz": 98, "it": 60, "both": 92 },
+        "deploy": { "pilot": 94, "onprem": 84, "gradual": 86 }
+      },
+      "synergies": { "sync-shop": 42, "sync-verse": 45, "sync-boot": 35, "sync-insight": 32 },
+      "i18n": {
+        "ko": {
+          "title": "수주 프로젝트 손익 및 하도급 기한 관리",
+          "desc": "이중 단가 실시간 프로젝트 손익, 90일 현금흐름 예측, 법인카드·홈택스 세무 AI, 4대 보증보험과 하도급 법정 기한을 관리합니다."
+        },
+        "en": {
+          "title": "Project P&L, Cashflow & Compliance Ops",
+          "desc": "Track dual-rate real-time project P&L, 90-day cashflow forecasts, AI tax reconciliation, surety bonds, and statutory subcontract deadlines."
+        },
+        "ja": {
+          "title": "受託プロジェクト損益・資金繰り・期限管理",
+          "desc": "リアルタイム原価損益、90日キャッシュフロー予測、AI税務照合、各種保証保険・法定下請期限を一元管理します。"
+        }
+      }
+    }
+  ]
+}
