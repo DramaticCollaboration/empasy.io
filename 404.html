@@ -29,26 +29,14 @@
             if (path.indexOf('/docs/') === 0 || path === '/docs') {
                 var docSubPath = rawPath.replace(/^\/docs(\/ko)?/i, '') || '/';
                 window.location.replace('https://doc.empasy.com' + docSubPath);
-            } else if (path.includes('synceta') || path.includes('sync-eta')) {
-                window.location.replace('/ko/solutions/sync-eta.html');
-            } else if (path === '/ko' || path === '/ko/') {
-                window.location.replace('/');
-            } else if (path === '/ko/blog' || path === '/ko/blog/') {
-                window.location.replace('/ko/blog/blog.html');
-            } else if (path === '/en/blog' || path === '/en/blog/') {
-                window.location.replace('/en/blog/blog.html');
-            } else if (path === '/ja/blog' || path === '/ja/blog/') {
-                window.location.replace('/ja/blog/blog.html');
-            } else if (path === '/en' || path === '/en/') {
-                window.location.replace('/en/pages/index.html');
-            } else if (path === '/ja' || path === '/ja/') {
-                window.location.replace('/ja/pages/index.html');
             }
         })();
     </script>
     <link rel="icon" href="/favicon.ico" type="image/x-icon">
     <link rel="stylesheet" as="style" crossorigin href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable.min.css">
-  <link rel="stylesheet" crossorigin href="/assets/style-BqkO9Tg8.css">
+  <script type="module" crossorigin src="/assets/modulepreload-polyfill-Dezn_h7o.js"></script>
+  <script type="module" crossorigin src="/assets/main-C50-mW8Z.js"></script>
+  <link rel="stylesheet" crossorigin href="/assets/style-Dtmfglt1.css">
 </head>
 
 <body style="background: #f8fafc;">
