@@ -153,12 +153,79 @@
                     </div>
                 </div>
 
-                <nav class="sol-anchor-nav" aria-label="SyncWatch">
-                    <a href="#screens">製品プレビュー</a>
-                    <a href="#features">主な機能</a>
-                    <a href="#demo">今すぐ体験</a>
-                    <a href="#faq">よくある質問</a>
-                </nav>
+                <div id="screens" class="sol-showcase-wrap" data-sol-showcase data-sol-product="SyncWatch">
+                    <div class="sol-showcase-tabs" role="tablist" aria-label="製品プレビューを選択">
+                            <button type="button" role="tab" class="sol-showcase-tab active"
+                                aria-selected="true"
+                                data-sol-tab
+                                data-slide-title="新規脆弱性収集・対応状況ボード"
+                                data-slide-route="watch-admin.empasy.io"
+                                data-slide-summary="直近収集されたセキュリティ課題数、危険度分布、ルール反映状況をひと目で確認できます。"
+                                data-slide-img="/images/screenshots/sync-watch/screen_01.png"
+                                data-slide-demo="https://watch-admin.empasy.io/dashboard/analysis"
+                                data-slide-external="true">
+                                セキュリティ観測ボード
+                            </button>
+                            <button type="button" role="tab" class="sol-showcase-tab"
+                                aria-selected="false"
+                                data-sol-tab
+                                data-slide-title="収集済み脆弱性台帳および詳細確認"
+                                data-slide-route="watch-admin.empasy.io"
+                                data-slide-summary="公式チャネルから収集・整理された脆弱性一覧、影響対象、推奨措置を詳細確認できます。"
+                                data-slide-img="/images/screenshots/sync-watch/screen_03.png"
+                                data-slide-demo="https://watch-admin.empasy.io/watch/advisories"
+                                data-slide-external="true">
+                                脆弱性台帳一覧
+                            </button>
+                            <button type="button" role="tab" class="sol-showcase-tab"
+                                aria-selected="false"
+                                data-sol-tab
+                                data-slide-title="事前点検および外部連携防御ルール管理"
+                                data-slide-route="watch-admin.empasy.io"
+                                data-slide-summary="脆弱性ごとに作成された点検ルールの事前検証結果と有効化状態を管理します。"
+                                data-slide-img="/images/screenshots/sync-watch/screen_04.png"
+                                data-slide-demo="https://watch-admin.empasy.io/watch/verse-rules"
+                                data-slide-external="true">
+                                点検ルール管理
+                            </button>
+                            <button type="button" role="tab" class="sol-showcase-tab"
+                                aria-selected="false"
+                                data-sol-tab
+                                data-slide-title="ルール適用およびセキュリティ措置履歴"
+                                data-slide-route="watch-admin.empasy.io"
+                                data-slide-summary="どの脆弱性ルールがいつどのシステムへ反映されたか、全体の対応履歴を追跡できます。"
+                                data-slide-img="/images/screenshots/sync-watch/screen_06.png"
+                                data-slide-demo="https://watch-admin.empasy.io/watch/dispatches"
+                                data-slide-external="true">
+                                適用・対応履歴
+                            </button>
+                    </div>
+
+                    <div class="sol-showcase-frame">
+                        <div class="sol-showcase-bar">
+                            <div class="sol-showcase-bar-left">
+                                <span class="sol-showcase-title" data-sol-title>新規脆弱性収集・対応状況ボード</span>
+                                <span class="sol-showcase-route is-mono" data-sol-route>watch-admin.empasy.io</span>
+                            </div>
+                            <div class="sol-showcase-bar-actions">
+                                <button type="button" class="sol-zoom-btn" data-sol-zoom aria-label="プレビューを拡大表示">拡大</button>
+                                <a href="https://watch-admin.empasy.io/dashboard/analysis" target="_blank" rel="noopener noreferrer" class="sol-demo-link" data-sol-demo-link>
+                                    <span class="sol-link-desktop">ライブ環境を開く</span>
+                                    <span class="sol-link-mobile">開く</span>
+                                    <span aria-hidden="true">&#8599;</span>
+                                </a>
+                            </div>
+                        </div>
+
+                        <div class="sol-showcase-viewport">
+                            <button type="button" class="sol-img-btn" data-sol-img-btn aria-label="SyncWatch 新規脆弱性収集・対応状況ボード">
+                                <img src="/images/screenshots/sync-watch/screen_01.png" alt="SyncWatch - 新規脆弱性収集・対応状況ボード" class="sol-showcase-img" loading="eager" data-sol-img>
+                            </button>
+                        </div>
+                    </div>
+
+                    <p class="sol-showcase-caption" data-sol-caption>直近収集されたセキュリティ課題数、危険度分布、ルール反映状況をひと目で確認できます。</p>
+                </div>
                 <div class="sol-context-strip">
                     <div class="sol-context-row">
                         <div class="sol-context-current">
@@ -232,80 +299,6 @@
                         </div>
                         <div class="sol-mini-foundation">SyncBoot 共通業務基盤 · 開発キット SyncSDK (doc.empasy.com/sdk/)</div>
                     </div>
-                </div>
-
-                <div id="screens" class="sol-showcase-wrap" data-sol-showcase data-sol-product="SyncWatch">
-                    <div class="sol-showcase-tabs" role="tablist" aria-label="製品プレビューを選択">
-                            <button type="button" role="tab" class="sol-showcase-tab active"
-                                aria-selected="true"
-                                data-sol-tab
-                                data-slide-title="新規脆弱性収集・対応状況ボード"
-                                data-slide-route="watch-admin.empasy.io"
-                                data-slide-summary="直近収集されたセキュリティ課題数、危険度分布、ルール反映状況をひと目で確認できます。"
-                                data-slide-img="/images/screenshots/sync-watch/screen_01.png"
-                                data-slide-demo="https://watch-admin.empasy.io/dashboard/analysis"
-                                data-slide-external="true">
-                                セキュリティ観測ボード
-                            </button>
-                            <button type="button" role="tab" class="sol-showcase-tab"
-                                aria-selected="false"
-                                data-sol-tab
-                                data-slide-title="収集済み脆弱性台帳および詳細確認"
-                                data-slide-route="watch-admin.empasy.io"
-                                data-slide-summary="公式チャネルから収集・整理された脆弱性一覧、影響対象、推奨措置を詳細確認できます。"
-                                data-slide-img="/images/screenshots/sync-watch/screen_03.png"
-                                data-slide-demo="https://watch-admin.empasy.io/watch/advisories"
-                                data-slide-external="true">
-                                脆弱性台帳一覧
-                            </button>
-                            <button type="button" role="tab" class="sol-showcase-tab"
-                                aria-selected="false"
-                                data-sol-tab
-                                data-slide-title="事前点検および外部連携防御ルール管理"
-                                data-slide-route="watch-admin.empasy.io"
-                                data-slide-summary="脆弱性ごとに作成された点検ルールの事前検証結果と有効化状態を管理します。"
-                                data-slide-img="/images/screenshots/sync-watch/screen_04.png"
-                                data-slide-demo="https://watch-admin.empasy.io/watch/verse-rules"
-                                data-slide-external="true">
-                                点検ルール管理
-                            </button>
-                            <button type="button" role="tab" class="sol-showcase-tab"
-                                aria-selected="false"
-                                data-sol-tab
-                                data-slide-title="ルール適用およびセキュリティ措置履歴"
-                                data-slide-route="watch-admin.empasy.io"
-                                data-slide-summary="どの脆弱性ルールがいつどのシステムへ反映されたか、全体の対応履歴を追跡できます。"
-                                data-slide-img="/images/screenshots/sync-watch/screen_06.png"
-                                data-slide-demo="https://watch-admin.empasy.io/watch/dispatches"
-                                data-slide-external="true">
-                                適用・対応履歴
-                            </button>
-                    </div>
-
-                    <div class="sol-showcase-frame">
-                        <div class="sol-showcase-bar">
-                            <div class="sol-showcase-bar-left">
-                                <span class="sol-showcase-title" data-sol-title>新規脆弱性収集・対応状況ボード</span>
-                                <span class="sol-showcase-route is-mono" data-sol-route>watch-admin.empasy.io</span>
-                            </div>
-                            <div class="sol-showcase-bar-actions">
-                                <button type="button" class="sol-zoom-btn" data-sol-zoom aria-label="プレビューを拡大表示">拡大</button>
-                                <a href="https://watch-admin.empasy.io/dashboard/analysis" target="_blank" rel="noopener noreferrer" class="sol-demo-link" data-sol-demo-link>
-                                    <span class="sol-link-desktop">ライブ環境を開く</span>
-                                    <span class="sol-link-mobile">開く</span>
-                                    <span aria-hidden="true">&#8599;</span>
-                                </a>
-                            </div>
-                        </div>
-
-                        <div class="sol-showcase-viewport">
-                            <button type="button" class="sol-img-btn" data-sol-img-btn aria-label="SyncWatch 新規脆弱性収集・対応状況ボード">
-                                <img src="/images/screenshots/sync-watch/screen_01.png" alt="SyncWatch - 新規脆弱性収集・対応状況ボード" class="sol-showcase-img" loading="eager" data-sol-img>
-                            </button>
-                        </div>
-                    </div>
-
-                    <p class="sol-showcase-caption" data-sol-caption>直近収集されたセキュリティ課題数、危険度分布、ルール反映状況をひと目で確認できます。</p>
                 </div>
             </div>
         </section>

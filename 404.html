@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html>
+<html lang="ko">
 
 <head>
     <!-- Google Analytics (gtag.js) -->
@@ -13,7 +13,7 @@
     <!-- Google Tag Manager -->
     <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
     new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
-    j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+    j=d.getElementsByTagName(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
     })(window,document,'script','dataLayer','GTM-KPMTVVXN');</script>
     <!-- End Google Tag Manager -->
@@ -47,33 +47,29 @@
         })();
     </script>
     <link rel="icon" href="/favicon.ico" type="image/x-icon">
-    <style>
-        body { margin: 0; font-family: Pretendard, -apple-system, BlinkMacSystemFont, sans-serif; background: #f8fafc; color: #0f172a; display: flex; min-height: 100vh; align-items: center; justify-content: center; padding: 24px; }
-        .notfound-card { max-width: 480px; width: 100%; background: #ffffff; border: 1px solid #e2e8f0; border-radius: 16px; padding: 36px 32px; text-align: center; }
-        .notfound-code { font-size: 0.9rem; font-weight: 700; color: #0e7490; letter-spacing: 0.08em; margin-bottom: 8px; }
-        h1 { font-size: 1.4rem; margin: 0 0 12px; color: #0f172a; }
-        p { font-size: 0.95rem; color: #475569; margin: 0 0 24px; line-height: 1.65; }
-        .notfound-actions { display: flex; gap: 10px; justify-content: center; flex-wrap: wrap; }
-        .notfound-btn { display: inline-block; padding: 10px 18px; border-radius: 8px; font-size: 0.92rem; font-weight: 600; text-decoration: none; }
-        .notfound-btn-primary { background: #0f172a; color: #ffffff; }
-        .notfound-btn-secondary { border: 1px solid #cbd5e1; color: #0f172a; background: #ffffff; }
-    </style>
+    <link rel="stylesheet" as="style" crossorigin href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable.min.css">
+    <link rel="stylesheet" href="/assets/css/style.css">
 </head>
 
-<body>
-    <!-- Google Tag Manager (noscript) -->
-    <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-KPMTVVXN" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
-    <!-- End Google Tag Manager (noscript) -->
-    <main class="notfound-card">
-        <div class="notfound-code">404 NOT FOUND</div>
-        <h1>요청하신 페이지를 찾을 수 없습니다</h1>
-        <p>주소가 변경되었거나 삭제된 페이지입니다. 아래 메뉴에서 엠파시 공식 홈페이지나 기술 문서로 이동하실 수 있습니다.</p>
-        <div class="notfound-actions">
-            <a class="notfound-btn notfound-btn-primary" href="https://empasy.io/">엠파시 홈으로 이동</a>
-            <a class="notfound-btn notfound-btn-secondary" href="https://doc.empasy.com/">기술 문서</a>
-            <a class="notfound-btn notfound-btn-secondary" href="https://demo.empasy.io/">통합 데모</a>
+<body style="background: #f8fafc;">
+    {{> header_ko }}
+    <main style="min-height: calc(100vh - 320px); display: flex; align-items: center; justify-content: center; padding: 120px 24px 72px;">
+        <div style="max-width: 560px; width: 100%; background: #ffffff; border: 1px solid #e2e8f0; border-radius: 16px; padding: 40px 32px; text-align: center; box-shadow: 0 10px 30px -20px rgba(15, 23, 42, 0.16);">
+            <span style="display: inline-block; font-family: var(--font-mono); font-size: 12px; font-weight: 700; color: #0e7490; background: #ecfeff; border: 1px solid #cffafe; border-radius: 999px; padding: 3px 12px; letter-spacing: 0.06em; margin-bottom: 14px;">404 NOT FOUND</span>
+            <h1 style="font-size: 1.55rem; font-weight: 700; margin: 0 0 12px; color: #0f172a; word-break: keep-all;">요청하신 페이지를 찾을 수 없습니다</h1>
+            <p style="font-size: 0.96rem; color: #475569; margin: 0 0 26px; line-height: 1.68; word-break: keep-all;">
+                주소가 변경되었거나 삭제된 페이지입니다.<br>
+                아래 메뉴에서 엠파시 공식 홈페이지나 통합 데모 포털로 이동하실 수 있습니다.
+            </p>
+            <div style="display: flex; gap: 10px; justify-content: center; flex-wrap: wrap;">
+                <a class="btn btn-primary btn-sm" href="/">엠파시 홈으로 이동</a>
+                <a class="btn btn-outline btn-sm" href="https://demo.empasy.io/" target="_blank" rel="noopener noreferrer">통합 데모 포털 &#8599;</a>
+                <a class="btn btn-outline btn-sm" href="https://doc.empasy.com/" target="_blank" rel="noopener noreferrer">기술 문서 &#8599;</a>
+                <a class="btn btn-outline btn-sm" href="/ko/pages/contact.html">도입 문의</a>
+            </div>
         </div>
     </main>
+    {{> footer_ko }}
 </body>
 
 </html>

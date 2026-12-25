@@ -41,14 +41,37 @@ function escapeJsonLd(obj) {
   return JSON.stringify(obj, null, 2).replace(/<\//g, '<\\/');
 }
 
+const KNOWN_PRODUCT_IDS = new Set(PRODUCTS.map((p) => p.id));
+
+const KO_BENEFIT_HEADLINES = {
+  'sync-verse': '코딩 AI가 만든 변경, 사람이 비교하고 승인할 때만 반영합니다',
+  'sync-eta': '화면이 바뀌어도 스스로 고치는 특허 기반 웹·실기기 자동 QA',
+  'sync-llm': '개인정보 유출과 요금 폭탄 걱정 없이 전사 AI를 안전하게 도입하세요',
+  'sync-apim': '코드 수정 없이 서버 통신 지도를 그리고 무중단으로 API를 방어합니다',
+  'sync-boot': '권한·전자결재·암호화까지 갖춘 한국형 표준 백오피스로 바로 시작하세요',
+  'sync-cms': '노코드 편집부터 AI 팩트체크·다국어 발행까지 한 화면에서 운영합니다',
+  'sync-insight': '한글(HWPX)·PDF·사내 DB를 복제 없이 한국어 질문으로 바로 분석하세요',
+  'sync-crawl': 'AI 1회 학습 후 추가 과금 없이 공개 웹 데이터를 안정적으로 수집합니다',
+  'sync-watch': '신규 취약점이 뜨면 우리 시스템 영향만 골라 AI·API·코드 3방향으로 막습니다',
+  'sync-shop': '할인 실수로 인한 역마진을 차단하는 9모듈 MSA 자사몰 플랫폼',
+  'sync-ops': '프로젝트 적자 위험과 하도급 법정 기한을 실시간으로 미리 잡습니다',
+};
+
 function loadCatalogByLocale(lang) {
   const filePath = resolve(repoRoot, 'sites', 'sync-portal', 'public', 'data', CATALOG_FILES[lang]);
   const raw = JSON.parse(readFileSync(filePath, 'utf-8'));
   const map = new Map();
   for (const prod of raw.products || []) {
-    map.set(prod.id, prod);
+    if (KNOWN_PRODUCT_IDS.has(prod.id)) {
+      map.set(prod.id, prod);
+    }
   }
-  const topologyNodes = Array.isArray(raw.topologyNodes) ? raw.topologyNodes : [];
+  const topologyNodes = (Array.isArray(raw.topologyNodes) ? raw.topologyNodes : [])
+    .filter((n) => KNOWN_PRODUCT_IDS.has(n.productId))
+    .map((n) => ({
+      ...n,
+      connectedTo: (n.connectedTo || []).filter((id) => KNOWN_PRODUCT_IDS.has(id)),
+    }));
   return { productMap: map, topologyNodes };
 }
 
@@ -979,7 +1002,7 @@ ${escapeJsonLd(faqJsonLd)}
 
                 <div class="sol-hero-copy">
                     <p class="sol-eyebrow">${escapeHtml(product.categoryLabel)}</p>
-                    <h1 class="sol-title">${escapeHtml(product.headline)}</h1>
+                    <h1 class="sol-title">${escapeHtml(lang === 'ko' && KO_BENEFIT_HEADLINES[product.id] ? KO_BENEFIT_HEADLINES[product.id] : product.headline)}</h1>
                     <p class="sol-subtitle">${escapeHtml(product.subheadline)}</p>
 
                     <div class="sol-actions">
@@ -989,13 +1012,6 @@ ${escapeJsonLd(faqJsonLd)}
                         <a href="${portalProductUrl}" target="_blank" rel="noopener noreferrer" class="sol-secondary-link">${escapeHtml(ui.demoPortalLink)} &#8599;</a>
                     </div>
                 </div>
-
-                <nav class="sol-anchor-nav" aria-label="${escapeHtml(product.name)}">
-                    <a href="#screens">${escapeHtml(ui.navOverview)}</a>
-                    <a href="#features">${escapeHtml(ui.navFeatures)}</a>
-                    <a href="#demo">${escapeHtml(ui.navDemo)}</a>
-                    <a href="#faq">${escapeHtml(ui.navFaq)}</a>
-                </nav>${contextStripHtml}
 
                 <div id="screens" class="sol-showcase-wrap" data-sol-showcase data-sol-product="${escapeHtml(product.name)}">
                     <div class="sol-showcase-tabs" role="tablist" aria-label="${escapeHtml(ui.tabsAria)}">${tabsHtml}
@@ -1025,7 +1041,7 @@ ${escapeJsonLd(faqJsonLd)}
                     </div>
 
                     <p class="sol-showcase-caption" data-sol-caption>${escapeHtml(firstSlide.summary)}</p>
-                </div>
+                </div>${contextStripHtml}
             </div>
         </section>
 

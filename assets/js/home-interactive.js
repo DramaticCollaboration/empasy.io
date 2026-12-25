@@ -159,6 +159,33 @@
       });
     });
 
+    // 1-c. 3-Pillar Solutions Showcase Tabs + #architecture auto-open
+    function activatePillarTab(key) {
+      document.querySelectorAll('[data-pillar-tab]').forEach(function (b) {
+        var active = b.getAttribute('data-pillar-tab') === key;
+        b.classList.toggle('active', active);
+        b.setAttribute('aria-selected', active ? 'true' : 'false');
+      });
+      document.querySelectorAll('[data-pillar-pane]').forEach(function (pane) {
+        pane.classList.toggle('is-active', pane.getAttribute('data-pillar-pane') === key);
+      });
+    }
+    document.querySelectorAll('[data-pillar-tab]').forEach(function (btn) {
+      btn.addEventListener('click', function () {
+        activatePillarTab(btn.getAttribute('data-pillar-tab'));
+      });
+    });
+    function openArchitectureIfTargeted() {
+      if (window.location.hash === '#architecture') {
+        var archDetails = document.getElementById('architecture');
+        if (archDetails && archDetails.tagName === 'DETAILS') {
+          archDetails.open = true;
+        }
+      }
+    }
+    openArchitectureIfTargeted();
+    window.addEventListener('hashchange', openArchitectureIfTargeted);
+
     // 2. Extension Module Category Tabs (All + Filtered)
     function activateExtTab(key) {
       var targetBtn = document.querySelector('[data-ext="' + key + '"]');
@@ -490,6 +517,7 @@
 
     function openLightbox(src, title) {
       if (!lightbox || !lightboxImg || !src) return;
+      lightboxImg.removeAttribute('hidden');
       lightboxImg.setAttribute('src', src);
       lightboxImg.setAttribute('alt', title || '');
       if (lightboxTitle) lightboxTitle.textContent = title || '';
@@ -514,7 +542,7 @@
         openLightbox(previewImg.getAttribute('src'), previewTitle ? previewTitle.textContent : previewImg.getAttribute('alt'));
       });
     }
-    document.querySelectorAll('.ed-flagship-thumb img').forEach(function (img) {
+    document.querySelectorAll('.ed-flagship-thumb img, .emp-sol-thumb img').forEach(function (img) {
       img.addEventListener('click', function () {
         openLightbox(img.getAttribute('src'), img.getAttribute('alt'));
       });

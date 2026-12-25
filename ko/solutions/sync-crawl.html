@@ -142,7 +142,7 @@
 
                 <div class="sol-hero-copy">
                     <p class="sol-eyebrow">SyncVerse 제품군 데이터·AI 모듈 · 웹 데이터 자동 수집</p>
-                    <h1 class="sol-title">AI 1회 학습→저비용 고정 API 수집 · 샘플 검증 자가 복구 · Web-to-RAG</h1>
+                    <h1 class="sol-title">AI 1회 학습 후 추가 과금 없이 공개 웹 데이터를 안정적으로 수집합니다</h1>
                     <p class="sol-subtitle">최초 1회만 AI로 구조를 학습해 반복 수집 시 추가 AI 과금 없이 동작하며, 샘플 검증 통과 자가 복구, 실패 브라우저 녹화 영상, 클린 마크다운 Web-to-RAG, 원격 인증 인계를 지원합니다.</p>
 
                     <div class="sol-actions">
@@ -153,12 +153,68 @@
                     </div>
                 </div>
 
-                <nav class="sol-anchor-nav" aria-label="SyncCrawl">
-                    <a href="#screens">제품 미리보기</a>
-                    <a href="#features">주요 기능</a>
-                    <a href="#demo">바로 체험</a>
-                    <a href="#faq">자주 묻는 질문</a>
-                </nav>
+                <div id="screens" class="sol-showcase-wrap" data-sol-showcase data-sol-product="SyncCrawl">
+                    <div class="sol-showcase-tabs" role="tablist" aria-label="제품 미리보기 선택">
+                            <button type="button" role="tab" class="sol-showcase-tab active"
+                                aria-selected="true"
+                                data-sol-tab
+                                data-slide-title="수집 대상 주소 및 스케줄 관리"
+                                data-slide-route="crawl-admin.empasy.io"
+                                data-slide-summary="대상 웹사이트 주소, 수집 주기, 추출 항목과 변경 대응 옵션을 관리 화면에서 설정합니다."
+                                data-slide-img="/images/screenshots/sync-crawl/screen_02.png"
+                                data-slide-demo="https://crawl-admin.empasy.io/crawl/source"
+                                data-slide-external="true">
+                                수집 사이트 설정
+                            </button>
+                            <button type="button" role="tab" class="sol-showcase-tab"
+                                aria-selected="false"
+                                data-sol-tab
+                                data-slide-title="정규화 및 비식별화 완료 문서 조회"
+                                data-slide-route="crawl-admin.empasy.io"
+                                data-slide-summary="불필요한 요소가 제거되고 정형 항목으로 정리된 수집 결과를 검색·확인합니다."
+                                data-slide-img="/images/screenshots/sync-crawl/screen_03.png"
+                                data-slide-demo="https://crawl-admin.empasy.io/crawl/document"
+                                data-slide-external="true">
+                                정리된 데이터 조회
+                            </button>
+                            <button type="button" role="tab" class="sol-showcase-tab"
+                                aria-selected="false"
+                                data-sol-tab
+                                data-slide-title="속도 제한 및 수집 안전 규칙 관리"
+                                data-slide-route="crawl-admin.empasy.io"
+                                data-slide-summary="요청 간격 제한과 웹사이트 수집 허용 기준 준수 상태를 관리해 안정적으로 데이터를 수집합니다."
+                                data-slide-img="/images/screenshots/sync-crawl/screen_04.png"
+                                data-slide-demo="https://crawl-admin.empasy.io/crawl/compliance"
+                                data-slide-external="true">
+                                안전 수집 정책
+                            </button>
+                    </div>
+
+                    <div class="sol-showcase-frame">
+                        <div class="sol-showcase-bar">
+                            <div class="sol-showcase-bar-left">
+                                <span class="sol-showcase-title" data-sol-title>수집 대상 주소 및 스케줄 관리</span>
+                                <span class="sol-showcase-route is-mono" data-sol-route>crawl-admin.empasy.io</span>
+                            </div>
+                            <div class="sol-showcase-bar-actions">
+                                <button type="button" class="sol-zoom-btn" data-sol-zoom aria-label="미리보기 확대">확대</button>
+                                <a href="https://crawl-admin.empasy.io/crawl/source" target="_blank" rel="noopener noreferrer" class="sol-demo-link" data-sol-demo-link>
+                                    <span class="sol-link-desktop">라이브 환경 열기</span>
+                                    <span class="sol-link-mobile">열기</span>
+                                    <span aria-hidden="true">&#8599;</span>
+                                </a>
+                            </div>
+                        </div>
+
+                        <div class="sol-showcase-viewport">
+                            <button type="button" class="sol-img-btn" data-sol-img-btn aria-label="SyncCrawl 수집 대상 주소 및 스케줄 관리">
+                                <img src="/images/screenshots/sync-crawl/screen_02.png" alt="SyncCrawl - 수집 대상 주소 및 스케줄 관리" class="sol-showcase-img" loading="eager" data-sol-img>
+                            </button>
+                        </div>
+                    </div>
+
+                    <p class="sol-showcase-caption" data-sol-caption>대상 웹사이트 주소, 수집 주기, 추출 항목과 변경 대응 옵션을 관리 화면에서 설정합니다.</p>
+                </div>
                 <div class="sol-context-strip">
                     <div class="sol-context-row">
                         <div class="sol-context-current">
@@ -232,69 +288,6 @@
                         </div>
                         <div class="sol-mini-foundation">SyncBoot 공통 업무 기반 · 개발 키트 SyncSDK (doc.empasy.com/sdk/)</div>
                     </div>
-                </div>
-
-                <div id="screens" class="sol-showcase-wrap" data-sol-showcase data-sol-product="SyncCrawl">
-                    <div class="sol-showcase-tabs" role="tablist" aria-label="제품 미리보기 선택">
-                            <button type="button" role="tab" class="sol-showcase-tab active"
-                                aria-selected="true"
-                                data-sol-tab
-                                data-slide-title="수집 대상 주소 및 스케줄 관리"
-                                data-slide-route="crawl-admin.empasy.io"
-                                data-slide-summary="대상 웹사이트 주소, 수집 주기, 추출 항목과 변경 대응 옵션을 관리 화면에서 설정합니다."
-                                data-slide-img="/images/screenshots/sync-crawl/screen_02.png"
-                                data-slide-demo="https://crawl-admin.empasy.io/crawl/source"
-                                data-slide-external="true">
-                                수집 사이트 설정
-                            </button>
-                            <button type="button" role="tab" class="sol-showcase-tab"
-                                aria-selected="false"
-                                data-sol-tab
-                                data-slide-title="정규화 및 비식별화 완료 문서 조회"
-                                data-slide-route="crawl-admin.empasy.io"
-                                data-slide-summary="불필요한 요소가 제거되고 정형 항목으로 정리된 수집 결과를 검색·확인합니다."
-                                data-slide-img="/images/screenshots/sync-crawl/screen_03.png"
-                                data-slide-demo="https://crawl-admin.empasy.io/crawl/document"
-                                data-slide-external="true">
-                                정리된 데이터 조회
-                            </button>
-                            <button type="button" role="tab" class="sol-showcase-tab"
-                                aria-selected="false"
-                                data-sol-tab
-                                data-slide-title="속도 제한 및 수집 안전 규칙 관리"
-                                data-slide-route="crawl-admin.empasy.io"
-                                data-slide-summary="요청 간격 제한과 웹사이트 수집 허용 기준 준수 상태를 관리해 안정적으로 데이터를 수집합니다."
-                                data-slide-img="/images/screenshots/sync-crawl/screen_04.png"
-                                data-slide-demo="https://crawl-admin.empasy.io/crawl/compliance"
-                                data-slide-external="true">
-                                안전 수집 정책
-                            </button>
-                    </div>
-
-                    <div class="sol-showcase-frame">
-                        <div class="sol-showcase-bar">
-                            <div class="sol-showcase-bar-left">
-                                <span class="sol-showcase-title" data-sol-title>수집 대상 주소 및 스케줄 관리</span>
-                                <span class="sol-showcase-route is-mono" data-sol-route>crawl-admin.empasy.io</span>
-                            </div>
-                            <div class="sol-showcase-bar-actions">
-                                <button type="button" class="sol-zoom-btn" data-sol-zoom aria-label="미리보기 확대">확대</button>
-                                <a href="https://crawl-admin.empasy.io/crawl/source" target="_blank" rel="noopener noreferrer" class="sol-demo-link" data-sol-demo-link>
-                                    <span class="sol-link-desktop">라이브 환경 열기</span>
-                                    <span class="sol-link-mobile">열기</span>
-                                    <span aria-hidden="true">&#8599;</span>
-                                </a>
-                            </div>
-                        </div>
-
-                        <div class="sol-showcase-viewport">
-                            <button type="button" class="sol-img-btn" data-sol-img-btn aria-label="SyncCrawl 수집 대상 주소 및 스케줄 관리">
-                                <img src="/images/screenshots/sync-crawl/screen_02.png" alt="SyncCrawl - 수집 대상 주소 및 스케줄 관리" class="sol-showcase-img" loading="eager" data-sol-img>
-                            </button>
-                        </div>
-                    </div>
-
-                    <p class="sol-showcase-caption" data-sol-caption>대상 웹사이트 주소, 수집 주기, 추출 항목과 변경 대응 옵션을 관리 화면에서 설정합니다.</p>
                 </div>
             </div>
         </section>
