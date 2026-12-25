@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html>
+<html lang="ko">
 
 <head>
     <!-- Google Analytics (gtag.js) -->
@@ -13,7 +13,7 @@
     <!-- Google Tag Manager -->
     <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
     new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
-    j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+    j=d.getElementsByTagName(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
     })(window,document,'script','dataLayer','GTM-KPMTVVXN');</script>
     <!-- End Google Tag Manager -->
@@ -47,33 +47,265 @@
         })();
     </script>
     <link rel="icon" href="/favicon.ico" type="image/x-icon">
-    <style>
-        body { margin: 0; font-family: Pretendard, -apple-system, BlinkMacSystemFont, sans-serif; background: #f8fafc; color: #0f172a; display: flex; min-height: 100vh; align-items: center; justify-content: center; padding: 24px; }
-        .notfound-card { max-width: 480px; width: 100%; background: #ffffff; border: 1px solid #e2e8f0; border-radius: 16px; padding: 36px 32px; text-align: center; }
-        .notfound-code { font-size: 0.9rem; font-weight: 700; color: #0e7490; letter-spacing: 0.08em; margin-bottom: 8px; }
-        h1 { font-size: 1.4rem; margin: 0 0 12px; color: #0f172a; }
-        p { font-size: 0.95rem; color: #475569; margin: 0 0 24px; line-height: 1.65; }
-        .notfound-actions { display: flex; gap: 10px; justify-content: center; flex-wrap: wrap; }
-        .notfound-btn { display: inline-block; padding: 10px 18px; border-radius: 8px; font-size: 0.92rem; font-weight: 600; text-decoration: none; }
-        .notfound-btn-primary { background: #0f172a; color: #ffffff; }
-        .notfound-btn-secondary { border: 1px solid #cbd5e1; color: #0f172a; background: #ffffff; }
-    </style>
+    <link rel="stylesheet" as="style" crossorigin href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable.min.css">
+  <link rel="stylesheet" crossorigin href="/assets/style-BqkO9Tg8.css">
 </head>
 
-<body>
+<body style="background: #f8fafc;">
     <!-- Google Tag Manager (noscript) -->
     <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-KPMTVVXN" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <!-- End Google Tag Manager (noscript) -->
-    <main class="notfound-card">
-        <div class="notfound-code">404 NOT FOUND</div>
-        <h1>요청하신 페이지를 찾을 수 없습니다</h1>
-        <p>주소가 변경되었거나 삭제된 페이지입니다. 아래 메뉴에서 엠파시 공식 홈페이지나 기술 문서로 이동하실 수 있습니다.</p>
-        <div class="notfound-actions">
-            <a class="notfound-btn notfound-btn-primary" href="https://empasy.io/">엠파시 홈으로 이동</a>
-            <a class="notfound-btn notfound-btn-secondary" href="https://doc.empasy.com/">기술 문서</a>
-            <a class="notfound-btn notfound-btn-secondary" href="https://demo.empasy.io/">통합 데모</a>
+    <header class="glass-header">
+        <div class="container nav-container">
+            <div class="logo">
+                <a href="/" aria-label="엠파시 홈">
+                    <img src="/images/logo.svg" alt="EMPASY" class="logo-img">
+                </a>
+            </div>
+            <button type="button" class="mobile-menu-btn" aria-label="메뉴 열기" aria-expanded="false" aria-controls="emp-nav-links">
+                <svg class="icon-hamburger" viewBox="0 0 24 24" width="22" height="22" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <line x1="3" y1="6" x2="21" y2="6"></line>
+                    <line x1="3" y1="12" x2="21" y2="12"></line>
+                    <line x1="3" y1="18" x2="21" y2="18"></line>
+                </svg>
+                <svg class="icon-close" viewBox="0 0 24 24" width="22" height="22" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <line x1="18" y1="6" x2="6" y2="18"></line>
+                    <line x1="6" y1="6" x2="18" y2="18"></line>
+                </svg>
+            </button>
+            <nav id="emp-nav-links" class="nav-links" aria-label="주요 메뉴">
+                <div class="dropdown dropdown-mega-host">
+                    <a href="/#architecture" class="dropbtn">솔루션
+                        <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"></polyline></svg>
+                    </a>
+                    <div class="dropdown-content dropdown-mega-solutions">
+                        <div class="emp-mega-grid">
+                            <div class="emp-mega-col">
+                                <span class="dropdown-group-heading">핵심 업무 6종</span>
+                                <a href="/ko/solutions/sync-verse.html"><strong>SyncVerse</strong> · 5단계 설계·15종+ AI·승인</a>
+                                <a href="/ko/solutions/sync-eta.html"><strong>SyncETA</strong> · 특허 등록 웹·실기기 QA</a>
+                                <a href="/ko/solutions/sync-llm.html"><strong>SyncLLM</strong> · 중개수수료 0%·AI 기본법</a>
+                                <a href="/ko/solutions/sync-apim.html"><strong>SyncAPIM</strong> · 서버 통신 지도·가상 패치</a>
+                                <a href="/ko/solutions/sync-boot.html"><strong>SyncBoot</strong> · 50여 종+ SI 기반·권한</a>
+                                <a href="/ko/solutions/sync-cms.html"><strong>SyncCMS</strong> · 노코드·팩트체크·SEO/GEO</a>
+                            </div>
+                            <div class="emp-mega-col">
+                                <span class="dropdown-group-heading">데이터 · 분석 (2종)</span>
+                                <a href="/ko/solutions/sync-insight.html"><strong>SyncInsight</strong> · 자연어 기반 데이터 조회</a>
+                                <a href="/ko/solutions/sync-crawl.html"><strong>SyncCrawl</strong> · 공개 웹 자료 수집</a>
+                                <span class="dropdown-group-heading">보안 관리 (1종)</span>
+                                <a href="/ko/solutions/sync-watch.html"><strong>SyncWatch</strong> · 보안 취약점·규칙 관리</a>
+                                <span class="dropdown-group-heading">쇼핑몰 · 사업운영 (2종)</span>
+                                <a href="/ko/solutions/sync-shop.html"><strong>SyncShop</strong> · 쇼핑몰 운영·가격 관리</a>
+                                <a href="/ko/solutions/sync-ops.html"><strong>SyncOps</strong> · 프로젝트 손익·인력 관리</a>
+                            </div>
+                            <div class="emp-mega-col">
+                                <span class="dropdown-group-heading">빠른 안내</span>
+                                <a href="/#architecture">SyncVerse 제품군 11종 구성도</a>
+                                <a href="/#finder">맞춤 구성 진단</a>
+                                <a href="/ko/download_eta.html">SyncETA PC 앱 다운로드</a>
+                                <a href="https://doc.empasy.com/sdk/" target="_blank" rel="noopener noreferrer">개발 키트 SyncSDK &#8599;</a>
+                                <a href="/downloads/proposals/SyncVerse_Catalog.pdf" target="_blank" rel="noopener noreferrer">전제품 한눈에보기 PDF &#8599;</a>
+                                <a href="https://doc.empasy.com/" target="_blank" rel="noopener noreferrer">개발자 기술 문서 &#8599;</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+    
+                <a href="/#finder">맞춤 구성 진단</a>
+                <a href="/ko/pages/clients.html">고객 사례</a>
+    
+                <div class="dropdown">
+                    <a href="/ko/pages/vision.html" class="dropbtn">회사 소개
+                        <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"></polyline></svg>
+                    </a>
+                    <div class="dropdown-content">
+                        <a href="/ko/pages/vision.html">비전 및 벤처 인증</a>
+                        <a href="/ko/pages/team.html">팀 소개</a>
+                        <a href="/ko/pages/careers.html">채용 안내</a>
+                        <a href="/ko/pages/faq.html">자주 묻는 질문</a>
+                        <a href="/ko/blog/blog.html">엠파시 인사이트</a>
+                    </div>
+                </div>
+    
+                <a href="https://demo.empasy.io/" target="_blank" rel="noopener noreferrer">라이브 데모 &#8599;</a>
+            </nav>
+            <div class="nav-actions">
+                <div class="lang-switch" role="navigation" aria-label="언어 선택">
+                    <a href="/" data-lang="ko" class="active" aria-current="page">KO</a>
+                    <a href="/en/pages/index.html" data-lang="en">EN</a>
+                    <a href="/ja/pages/index.html" data-lang="ja">JA</a>
+                </div>
+                <a href="/ko/pages/contact.html" class="btn btn-primary btn-sm">도입 문의</a>
+            </div>
+        </div>
+    </header>
+    <script>
+    (function () {
+        var nav = document.querySelector('.glass-header .nav-container');
+        if (!nav || nav.dataset.empNavBound === 'true') return;
+        nav.dataset.empNavBound = 'true';
+        var btn = nav.querySelector('.mobile-menu-btn');
+        var links = nav.querySelector('.nav-links');
+        var actions = nav.querySelector('.nav-actions');
+        var setOpen = function (open) {
+            nav.classList.toggle('active', open);
+            if (links) links.classList.toggle('active', open);
+            if (actions) actions.classList.toggle('active', open);
+            document.documentElement.classList.toggle('mobile-menu-open', open);
+            document.body.classList.toggle('mobile-menu-open', open);
+            if (btn) {
+                btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+                btn.setAttribute('aria-label', open ? '메뉴 닫기' : '메뉴 열기');
+            }
+            if (!open) nav.scrollTop = 0;
+        };
+        if (btn) {
+            btn.addEventListener('click', function () {
+                setOpen(!nav.classList.contains('active'));
+            });
+        }
+        nav.querySelectorAll('.dropdown > .dropbtn').forEach(function (drop) {
+            drop.addEventListener('click', function (e) {
+                if (window.innerWidth <= 1023) {
+                    e.preventDefault();
+                    var parent = drop.parentElement;
+                    nav.querySelectorAll('.dropdown').forEach(function (d) {
+                        if (d !== parent) d.classList.remove('open');
+                    });
+                    parent.classList.toggle('open');
+                }
+            });
+        });
+        nav.querySelectorAll('a:not(.dropbtn)').forEach(function (a) {
+            a.addEventListener('click', function () {
+                if (window.innerWidth <= 1023 && nav.classList.contains('active')) {
+                    setOpen(false);
+                }
+            });
+        });
+        document.addEventListener('keydown', function (e) {
+            if (e.key === 'Escape' && nav.classList.contains('active')) setOpen(false);
+        });
+        window.addEventListener('resize', function () {
+            if (window.innerWidth > 1023 && nav.classList.contains('active')) setOpen(false);
+        });
+        var syncEmpasyLocaleCookies = function (lang) {
+            var siteLocale = lang === 'en' ? 'en-US' : (lang === 'ja' ? 'ja-JP' : 'ko-KR');
+            var adminLocale = lang === 'ko' ? 'ko-KR' : 'en-US';
+            var host = window.location.hostname || '';
+            var domainPart = (host === 'empasy.io' || host.endsWith('.empasy.io')) ? '; domain=.empasy.io' : '';
+            var securePart = window.location.protocol === 'https:' ? '; Secure' : '';
+            var attrs = '; path=/; max-age=31536000; SameSite=Lax' + domainPart + securePart;
+            try {
+                document.cookie = 'empasy_site_locale=' + encodeURIComponent(siteLocale) + attrs;
+                document.cookie = 'empasy_locale=' + encodeURIComponent(adminLocale) + attrs;
+            } catch (err) {}
+        };
+        syncEmpasyLocaleCookies('ko');
+        var path = window.location.pathname || '/';
+        var m = path.match(/\/(ko|en|ja)\/(.*)/);
+        nav.querySelectorAll('.lang-switch a[data-lang]').forEach(function (a) {
+            if (a.dataset.langBound === 'true') return;
+            a.dataset.langBound = 'true';
+            var target = a.getAttribute('data-lang');
+            var url = target === 'ko' ? '/' : '/' + target + '/pages/index.html';
+            if (m) {
+                var sub = m[2] || 'pages/index.html';
+                if (target === 'ko' && (sub === 'pages/index.html' || sub === 'pages/' || sub === '')) {
+                    url = '/';
+                } else {
+                    url = '/' + target + '/' + sub;
+                }
+            }
+            a.setAttribute('href', url);
+            a.addEventListener('click', function () {
+                try { localStorage.setItem('preferred_lang', target); } catch (err) {}
+                syncEmpasyLocaleCookies(target);
+            });
+        });
+    })();
+    </script>
+    <main style="min-height: calc(100vh - 320px); display: flex; align-items: center; justify-content: center; padding: 120px 24px 72px;">
+        <div style="max-width: 560px; width: 100%; background: #ffffff; border: 1px solid #e2e8f0; border-radius: 16px; padding: 40px 32px; text-align: center; box-shadow: 0 10px 30px -20px rgba(15, 23, 42, 0.16);">
+            <span style="display: inline-block; font-family: var(--font-mono); font-size: 12px; font-weight: 700; color: #0e7490; background: #ecfeff; border: 1px solid #cffafe; border-radius: 999px; padding: 3px 12px; letter-spacing: 0.06em; margin-bottom: 14px;">404 NOT FOUND</span>
+            <h1 style="font-size: 1.55rem; font-weight: 700; margin: 0 0 12px; color: #0f172a; word-break: keep-all;">요청하신 페이지를 찾을 수 없습니다</h1>
+            <p style="font-size: 0.96rem; color: #475569; margin: 0 0 26px; line-height: 1.68; word-break: keep-all;">
+                주소가 변경되었거나 삭제된 페이지입니다.<br>
+                아래 메뉴에서 엠파시 공식 홈페이지나 통합 데모 포털로 이동하실 수 있습니다.
+            </p>
+            <div style="display: flex; gap: 10px; justify-content: center; flex-wrap: wrap;">
+                <a class="btn btn-primary btn-sm" href="/">엠파시 홈으로 이동</a>
+                <a class="btn btn-outline btn-sm" href="https://demo.empasy.io/" target="_blank" rel="noopener noreferrer">통합 데모 포털 &#8599;</a>
+                <a class="btn btn-outline btn-sm" href="https://doc.empasy.com/" target="_blank" rel="noopener noreferrer">기술 문서 &#8599;</a>
+                <a class="btn btn-outline btn-sm" href="/ko/pages/contact.html">도입 문의</a>
+            </div>
         </div>
     </main>
+    <footer class="footer">
+        <div class="container">
+            <div style="display: grid; grid-template-columns: 1.5fr 1fr 1fr 1.2fr; gap: 36px; padding-bottom: 36px; border-bottom: 1px solid #e2e8f0;" class="emp-footer-grid">
+                <div>
+                    <a href="/" aria-label="엠파시 공식 홈페이지">
+                        <img src="/images/logo.svg" alt="EMPASY" style="height: 22px; width: auto; margin-bottom: 14px;">
+                    </a>
+                    <p style="font-size: 14px; line-height: 1.7; color: #475569; max-width: 320px;">
+                        웹·사내시스템·자동점검·AI·보안까지 11개 기업 업무 모듈을 하나의 기반으로 연결하는 실무형 기업 소프트웨어 SyncVerse 제품군을 만듭니다.
+                    </p>
+                </div>
+                <div>
+                    <h4 style="font-size: 13.5px; font-weight: 700; color: #0f172a; margin-bottom: 12px;">핵심 업무 영역 6종</h4>
+                    <ul style="display: flex; flex-direction: column; gap: 8px; font-size: 14px;">
+                        <li><a href="/ko/solutions/sync-verse.html">협업·승인 통합 (SyncVerse)</a></li>
+                        <li><a href="/ko/solutions/sync-eta.html">자동 화면 점검 (SyncETA)</a></li>
+                        <li><a href="/ko/solutions/sync-llm.html">AI 비용·보안 (SyncLLM)</a></li>
+                        <li><a href="/ko/solutions/sync-apim.html">API 연동 보안 (SyncAPIM)</a></li>
+                        <li><a href="/ko/solutions/sync-boot.html">사내 관리 시스템 (SyncBoot)</a></li>
+                        <li><a href="/ko/solutions/sync-cms.html">웹사이트·다국어 (SyncCMS)</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 style="font-size: 13.5px; font-weight: 700; color: #0f172a; margin-bottom: 12px;">회사 및 사례</h4>
+                    <ul style="display: flex; flex-direction: column; gap: 9px; font-size: 14px;">
+                        <li><a href="/ko/pages/clients.html">고객 사례</a></li>
+                        <li><a href="/ko/pages/team.html">팀 소개</a></li>
+                        <li><a href="/ko/pages/vision.html">비전 · 벤처 인증</a></li>
+                        <li><a href="/ko/pages/careers.html">채용 안내</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 style="font-size: 13.5px; font-weight: 700; color: #0f172a; margin-bottom: 12px;">체험 · 문서 · 문의</h4>
+                    <ul style="display: flex; flex-direction: column; gap: 9px; font-size: 14px;">
+                        <li><a href="https://demo.empasy.io/" target="_blank" rel="noopener noreferrer">통합 데모 포털 &#8599;</a></li>
+                        <li><a href="https://www.youtube.com/@empasy" target="_blank" rel="noopener noreferrer">공식 YouTube 시연 영상 &#8599;</a></li>
+                        <li><a href="/ko/download_eta.html">SyncETA 다운로드</a></li>
+                        <li><a href="https://doc.empasy.com/" target="_blank" rel="noopener noreferrer">개발자 기술 문서 &#8599;</a></li>
+                        <li><a href="https://doc.empasy.com/sdk/" target="_blank" rel="noopener noreferrer">개발 키트 SyncSDK &#8599;</a></li>
+                        <li><a href="/ko/pages/contact.html">도입·파트너 상담 문의</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom" style="padding-top: 24px; text-align: left;">
+                <address class="emp-legal-list">
+                    <span class="emp-legal-seg"><strong style="color: #0f172a;">주식회사 엠파시</strong></span>
+                    <span class="emp-legal-seg">대표이사 오병문</span>
+                    <span class="emp-legal-seg">사업자등록번호 547-81-03408</span>
+                    <span class="emp-legal-seg is-wrap">혁신성장유형 벤처기업 확인 (제 20261111030084 호)</span>
+                    <span class="emp-legal-seg is-wrap">정식 등록특허 제10-2979038호 (2026.06 등록) · 기업부설연구소</span>
+                    <span class="emp-legal-seg is-wrap">서울 금천구 가산디지털1로 205-27 2층 208호</span>
+                    <span class="emp-legal-seg">도입 문의 <a href="mailto:poh@empasy.com" style="color: #0e7490; text-decoration: underline;">poh@empasy.com</a></span>
+                    <span class="emp-legal-seg">대표번호 <a href="tel:0507-1360-8169" style="color: #0f172a;">0507-1360-8169</a></span>
+                    <span class="emp-legal-seg"><a href="/ko/pages/terms.html">이용약관</a></span>
+                    <span class="emp-legal-seg"><a href="/ko/pages/privacy.html">개인정보 처리방침</a></span>
+                </address>
+                <p style="color: #64748b; font-size: 12px; margin-top: 8px;">&copy; 2026 Empasy Inc. All rights reserved.</p>
+            </div>
+        </div>
+        <style>
+          @media (max-width: 900px) { .emp-footer-grid { grid-template-columns: 1fr 1fr !important; } }
+          @media (max-width: 560px) { .emp-footer-grid { grid-template-columns: 1fr !important; } }
+        </style>
+    </footer>
 </body>
 
 </html>

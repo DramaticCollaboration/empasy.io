@@ -27,124 +27,6 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" as="style" crossorigin href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable.min.css">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-    <style>
-        .contact-hero {
-            padding: 108px 0 36px;
-            text-align: center;
-        }
-        .contact-hero h1 {
-            font-size: clamp(2rem, 4.5vw, 2.8rem);
-            font-weight: 700;
-            color: #0f172a;
-            margin-bottom: 0.85rem;
-            letter-spacing: -0.025em;
-        }
-        .contact-hero p {
-            font-size: 1.06rem;
-            color: #475569;
-            max-width: 680px;
-            margin: 0 auto;
-            line-height: 1.7;
-        }
-        .contact-channels {
-            margin-top: 1.75rem;
-            display: flex;
-            justify-content: center;
-            gap: 1rem;
-            flex-wrap: wrap;
-        }
-        .contact-channel-card {
-            background: #ffffff;
-            border: 1px solid #e2e8f0;
-            border-radius: 10px;
-            padding: 0.85rem 1.25rem;
-            display: inline-flex;
-            align-items: center;
-            gap: 12px;
-            box-shadow: 0 2px 8px -6px rgba(15, 23, 42, 0.08);
-        }
-        .contact-channel-pill {
-            background: #f1f5f9;
-            border: 1px solid #e2e8f0;
-            color: #0f172a;
-            padding: 4px 10px;
-            border-radius: 6px;
-            font-weight: 700;
-            font-size: 0.82rem;
-        }
-        .contact-channel-link {
-            color: #0e7490;
-            font-weight: 700;
-            text-decoration: none;
-            font-size: 1rem;
-        }
-        .contact-channel-link:hover {
-            text-decoration: underline;
-        }
-        .sla-banner {
-            background: #f8fafc;
-            border: 1px solid #e2e8f0;
-            border-radius: 12px;
-            padding: 1.25rem 1.5rem;
-            margin: 0 auto 2rem;
-            max-width: 800px;
-            display: flex;
-            align-items: flex-start;
-            gap: 1rem;
-            text-align: left;
-        }
-        .sla-banner-icon {
-            width: 40px;
-            height: 40px;
-            border-radius: 10px;
-            background: #ecfeff;
-            border: 1px solid #cffafe;
-            color: #0e7490;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            font-size: 1.1rem;
-            flex-shrink: 0;
-        }
-        .roadmap-grid {
-            display: grid;
-            grid-template-columns: repeat(3, minmax(0, 1fr));
-            gap: 1rem;
-        }
-        @media (max-width: 767px) {
-            .roadmap-grid {
-                grid-template-columns: 1fr;
-            }
-        }
-        .roadmap-step-card {
-            background: #ffffff;
-            border: 1px solid #e2e8f0;
-            border-radius: 12px;
-            padding: 1.25rem;
-            text-align: left;
-        }
-        .roadmap-step-no {
-            font-family: var(--font-mono);
-            font-size: 0.78rem;
-            font-weight: 700;
-            color: #0e7490;
-            text-transform: uppercase;
-            margin-bottom: 0.35rem;
-        }
-        .roadmap-step-title {
-            font-size: 1rem;
-            font-weight: 700;
-            color: #0f172a;
-            margin-bottom: 0.45rem;
-        }
-        .roadmap-step-desc {
-            color: #475569;
-            font-size: 0.88rem;
-            line-height: 1.6;
-            margin: 0;
-        }
-    </style>
     <meta name="geo.region" content="KR-11" />
     <meta name="geo.placename" content="Seoul" />
     <meta name="geo.position" content="37.5665;126.9780" />
@@ -160,7 +42,7 @@
   <script type="module" crossorigin src="/assets/modulepreload-polyfill-Dezn_h7o.js"></script>
   <script type="module" crossorigin src="/assets/i18n-9IqSWJq_.js"></script>
   <script type="module" crossorigin src="/assets/contact-DuOCf5Gq.js"></script>
-  <link rel="stylesheet" crossorigin href="/assets/style-Dy0klVM-.css">
+  <link rel="stylesheet" crossorigin href="/assets/style-BqkO9Tg8.css">
 </head>
 <body>
     <!-- Google Tag Manager (noscript) -->
@@ -339,59 +221,61 @@
     </script>
 
     <main class="container">
-        <div class="contact-hero">
-            <p class="ed-eyebrow">도입 상담 · 기술 문의</p>
-            <h1>도입 및 기술 문의</h1>
-            <p>우리 회사 업무 환경에 알맞은 SyncVerse 제품군 솔루션 도입과 사전 시범 검증 진행 방안을 안내해 드립니다.</p>
-
-            <div class="contact-channels">
-                <div class="contact-channel-card">
-                    <span class="contact-channel-pill">도입 문의</span>
-                    <a href="mailto:poh@empasy.com" class="contact-channel-link">poh@empasy.com</a>
-                </div>
-                <div class="contact-channel-card">
-                    <span class="contact-channel-pill">대표번호</span>
-                    <a href="tel:0507-1360-8169" class="contact-channel-link">0507-1360-8169</a>
-                </div>
-            </div>
-        </div>
-
-        <section class="section pt-0" style="padding-bottom: 64px;">
-            <!-- 24h SLA Guarantee Banner -->
-            <div class="sla-banner">
-                <div class="sla-banner-icon" aria-hidden="true"><i class="fas fa-user-shield"></i></div>
+        <div class="emp-contact-split">
+            <!-- Left Sticky Context Column -->
+            <aside class="emp-contact-aside">
                 <div>
-                    <div style="font-weight: 700; color: #0f172a; font-size: 0.98rem;">영업일 24시간 이내 전담 엔지니어 직접 회신</div>
-                    <div style="color: #475569; font-size: 0.9rem; margin-top: 4px; line-height: 1.6;">접수된 모든 문의는 영업일 기준 24시간 이내에 실무 엔지니어가 환경을 검토한 뒤 1:1 맞춤 도입 안내서와 사전 시범 검증 방안을 직접 회신합니다.</div>
+                    <p class="ed-eyebrow">도입 상담 · 2주 파일럿 · 기술 문의</p>
+                    <h1>도입 및 기술 문의</h1>
+                    <p class="emp-contact-aside-desc">
+                        접수된 모든 문의는 영업일 24시간 이내에 전담 아키텍트가 직접 검토하고 맞춤 구성과 파일럿 진행 방안을 회신합니다.
+                    </p>
                 </div>
-            </div>
 
-            <!-- 3-Step Enterprise Adoption Roadmap -->
-            <div style="max-width: 800px; margin: 0 auto 2.25rem;">
-                <div style="text-align: center; margin-bottom: 1.25rem;">
-                    <p class="ed-kicker" style="margin-bottom: 4px;">도입 절차</p>
-                    <h2 style="font-size: 1.35rem; color: #0f172a; margin: 0; font-weight: 700;">3단계 도입 안내</h2>
-                </div>
-                <div class="roadmap-grid">
-                    <div class="roadmap-step-card">
-                        <div class="roadmap-step-no">STEP 01</div>
-                        <div class="roadmap-step-title">업무 환경 및 요구사항 상담</div>
-                        <p class="roadmap-step-desc">현재 운영 중인 시스템 환경과 보안 기준을 확인하고 가장 필요한 모듈을 안내합니다. (1~2일)</p>
+                <div class="emp-contact-direct-list">
+                    <div class="emp-contact-direct-item">
+                        <span>이메일 직통</span>
+                        <a href="mailto:poh@empasy.com">poh@empasy.com</a>
                     </div>
-                    <div class="roadmap-step-card">
-                        <div class="roadmap-step-no">STEP 02 · 전액 차감</div>
-                        <div class="roadmap-step-title">2~4주 유상 PoC (본계약 전액 차감)</div>
-                        <p class="roadmap-step-desc">실제 사내 환경에서 효과를 수치로 확인하며, 유상 PoC 비용은 본계약 전환 시 100% 전액 차감됩니다.</p>
-                    </div>
-                    <div class="roadmap-step-card">
-                        <div class="roadmap-step-no">STEP 03 · 3단계 에디션</div>
-                        <div class="roadmap-step-title">Standard · Professional · Enterprise</div>
-                        <p class="roadmap-step-desc">구독(24h), 온프레미스 영구(4h), 폐쇄망·A2A·소스 임치(비상 2h) 및 파트너 공동제안을 지원합니다.</p>
+                    <div class="emp-contact-direct-item">
+                        <span>대표번호</span>
+                        <a href="tel:0507-1360-8169">0507-1360-8169</a>
                     </div>
                 </div>
-            </div>
 
-            <div class="contact-form">
+                <div class="emp-contact-timeline">
+                    <div class="emp-contact-timeline-title">부담 없는 3단계 도입 흐름</div>
+                    <div class="emp-contact-step">
+                        <span class="emp-contact-step-no">01</span>
+                        <div>
+                            <strong>무료 현황 진단 · 30분 상담</strong>
+                            현재 업무 환경과 보안 기준을 확인해 가장 효과가 빠른 시작 모듈을 제안합니다.
+                        </div>
+                    </div>
+                    <div class="emp-contact-step">
+                        <span class="emp-contact-step-no">02</span>
+                        <div>
+                            <strong>1개 업무 2주 파일럿 검증</strong>
+                            실제 사내 환경에서 개선 효과를 먼저 검증합니다. (유상 PoC 시 본계약 100% 차감)
+                        </div>
+                    </div>
+                    <div class="emp-contact-step">
+                        <span class="emp-contact-step-no">03</span>
+                        <div>
+                            <strong>Standard · Professional · Enterprise</strong>
+                            클라우드 구독부터 사내 폐쇄망 구축·소스 임치·파트너 공동제안까지 지원합니다.
+                        </div>
+                    </div>
+                </div>
+
+                <div style="display: flex; gap: 8px; flex-wrap: wrap;">
+                    <a href="https://demo.empasy.io/" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-sm">라이브 데모 먼저 체험 &#8599;</a>
+                    <a href="/downloads/proposals/SyncVerse_Catalog.pdf" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-sm">2p 카탈로그 PDF &#8599;</a>
+                </div>
+            </aside>
+
+            <!-- Right Immediate Form Column (Above the Fold!) -->
+            <section class="contact-form" style="margin: 0; max-width: none;" aria-label="도입 문의 작성 양식">
                 <form id="contactForm">
                     <div class="grid grid-2">
                         <div class="form-group">
@@ -460,11 +344,11 @@
                                     <span class="ed-topic-desc">실원가 손익, 보증·지급 기한, 외부 연동 보안 점검</span>
                                 </span>
                             </label>
-                            <label class="ed-topic-item">
+                            <label class="ed-topic-item emp-topic-full">
                                 <input type="checkbox" name="inquiryTopic" data-topic-key="partner" value="SI·보안·클라우드 파트너 공동제안">
                                 <span class="ed-topic-text">
-                                    <span class="ed-topic-title">파트너 공동제안 · 채널 협력</span>
-                                    <span class="ed-topic-desc">24~48h 프리세일즈 지원, 공동제안서·데모, 채널 보호</span>
+                                    <span class="ed-topic-title">SI · 보안 · 클라우드 파트너 공동제안 · 채널 협력</span>
+                                    <span class="ed-topic-desc">24~48h 프리세일즈 지원, 공동제안서·데모 및 채널 보호 지원</span>
                                 </span>
                             </label>
                         </div>
@@ -480,9 +364,8 @@
                         <textarea id="message" class="form-control" placeholder="도입 대상 업무, 검토 일정, 보안 요건 등 문의 사항을 입력해 주십시오." required></textarea>
                     </div>
 
-                    <!-- Enterprise Options -->
                     <div class="enterprise-options-box">
-                        <div class="enterprise-options-title"><i class="fas fa-shield-alt" style="color: #0e7490;"></i> 보안 및 사전 검증 옵션 (선택)</div>
+                        <div class="enterprise-options-title">보안 및 사전 검증 옵션 (선택)</div>
                         <div class="enterprise-option-item">
                             <input type="checkbox" id="ndaRequired" name="ndaRequired">
                             <label for="ndaRequired">
@@ -505,8 +388,8 @@
                     </div>
                     <button type="submit" class="btn btn-primary submit-btn">문의 접수</button>
                 </form>
-            </div>
-        </section>
+            </section>
+        </div>
     </main>
 
     <footer class="footer">
